@@ -1,0 +1,1940 @@
+<!DOCTYPE html>
+<html lang="he-IL">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>מִן הַקֹּדֶשׁ אֶל הֶחָג — הַשְׁלָמוֹת ל״ד–ל״ט · Karten 34–39</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:          #050402;
+  --deep:        #090704;
+  --layer:       #0E0B05;
+  --card:        #0A0805;
+
+  --acc:         #7A8438;
+  --acc-lt:      #C4CE70;
+  --acc-vlt:     #E8EEB4;
+  --acc-dim:     #1C2008;
+  --acc-bdr:     rgba(196,206,112,.34);
+
+  --gold:        #C89C20;
+  --gold-lt:     #F0D060;
+  --amber:       #C07010;
+  --amber-lt:    #E8A830;
+  --dawn-dim:    #806840;
+
+  --ivory:       #F2EAD8;
+  --ivory-lt:    #FAF4E4;
+  --ivory-dim:   #806C50;
+  --silver:      #C8C0A8;
+  --silver-dim:  #605848;
+  --text:        #9C9080;
+
+  --tik:         #3C2C08;
+  --tik-lt:      #C09030;
+
+  --maqam:       #E8EEB4;
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--bg);
+  color:var(--silver);
+  font-family:'EB Garamond',serif;
+  overflow-x:hidden;
+  line-height:1.88;
+}
+
+/* ── ATMOSPHÄRE ── */
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(ellipse at 50% 0%,   rgba(196,206,112,.22) 0%,transparent 50%),
+    radial-gradient(ellipse at 20% 20%,  rgba(196,206,112,.09) 0%,transparent 42%),
+    radial-gradient(ellipse at 80% 15%,  rgba(196,206,112,.09) 0%,transparent 40%),
+    radial-gradient(ellipse at 15% 70%,  rgba(196,206,112,.07) 0%,transparent 44%),
+    radial-gradient(ellipse at 85% 75%,  rgba(196,206,112,.07) 0%,transparent 40%),
+    radial-gradient(ellipse at 50% 50%,  rgba(8,6,3,.84) 0%,transparent 72%);
+}
+body::after{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    radial-gradient(2px 2px at 12% 6%,   rgba(196,206,112,.70) 0%,transparent 100%),
+    radial-gradient(2.5px 2.5px at 50% 3%, rgba(196,206,112,.70) 0%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 85% 10%,rgba(196,206,112,.42) 0%,transparent 100%),
+    radial-gradient(1px 1px at 28% 32%,  rgba(196,206,112,.42) 0%,transparent 100%),
+    radial-gradient(1px 1px at 70% 48%,  rgba(196,206,112,.42) 0%,transparent 100%),
+    radial-gradient(2px 2px at 8% 68%,   rgba(196,206,112,.70) 0%,transparent 100%),
+    radial-gradient(1px 1px at 92% 78%,  rgba(196,206,112,.42) 0%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 42% 88%,rgba(196,206,112,.42) 0%,transparent 100%),
+    radial-gradient(1px 1px at 62% 20%,  rgba(196,206,112,.42) 0%,transparent 100%);
+}
+
+/* ── STICKY NAV ── */
+.nav{
+  position:sticky;top:0;z-index:200;
+  background:rgba(5,4,2,.97);
+  backdrop-filter:blur(22px);
+  border-bottom:1px solid var(--acc-bdr);
+  display:flex;align-items:stretch;
+  overflow-x:auto;scrollbar-width:none;
+}
+.nav::-webkit-scrollbar{display:none;}
+.nav-brand{
+  font-family:'Frank Ruhl Libre',serif;font-weight:900;
+  padding:12px 22px;border-right:1px solid var(--acc-bdr);
+  white-space:nowrap;flex-shrink:0;
+  display:flex;flex-direction:column;align-items:flex-end;gap:1px;
+}
+.nav-brand-main{font-size:.95em;color:var(--acc-lt);letter-spacing:.04em;direction:rtl;}
+.nav-brand-sub{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.50em;color:var(--silver-dim);font-weight:300;
+  letter-spacing:.14em;direction:ltr;
+}
+.nav-link{
+  font-family:'Frank Ruhl Libre',serif;font-size:.76em;font-weight:700;
+  color:var(--acc-lt);opacity:.60;text-decoration:none;padding:0 13px;
+  white-space:nowrap;border-bottom:2px solid transparent;
+  transition:opacity .2s,border-color .2s;
+  display:flex;flex-direction:column;justify-content:center;gap:0;direction:rtl;
+}
+.nav-link:hover{opacity:1;border-bottom-color:var(--acc);}
+.nav-he{display:flex;align-items:center;gap:6px;direction:rtl;}
+.nav-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.82em;opacity:.50;direction:ltr;}
+.nav-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.68em;color:var(--silver-dim);direction:ltr;text-align:right;
+  letter-spacing:.06em;margin-top:-4px;
+}
+
+/* ── WRAP ── */
+.wrap{max-width:1040px;margin:0 auto;padding:72px 44px 150px;position:relative;z-index:1;}
+
+/* ── PAGE HEADER ── */
+.page-header{
+  text-align:center;margin-bottom:64px;padding-bottom:60px;
+  border-bottom:1px solid var(--acc-bdr);position:relative;
+}
+.page-header::after{
+  content:'✦ ✦ ✦';position:absolute;bottom:-12px;left:50%;
+  transform:translateX(-50%);background:var(--bg);padding:0 22px;
+  color:var(--acc);font-size:.52em;letter-spacing:.65em;
+}
+.eyebrow{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.80em;color:var(--acc-lt);letter-spacing:.30em;
+  text-transform:uppercase;margin-bottom:22px;opacity:.82;
+}
+.page-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:4.0em;font-weight:900;
+  color:var(--ivory-lt);direction:rtl;letter-spacing:.05em;line-height:1.10;
+  margin-bottom:10px;
+  text-shadow:0 0 60px rgba(196,206,112,.50), 0 0 120px rgba(196,206,112,.30), 0 0 220px rgba(196,206,112,.12);
+}
+.page-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.08em;color:var(--silver-dim);margin-bottom:26px;
+}
+.page-desc{
+  font-size:1.01em;color:var(--text);line-height:1.95;
+  max-width:700px;margin:0 auto 30px;
+}
+.page-desc strong{color:var(--ivory);}
+.page-desc em{color:var(--acc-lt);font-style:italic;}
+.world-chain{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  justify-content:center;
+  border:1px solid var(--acc-bdr);padding:12px 28px;
+  background:rgba(255,255,255,.012);margin-top:20px;
+}
+.wc-item{
+  font-family:'Frank Ruhl Libre',serif;font-size:.92em;
+  direction:rtl;padding:3px 12px;border:1px solid transparent;
+}
+.wc-active{
+  color:var(--acc-lt);border-color:var(--acc-bdr);
+  background:rgba(255,255,255,.03);
+}
+.wc-dim{color:var(--silver-dim);opacity:.38;}
+.wc-sep{color:var(--acc);opacity:.38;font-size:.72em;}
+
+/* ── VESSEL / SEFIRA NAV GRID ── */
+.sefira-nav{
+  display:grid;grid-template-columns:repeat(6,1fr);gap:6px;
+  margin:0 0 60px;
+}
+.sefira-nav-item{
+  border:1px solid var(--acc-bdr);padding:14px 10px;text-align:center;
+  text-decoration:none;transition:background .2s,border-color .2s;
+  background:rgba(255,255,255,.012);
+}
+.sefira-nav-item:hover{background:rgba(255,255,255,.035);border-color:var(--acc-lt);}
+.sn-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.60em;opacity:.45;display:block;direction:ltr;}
+.sn-he{font-family:'Frank Ruhl Libre',serif;font-size:1.05em;font-weight:700;color:var(--acc-lt);display:block;direction:rtl;line-height:1.5;}
+.sn-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.66em;color:var(--silver-dim);display:block;line-height:1.5;}
+.sn-maqam{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.58em;color:var(--maqam);opacity:.72;display:block;direction:ltr;margin-top:3px;}
+
+/* ── SONG SECTION ── */
+.song-section{
+  margin-bottom:60px;scroll-margin-top:62px;
+  border:1px solid rgba(255,255,255,.05);
+  background:linear-gradient(180deg,rgba(14,11,5,.96) 0%,rgba(9,7,3,.98) 100%);
+  overflow:hidden;position:relative;
+}
+.song-section::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--acc),var(--gold),var(--acc-lt),var(--gold),var(--acc),transparent);
+  opacity:.55;
+}
+.song-section::after{
+  content:'';position:absolute;top:0;left:0;right:0;height:120px;
+  background:radial-gradient(ellipse at 50% 0%,rgba(196,206,112,.22) 0%,transparent 70%);
+  pointer-events:none;
+}
+
+/* ── SONG HEADER ── */
+.song-header{
+  padding:30px 42px 24px;
+  border-bottom:1px solid rgba(255,255,255,.05);
+  display:grid;grid-template-columns:92px 1fr auto;gap:0 24px;align-items:center;
+  position:relative;z-index:1;
+}
+.song-num{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.95em;opacity:.44;line-height:1;text-align:center;
+  color:var(--acc-lt);
+  border-right:1px solid var(--acc-bdr);padding-right:24px;
+}
+.song-num .snum-sefira{
+  font-family:'Frank Ruhl Libre',serif;font-size:.36em;font-weight:700;
+  opacity:.62;letter-spacing:.08em;display:block;margin-bottom:4px;direction:rtl;
+}
+.sefira-badge, .vessel-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.66em;font-weight:700;
+  letter-spacing:.10em;color:var(--acc-lt);opacity:.68;display:block;margin-bottom:4px;direction:rtl;
+}
+.maqam-badge{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.62em;display:block;margin-bottom:6px;direction:ltr;
+  letter-spacing:.10em;color:var(--maqam);opacity:.86;
+}
+.song-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.72em;font-weight:900;
+  color:var(--ivory-lt);direction:rtl;letter-spacing:.03em;display:block;line-height:1.4;
+  text-shadow:0 0 40px rgba(196,206,112,.12);
+}
+.song-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.86em;color:var(--silver-dim);display:block;margin-top:3px;
+}
+.source-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.63em;
+  border:1px solid var(--acc-bdr);padding:8px 16px;
+  color:var(--acc-lt);direction:rtl;text-align:right;line-height:1.78;
+  flex-shrink:0;background:rgba(255,255,255,.015);max-width:270px;
+}
+.source-badge-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.92em;color:var(--silver-dim);direction:ltr;display:block;margin-top:4px;line-height:1.6;
+}
+
+/* ── META-STREIFEN ── */
+.meta-strip{
+  display:flex;flex-wrap:wrap;gap:0;
+  border-bottom:1px solid rgba(255,255,255,.05);
+  background:rgba(255,255,255,.012);
+}
+.meta-cell{
+  flex:1 1 auto;min-width:150px;padding:12px 20px;
+  border-right:1px solid rgba(255,255,255,.045);
+}
+.meta-cell:last-child{border-right:none;}
+.meta-k{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.62em;letter-spacing:.20em;text-transform:uppercase;
+  color:var(--silver-dim);display:block;margin-bottom:2px;
+}
+.meta-v{
+  font-family:'Frank Ruhl Libre',serif;font-size:.82em;
+  color:var(--acc-lt);opacity:.90;display:block;line-height:1.6;
+}
+
+/* ── SONG BODY ── */
+.song-body{padding:0 42px 50px;position:relative;z-index:1;}
+.section-block,.section{margin:28px 0;}
+.section-label{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.72em;letter-spacing:.20em;text-transform:uppercase;
+  color:var(--silver-dim);margin-bottom:12px;padding-bottom:7px;
+  border-bottom:1px solid rgba(255,255,255,.045);opacity:.86;direction:rtl;text-align:right;
+}
+
+/* ── INSTRUMENTENHINWEIS ── */
+.guitar-note,.instr,.instrument-note{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.86em;color:var(--maqam);opacity:.92;
+  margin-bottom:14px;padding:9px 18px;
+  border-left:2px solid var(--acc-bdr);
+  background:rgba(255,255,255,.015);direction:ltr;
+  line-height:1.82;
+}
+
+/* ── LYRIK ── */
+.lyrics-block,.lyrics{
+  display:grid;grid-template-columns:1fr 1fr;gap:0 38px;
+}
+.lyrics-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.13em;
+  color:var(--ivory-lt);direction:rtl;text-align:right;line-height:2.14;
+}
+.lyrics-de{
+  font-family:'EB Garamond',serif;font-style:italic;font-size:.93em;
+  color:var(--text);line-height:2.14;
+  border-left:1px solid rgba(255,255,255,.05);padding-left:28px;
+}
+.line{display:block;}
+
+/* ── BOXEN ── */
+.refrain-box{
+  background:linear-gradient(135deg,rgba(196,206,112,.09),rgba(255,255,255,.01));
+  border:1px solid var(--acc-bdr);border-left:3px solid var(--acc);
+  padding:24px 30px;
+}
+.bridge-box{
+  background:linear-gradient(135deg,rgba(200,156,32,.06),transparent);
+  border:1px solid rgba(200,156,32,.20);border-left:3px solid var(--gold);
+  padding:24px 30px;
+}
+.climax-box{
+  background:linear-gradient(135deg,rgba(196,206,112,.09),transparent);
+  border:1px solid var(--acc-bdr);
+  padding:22px 28px;margin:28px 0;
+  box-shadow:inset 0 0 40px rgba(255,255,255,.014);
+}
+.climax-box .lyrics-he .line{font-size:1.08em;font-weight:700;}
+.coda-box{padding:22px 28px;margin:28px 0;border:1px solid rgba(255,255,255,.045);background:rgba(255,255,255,.01);}
+.coda-whisper{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.08em;text-align:center;
+  color:var(--ivory-dim);direction:rtl;line-height:2.4;letter-spacing:.06em;
+}
+.coda-whisper em{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  color:var(--silver-dim);direction:ltr;unicode-bidi:embed;
+}
+.coda-whisper strong{color:var(--acc-lt);}
+
+/* ── TIKKUN ── */
+.tikkun-box{
+  background:linear-gradient(135deg,rgba(60,44,8,.18),rgba(9,7,3,.90));
+  border:1px solid rgba(192,144,48,.34);border-left:4px solid var(--gold);
+  padding:32px 34px;margin:34px 0;position:relative;
+}
+.tikkun-box::before{
+  content:'מַעֲשֵׂה הַתִּיקּוּן — Die Tikkun-Handlung';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--tik-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.tikkun-header{
+  display:flex;align-items:flex-start;justify-content:space-between;
+  margin-bottom:16px;padding-bottom:12px;
+  border-bottom:1px solid rgba(192,144,48,.18);gap:18px;flex-wrap:wrap;
+}
+.tikkun-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.00em;font-weight:700;
+  color:var(--tik-lt);direction:rtl;
+}
+.tikkun-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.79em;color:var(--gold);display:block;margin-top:2px;
+}
+.tikkun-src{
+  font-family:'Frank Ruhl Libre',serif;font-size:.64em;
+  color:var(--tik-lt);border:1px solid rgba(192,144,48,.34);
+  padding:4px 12px;background:rgba(60,44,8,.10);
+  direction:rtl;flex-shrink:0;font-style:italic;max-width:230px;text-align:right;line-height:1.7;
+}
+.tikkun-body{
+  font-family:'EB Garamond',serif;font-size:.90em;
+  color:var(--text);line-height:1.95;
+}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-tags,.mitzva-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:16px;}
+.tikkun-tag,.mitzva-tag{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;
+  color:var(--tik-lt);border:1px solid rgba(192,144,48,.30);
+  padding:3px 11px;background:rgba(60,44,8,.08);direction:rtl;
+}
+
+/* ── SZENARIEN (Bestand aus der Vorlage) ── */
+.scenarios-section,.scenarios{margin-top:44px;padding-top:36px;border-top:1px solid rgba(255,255,255,.05);}
+.scenarios-title{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.00em;font-weight:700;
+  color:var(--acc-lt);direction:rtl;text-align:right;margin-bottom:22px;
+}
+.scenarios-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.scenario-card,.scenario{
+  border:1px solid rgba(255,255,255,.06);padding:20px 22px;margin-bottom:14px;
+  background:rgba(6,5,2,.68);position:relative;overflow:hidden;
+}
+.scenario-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--acc),transparent);}
+.scenario{border-left:2px solid var(--acc-bdr);}
+.sc-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.62em;letter-spacing:.20em;text-transform:uppercase;margin-bottom:4px;opacity:.65;color:var(--acc-lt);}
+.sc-title-he,.scenario-label{font-family:'Frank Ruhl Libre',serif;font-size:.92em;font-weight:700;direction:rtl;margin-bottom:6px;color:var(--acc-lt);}
+.sc-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.74em;color:var(--silver-dim);margin-bottom:10px;}
+.sc-body,.scenario-text{font-size:.87em;color:var(--text);line-height:1.86;}
+.sc-body strong{color:var(--ivory-dim);}
+.key-moment{margin-top:10px;padding:8px 14px;border-left:2px solid var(--acc);background:rgba(255,255,255,.02);font-size:.85em;font-style:italic;color:var(--ivory-dim);}
+.reaction{margin-top:9px;font-size:.83em;color:var(--silver-dim);border-top:1px solid rgba(255,255,255,.05);padding-top:8px;}
+.reaction strong{color:var(--ivory-lt);font-family:'Frank Ruhl Libre',serif;}
+
+/* ── ORNAMENT ── */
+.ornament{display:flex;align-items:center;gap:18px;margin:50px 0 44px;}
+.ornament-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--acc-bdr),transparent);}
+.ornament-star{color:var(--acc);font-size:.65em;letter-spacing:.5em;opacity:.42;}
+
+/* ── QUELLEN-BOXEN ── */
+.sources-box,.check-box{
+  background:linear-gradient(135deg,rgba(196,206,112,.09),rgba(5,4,2,.90));
+  border:1px solid var(--acc-bdr);border-left:4px solid var(--acc);
+  padding:32px 34px;margin-top:44px;position:relative;
+}
+.sources-box::before{
+  content:'אִמּוּת הַמְּקוֹרוֹת — Quellenverifikation';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--acc-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.check-box::before{
+  content:'בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--acc-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.sources-title{
+  font-family:'Frank Ruhl Libre',serif;font-size:.96em;font-weight:700;
+  color:var(--acc-lt);direction:rtl;text-align:right;margin-bottom:14px;
+}
+.sources-body{
+  font-family:'EB Garamond',serif;font-size:.89em;color:var(--text);line-height:1.92;
+}
+.sources-body strong{color:var(--ivory-dim);}
+.chk{
+  margin-bottom:18px;padding:14px 18px;
+  border-left:2px solid var(--acc-bdr);background:rgba(255,255,255,.014);
+}
+.chk:last-child{margin-bottom:0;}
+.chk-head{
+  font-family:'Frank Ruhl Libre',serif;font-size:.86em;font-weight:700;
+  direction:rtl;text-align:right;margin-bottom:6px;color:var(--acc-lt);
+}
+.chk-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;
+  color:var(--silver-dim);display:block;direction:ltr;text-align:left;margin-top:1px;
+}
+.chk-body{font-family:'EB Garamond',serif;font-size:.87em;color:var(--text);line-height:1.90;}
+.chk-body strong{color:var(--ivory-dim);}
+.chk-body em{color:var(--acc-lt);font-style:italic;}
+.tag-ok,.tag-fix,.tag-open{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;
+  letter-spacing:.14em;text-transform:uppercase;padding:1px 9px;
+  border:1px solid;margin-left:8px;white-space:nowrap;direction:ltr;display:inline-block;
+}
+.tag-ok{color:#8FBF80;border-color:rgba(143,191,128,.38);}
+.tag-fix{color:#E09050;border-color:rgba(224,144,80,.40);}
+.tag-open{color:#9098C0;border-color:rgba(144,152,192,.38);}
+
+/* ── TRADITIONSHINWEIS ── */
+.trad-box{
+  border:1px solid rgba(144,152,192,.28);border-left:4px solid #7A82B0;
+  background:linear-gradient(135deg,rgba(90,96,140,.08),rgba(5,4,2,.88));
+  padding:26px 32px;margin-top:30px;position:relative;
+}
+.trad-box::before{
+  content:'הֶעָרַת מָסוֹרֶת — Traditionshinweis';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:#A0A8D0;
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.trad-box .sources-title{color:#A0A8D0;}
+
+/* ── FOOTER ── */
+.footer{
+  text-align:center;margin-top:80px;padding-top:56px;
+  border-top:1px solid var(--acc-bdr);
+  color:var(--silver-dim);font-size:.86em;line-height:1.90;
+}
+.footer-world,.footer-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.55em;font-weight:900;
+  color:var(--acc-lt);direction:rtl;letter-spacing:.06em;
+  margin-bottom:14px;line-height:1.5;
+}
+.footer-chain{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.94em;color:var(--silver-dim);letter-spacing:.12em;margin-bottom:22px;
+}
+.footer-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.02em;color:var(--silver-dim);line-height:1.98;
+  max-width:600px;margin:0 auto 24px;
+}
+.footer-amen{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.20em;
+  color:var(--acc-lt);letter-spacing:.14em;opacity:.55;direction:rtl;line-height:1.7;
+}
+.footer p{max-width:760px;margin:0 auto 10px;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:760px){
+  .wrap{padding:52px 20px 100px;}
+  .song-header{grid-template-columns:64px 1fr;gap:14px;}
+  .source-badge{grid-column:1 / -1;max-width:none;margin-top:14px;}
+  .lyrics-block,.lyrics{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;margin-top:8px;border-top:1px solid rgba(255,255,255,.06);padding-top:8px;}
+  .scenarios-grid{grid-template-columns:1fr;}
+  .sefira-nav{grid-template-columns:repeat(2,1fr);}
+  .page-title-he{font-size:2.6em;}
+  .song-body{padding:0 20px 40px;}
+  .tikkun-src{max-width:none;}
+  .nav-de{display:none;}
+}
+
+/* ── ZUSATZ: Korbanot-Vokabular ── */
+:root{ --ass: #7A8438; --ass-lt: #C4CE70; }
+.korban-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;
+  color:var(--ivory-dim);opacity:.90;display:block;margin-bottom:5px;direction:rtl;
+  letter-spacing:.04em;
+}
+.song-wrap{position:relative;}
+.footer-sources{
+  font-family:'EB Garamond',serif;font-size:.92em;color:var(--silver-dim);
+  line-height:1.90;max-width:780px;margin:0 auto 16px;
+}
+.footer-sources strong{color:var(--acc-lt);}
+.footer-meta{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.90em;color:var(--silver-dim);opacity:.78;line-height:1.80;
+  max-width:760px;margin:0 auto;
+}
+
+/* ── ZUSATZ: Or-Chozer-Abschluss (Lied X) ── */
+.or-chozer-box{
+  background:linear-gradient(135deg,rgba(196,206,112,.09),rgba(200,156,32,.10),rgba(10,8,8,.94));
+  border:2px solid var(--acc-lt);padding:38px 34px;text-align:center;
+  margin:44px 0;position:relative;
+}
+.or-chozer-box::before{
+  content:'אוֹר חוֹזֵר';position:absolute;top:-13px;left:50%;
+  transform:translateX(-50%);background:var(--bg);padding:0 18px;
+  font-family:'Frank Ruhl Libre',serif;font-size:.74em;color:var(--acc-lt);
+  letter-spacing:.20em;direction:rtl;
+}
+.or-chozer-text{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.24em;color:var(--acc-lt);
+  direction:rtl;line-height:2.45;
+}
+.or-chozer-text strong{font-weight:900;color:var(--ivory-lt);}
+.or-chozer-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;
+  color:var(--text);margin-top:18px;line-height:1.92;
+}
+
+/* ── ZUSATZ: Gruppen-Trenner und Gruppen-Farbmodifikatoren ── */
+.sec-div{
+  display:flex;align-items:center;gap:22px;
+  padding:22px 30px;margin:52px 0 40px;position:relative;
+  border:1px solid var(--acc-bdr);background:rgba(255,255,255,.014);
+  color:var(--acc-lt);
+}
+.sec-div::before{
+  content:'';position:absolute;top:0;left:0;bottom:0;width:3px;
+  background:linear-gradient(180deg,transparent,var(--acc),transparent);
+}
+.sec-num{
+  font-family:'Frank Ruhl Libre',serif;font-size:2.1em;font-weight:900;
+  color:var(--acc-lt);opacity:.42;direction:rtl;line-height:1;flex-shrink:0;
+}
+.sec-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.14em;font-weight:700;
+  color:var(--acc-lt);direction:rtl;
+}
+.sec-sub{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.86em;color:var(--silver-dim);line-height:1.75;
+}
+
+/* Gruppenfarben: setzen die Akzentvariablen für Element und Teilbaum neu */
+.jer{--acc:#7A8438;--acc-lt:#C4CE70;--acc-bdr:rgba(196,206,112,.34);--maqam:#C4CE70;}
+.pro,.pro-song{--acc:#7A8438;--acc-lt:#C4CE70;--acc-bdr:rgba(196,206,112,.34);--maqam:#C4CE70;}
+.ver,.ver-song{--acc:#7A8438;--acc-lt:#C4CE70;--acc-bdr:rgba(196,206,112,.34);--maqam:#C4CE70;}
+.song-num.jer,.song-num.pro,.song-num.ver{color:var(--acc-lt);}
+
+/* ── ZUSATZ: Gesichert-Badge und Sektionsvarianten ── */
+.gesichert-badge{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.68em;
+  letter-spacing:.10em;color:#8FBF80;border:1px solid rgba(143,191,128,.36);
+  padding:2px 10px;margin-right:8px;white-space:nowrap;display:inline-block;
+  background:rgba(143,191,128,.05);
+}
+.sec-div.gold-sec,.sec-div.ketoret-sec{
+  border-color:rgba(200,156,32,.34);
+}
+.sec-div.gold-sec .sec-num,.sec-div.gold-sec .sec-title-he,
+.sec-div.ketoret-sec .sec-num,.sec-div.ketoret-sec .sec-title-he{color:var(--gold-lt);}
+
+/* ── ZUSATZ: Berachah-Box und Aufführungshinweise ── */
+.berachah-box{
+  background:linear-gradient(135deg,rgba(200,156,32,.10),rgba(9,7,3,.92));
+  border:1px solid rgba(200,156,32,.34);border-left:4px solid var(--gold);
+  padding:28px 32px;margin:32px 0;position:relative;
+}
+.berachah-box::before{
+  content:'נֻסַּח הַבְּרָכָה — Wortlaut der Beracha';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--gold-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.ber-tag{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;
+  letter-spacing:.14em;color:var(--silver-dim);margin-bottom:10px;direction:ltr;
+}
+.ber-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.06em;color:var(--ivory-lt);
+  direction:rtl;line-height:2.15;
+}
+.ber-kahal{
+  font-family:'Frank Ruhl Libre',serif;font-size:.92em;color:var(--gold-lt);
+  direction:rtl;line-height:2.05;margin-top:8px;opacity:.86;
+}
+.ber-de{
+  font-family:'EB Garamond',serif;font-style:italic;font-size:.88em;
+  color:var(--text);line-height:1.92;margin-top:12px;
+  border-top:1px solid rgba(200,156,32,.16);padding-top:10px;
+}
+.ber-src{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;
+  color:var(--silver-dim);margin-top:10px;direction:ltr;
+}
+.perf-box{
+  border:1px solid var(--acc-bdr);border-left:4px solid var(--acc);
+  background:rgba(255,255,255,.014);padding:26px 30px;margin:32px 0;position:relative;
+}
+.perf-box::before{
+  content:'הוֹרָאוֹת בִּיצוּעַ — Aufführungshinweise';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--acc-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.perf-row{display:flex;gap:14px;margin-bottom:8px;align-items:baseline;flex-wrap:wrap;}
+.perf-k{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.74em;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--silver-dim);
+  min-width:170px;flex-shrink:0;
+}
+.perf-v{font-family:'EB Garamond',serif;font-size:.90em;color:var(--text);line-height:1.85;flex:1;}
+.perf-v strong{color:var(--ivory-dim);}
+
+/* ── ZUSATZ: Fahrplan-Karten ── */
+.card{
+  display:grid;grid-template-columns:74px 1fr 250px;gap:0 24px;
+  border:1px solid rgba(255,255,255,.055);
+  background:linear-gradient(180deg,rgba(14,11,5,.94),rgba(9,7,3,.97));
+  padding:24px 28px;margin-bottom:14px;position:relative;
+  transition:border-color .2s,background .2s;
+}
+.card:hover{border-color:var(--acc-bdr);background:rgba(255,255,255,.022);}
+.card::before{
+  content:'';position:absolute;top:0;left:0;bottom:0;width:2px;
+  background:linear-gradient(180deg,transparent,var(--acc),transparent);opacity:.55;
+}
+.card-num{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.75em;
+  color:var(--acc-lt);opacity:.42;line-height:1;text-align:center;
+  border-right:1px solid var(--acc-bdr);padding-right:22px;align-self:center;
+}
+.card-main{min-width:0;}
+.card-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.24em;font-weight:900;
+  color:var(--ivory-lt);direction:rtl;line-height:1.5;display:block;
+}
+.card-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;
+  color:var(--silver-dim);display:block;margin-bottom:9px;
+}
+.card-text{
+  font-family:'EB Garamond',serif;font-size:.88em;color:var(--text);line-height:1.90;
+}
+.card-text em{color:var(--acc-lt);font-style:italic;}
+.card-side{display:flex;flex-direction:column;gap:7px;align-items:flex-end;}
+.card-sef{
+  font-family:'Frank Ruhl Libre',serif;font-size:.72em;font-weight:700;
+  color:var(--acc-lt);border:1px solid var(--acc-bdr);padding:3px 12px;
+  direction:rtl;background:rgba(255,255,255,.015);white-space:nowrap;
+}
+.card-maq{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.74em;
+  letter-spacing:.10em;color:var(--maqam);opacity:.90;direction:ltr;white-space:nowrap;
+}
+.card-src{
+  font-family:'Frank Ruhl Libre',serif;font-size:.62em;color:var(--acc-lt);
+  opacity:.78;direction:rtl;text-align:right;line-height:1.85;
+}
+.card-src-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;
+  color:var(--silver-dim);direction:ltr;text-align:right;line-height:1.65;
+}
+.sec-block{margin-bottom:56px;scroll-margin-top:62px;}
+.sec-hdr{
+  display:flex;align-items:center;gap:24px;padding:24px 30px;margin-bottom:20px;
+  border:1px solid var(--acc-bdr);background:rgba(255,255,255,.016);position:relative;
+}
+.sec-hdr::before{
+  content:'';position:absolute;top:0;left:0;bottom:0;width:3px;
+  background:linear-gradient(180deg,transparent,var(--acc),transparent);
+}
+.sec-hdr-num{
+  font-family:'Frank Ruhl Libre',serif;font-size:2.3em;font-weight:900;
+  color:var(--acc-lt);opacity:.40;direction:rtl;line-height:1;flex-shrink:0;
+}
+.sec-badge{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.74em;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--silver-dim);margin-bottom:4px;
+}
+.sec-meta-line{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;
+  color:var(--maqam);opacity:.82;margin-top:5px;
+}
+.sec-src{
+  font-family:'Frank Ruhl Libre',serif;font-size:.64em;color:var(--acc-lt);
+  opacity:.66;direction:rtl;margin-top:5px;
+}
+@media(max-width:760px){
+  .card{grid-template-columns:52px 1fr;gap:0 14px;}
+  .card-side{grid-column:1 / -1;align-items:flex-start;margin-top:14px;}
+  .card-src,.card-src-de{text-align:left;}
+}
+
+/* ── ZUSATZ: Varianten der Beracha-Box ── */
+.berachah-box.formel-box::before{content:'נֻסַּח הַהַכְרָזָה — Wortlaut der überlieferten Formel';}
+.berachah-box.vers-box::before{content:'הַפָּסוּק — Der Vers, der gesagt wurde';}
+.berachah-box.formel-box, .berachah-box.vers-box{
+  border-left-color:var(--acc);
+  background:linear-gradient(135deg,rgba(196,206,112,.09),rgba(9,7,3,.92));
+}
+
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">הַשְׁלָמוֹת</span>
+    <span class="nav-brand-sub">Sektion ו–ז · Karten 34–39</span>
+  </div>
+  <a class="nav-link" href="#song-34"><span class="nav-he"><span class="nav-num">ל״ד</span>תְּפִלַּת כֹּהֵן גָּדוֹל</span><span class="nav-de">Das Gebet beim Verlassen</span></a>
+  <a class="nav-link" href="#song-35"><span class="nav-he"><span class="nav-num">ל״ה</span>קְרִיאַת הַתּוֹרָה</span><span class="nav-de">Die Toralesung des Kohen Gadol</span></a>
+  <a class="nav-link" href="#song-36"><span class="nav-he"><span class="nav-num">ל״ו</span>מוּסַף יוֹם הַכִּפּוּרִים</span><span class="nav-de">Das Zusatzopfer des Tages</span></a>
+  <a class="nav-link" href="#song-37"><span class="nav-he"><span class="nav-num">ל״ז</span>שִׁבְעִים פָּרִים</span><span class="nav-de">Die siebzig Stiere</span></a>
+  <a class="nav-link" href="#song-38"><span class="nav-he"><span class="nav-num">ל״ח</span>נִסּוּךְ הַמַּיִם</span><span class="nav-de">Die Wasserlibation</span></a>
+  <a class="nav-link" href="#song-39"><span class="nav-he"><span class="nav-num">ל״ט</span>עֲרָבָה סְבִיב הַמִּזְבֵּחַ</span><span class="nav-de">Die Weiden um den Altar</span></a>
+</nav>
+
+<div class="wrap">
+
+<header class="page-header">
+  <p class="eyebrow">בֵּית הַמִּקְדָּשׁ הַשְּׁלִישִׁי · סֶקְצְיוֹת ו–ז · תִּשְׁרֵי</p>
+  <h1 class="page-title-he">מִן הַקֹּדֶשׁ אֶל הֶחָג</h1>
+  <p class="page-title-de">Haschlamot XXXIV–XXXIX · Karten 34 bis 39 des Fahrplans מַה שֶּׁעוֹד חָסֵר</p>
+  <p class="page-desc">
+    <strong>תְּפִלַּת כֹּהֵן גָּדוֹל · קְרִיאַת הַתּוֹרָה · מוּסַף יוֹם הַכִּפּוּרִים · שִׁבְעִים פָּרִים · נִסּוּךְ הַמַּיִם · עֲרָבָה סְבִיב הַמִּזְבֵּחַ</strong><br>
+    Sechs Lieder statt fünf: drei schließen Sektion <strong>ו · יוֹם הַכִּפּוּרִים</strong> ab,
+    drei eröffnen Sektion <strong>ז · סֻכּוֹת</strong>. Damit ist die Awodah des Jom Kippur
+    vollständig — die größte Lücke des Fahrplans ist geschlossen.
+    <br><br>
+    Vier der sechs tragen einen <strong>wortgleich überlieferten Text</strong>: das kurze
+    Gebet beim Verlassen des Heiligtums, die Ansage des Hohepriesters über die Torarolle,
+    der Zuruf an den, der das Wasser gießt, und der Ruf beim Umgang um den Altar.
+    Bei zweien ist nichts überliefert und nichts rekonstruiert. Drei Lieder lassen eine
+    Machloket ausdrücklich stehen, statt sie aufzulösen.
+  </p>
+  <div class="world-chain">
+    <span class="wc-item wc-dim">יוֹם</span>
+    <span class="wc-sep">→</span>
+    <span class="wc-item wc-dim">שָׁבוּעַ</span>
+    <span class="wc-sep">→</span>
+    <span class="wc-item wc-dim">חֹדֶשׁ</span>
+    <span class="wc-sep">→</span>
+    <span class="wc-item wc-active">שָׁנָה</span>
+  </div>
+</header>
+
+<div class="sefira-nav">
+  <a class="sefira-nav-item" href="#song-34">
+    <span class="sn-num">ל״ד · Jesod</span>
+    <span class="sn-he">תְּפִלַּת כֹּהֵן גָּדוֹל</span>
+    <span class="sn-de">Das Gebet beim Verlassen</span>
+    <span class="sn-maqam">Maqam Saba</span>
+  </a>
+  <a class="sefira-nav-item" href="#song-35">
+    <span class="sn-num">ל״ה · Chochma</span>
+    <span class="sn-he">קְרִיאַת הַתּוֹרָה</span>
+    <span class="sn-de">Die Toralesung des Kohen Gadol</span>
+    <span class="sn-maqam">Maqam Rast</span>
+  </a>
+  <a class="sefira-nav-item" href="#song-36">
+    <span class="sn-num">ל״ו · Netzach</span>
+    <span class="sn-he">מוּסַף יוֹם הַכִּפּוּרִים</span>
+    <span class="sn-de">Das Zusatzopfer des Tages</span>
+    <span class="sn-maqam">Maqam Bayat</span>
+  </a>
+  <a class="sefira-nav-item" href="#song-37">
+    <span class="sn-num">ל״ז · Chesed</span>
+    <span class="sn-he">שִׁבְעִים פָּרִים</span>
+    <span class="sn-de">Die siebzig Stiere</span>
+    <span class="sn-maqam">Maqam Ajam</span>
+  </a>
+  <a class="sefira-nav-item" href="#song-38">
+    <span class="sn-num">ל״ח · Binah</span>
+    <span class="sn-he">נִסּוּךְ הַמַּיִם</span>
+    <span class="sn-de">Die Wasserlibation</span>
+    <span class="sn-maqam">Maqam Bayat</span>
+  </a>
+  <a class="sefira-nav-item" href="#song-39">
+    <span class="sn-num">ל״ט · Malchut</span>
+    <span class="sn-he">עֲרָבָה סְבִיב הַמִּזְבֵּחַ</span>
+    <span class="sn-de">Die Weiden um den Altar</span>
+    <span class="sn-maqam">Maqam Hijaz</span>
+  </a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════
+     שִׁיר ל״ד — DAS GEBET BEIM VERLASSEN · JESOD · MAQAM SABA
+══════════════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-34">
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">יְסוֹד</span>
+      ל״ד
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">Jesod — יְסוֹד · Ein Gebet, dessen Vollkommenheit in seiner Kürze liegt · Karte 34</span>
+      <span class="maqam-badge">Maqam Saba · מַקָּם סָבָא</span>
+      <span class="song-title-he">תְּפִלַּת כֹּהֵן גָּדוֹל</span>
+      <span class="song-title-de">Er machte es nicht lang, damit Israel nicht erschrecke</span>
+    </div>
+    <div class="source-badge">
+      מִשְׁנָה יוֹמָא ה:א · יוֹמָא נ״ג: · יְרוּשַׁלְמִי יוֹמָא ה:ב · תַּעֲנִית כ״ד:
+      <span class="source-badge-de">Mischna Joma 5:1 (וּמִתְפַּלֵּל תְּפִלָּה קְצָרָה בַּבַּיִת הַחִיצוֹן, וְלֹא הָיָה מַאֲרִיךְ בִּתְפִלָּתוֹ שֶׁלֹּא לְהַבְעִית אֶת יִשְׂרָאֵל) · Joma 53b (der kurze Wortlaut im Namen Raws) · Jeruschalmi Joma 5:2 (die längere Fassung) · Ta'anit 24b</span>
+    </div>
+  </div>
+  <div class="meta-strip"><div class="meta-cell"><span class="meta-k">סְפִירָה · Sefirah</span><span class="meta-v">יְסוֹד · Jesod</span></div><div class="meta-cell"><span class="meta-k">מַקָּם · Maqam</span><span class="meta-v">Saba · מַקָּם סָבָא</span></div><div class="meta-cell"><span class="meta-k">מִשְׁקָל · Tempo</span><span class="meta-v">~48 BPM rubato · pp → mf → pp</span></div><div class="meta-cell"><span class="meta-k">כְּלִי · Instrument</span><span class="meta-v">גִּיטָרָה אֲקוּסְטִית</span></div><div class="meta-cell"><span class="meta-k">מִבְנֶה · Struktur</span><span class="meta-v">Petichah · Bait I · Bait II · Pizmon · Gescher · Tikkun · Schia · Codah</span></div></div>
+  <div class="song-body">
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — וְעָמַד בַּבַּיִת הַחִיצוֹן</div>
+      <div class="instrument-note">[solo acoustic guitar] [no percussion] [no drums] [no choir] Maqam Saba entering very low, a man stepping out of a room nobody else may enter, rubato ~48 BPM. Gitarre: Saba tritt sehr tief ein — ein Mann kommt aus einem Raum, den kein anderer betreten darf.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">אֲדֹנָי — וְיָצָא מִן הַקֹּדֶשׁ,</span>
+        <span class="line">וְעָמַד בַּבַּיִת הַחִיצוֹן,</span>
+        <span class="line">וְהִתְפַּלֵּל תְּפִלָּה קְצָרָה —</span>
+        <span class="line">וְלֹא הָיָה מַאֲרִיךְ.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Adonai — und er trat aus dem Heiligtum,</span>
+        <span class="line">und stand im äußeren Raum,</span>
+        <span class="line">und betete ein kurzes Gebet —</span>
+        <span class="line">und er machte es nicht lang.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית א — שֶׁלֹּא לְהַבְעִית אֶת יִשְׂרָאֵל</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Saba plain, one question and its answer. Gitarre: Saba schlicht — eine Frage und ihre Antwort.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">וְלָמָּה לֹא הָיָה מַאֲרִיךְ?</span>
+        <span class="line">שֶׁלֹּא לְהַבְעִית אֶת יִשְׂרָאֵל,</span>
+        <span class="line">שֶׁמָּא יֹאמְרוּ: מֵת בִּפְנִים —</span>
+        <span class="line">וְהֵם עוֹמְדִים וּמְחַכִּים בַּחוּץ.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Und warum machte er es nicht lang?</span>
+        <span class="line">Um Israel nicht zu erschrecken,</span>
+        <span class="line">damit sie nicht sagten: er ist drinnen gestorben —</span>
+        <span class="line">während sie draußen standen und warteten.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — יְסוֹד: הַתְּפִלָּה שֶׁמִּתְקַצֶּרֶת מִפְּנֵי אֲחֵרִים</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Saba sinking to its foundation register. Gitarre: Saba sinkt in seine tragende Lage.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">יְסוֹד אֵינוֹ מְבַקֵּשׁ לְעַצְמוֹ,</span>
+        <span class="line">יְסוֹד מוֹדֵד אֶת עַצְמוֹ לְפִי הַזּוּלַת,</span>
+        <span class="line">וְיֵשׁ תְּפִלָּה שֶׁשְּׁלֵמוּתָהּ</span>
+        <span class="line">בְּכָךְ שֶׁהִיא קְצָרָה.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Jesod bittet nicht für sich,</span>
+        <span class="line">Jesod misst sich am andern,</span>
+        <span class="line">und es gibt ein Gebet, dessen Vollkommenheit</span>
+        <span class="line">darin liegt, dass es kurz ist.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוֹזֵר שָׁלֹשׁ פְּעָמִים · pp · mp · pp</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] [no choir] Saba refrain, quiet and quick to end. Gitarre: Saba-Refrain, leise und rasch zu Ende.</div>
+      <div class="refrain-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">קְצָרָה — וְלֹא אֲרֻכָּה,</span>
+          <span class="line">בַּחוּץ — וְלֹא בִּפְנִים,</span>
+          <span class="line">וְעַם עוֹמֵד וּמְחַכֶּה,</span>
+          <span class="line">וְהַתְּפִלָּה נִגְמֶרֶת מַהֵר.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Kurz — und nicht lang,</span>
+          <span class="line">draußen — und nicht drinnen,</span>
+          <span class="line">und ein Volk steht und wartet,</span>
+          <span class="line">und das Gebet ist schnell zu Ende.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — וּבִירוּשַׁלְמִי אֲרֻכָּה מִזּוֹ</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Saba flat and spoken; the longer variant is recited, not sung. Gitarre: Saba flach und gesprochen; die längere Fassung wird rezitiert, nicht gesungen.</div>
+      <div class="bridge-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">וּבַבַּבְלִי קְצָרָה מְאֹד,</span>
+          <span class="line">וּבִירוּשַׁלְמִי אֲרֻכָּה מִזּוֹ:</span>
+          <span class="line">שְׁנַת זוֹל, שְׁנַת שׂוֹבַע, שְׁנַת מַשָּׂא וּמַתָּן,</span>
+          <span class="line">וְשֶׁלֹּא יִצְטָרְכוּ עַמְּךָ יִשְׂרָאֵל אֵלּוּ לָאֵלּוּ.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Im Bawli ist es sehr kurz,</span>
+          <span class="line">im Jeruschalmi länger als dies:</span>
+          <span class="line">ein Jahr niedriger Preise, ein Jahr der Sättigung, ein Jahr des Handels,</span>
+          <span class="line">und dass Dein Volk Israel einander nicht bedürfe.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="berachah-box formel-box">
+      <div class="ber-tag">נֻסַּח הַתְּפִלָּה הַקְּצָרָה · Joma נ״ג:</div>
+      <div class="ber-he">יְהִי רָצוֹן מִלְּפָנֶיךָ אֲדֹנָי אֱלֹהֵינוּ, שֶׁתְּהֵא הַשָּׁנָה הַזֹּאת גְּשׁוּמָה וּשְׁחוּנָה.</div>
+      <div class="ber-kahal">וְלֹא הָיָה מַאֲרִיךְ בִּתְפִלָּתוֹ, שֶׁלֹּא לְהַבְעִית אֶת יִשְׂרָאֵל.</div>
+      <div class="ber-de">Möge es Dein Wille sein, Adonai, unser Gott, dass dieses Jahr regenreich und warm sei. — Und er machte sein Gebet nicht lang, um Israel nicht zu erschrecken.</div>
+      <div class="ber-src"><strong>Status (a).</strong> Keine Berachah, sondern der überlieferte Wortlaut des kurzen Gebets — <strong>Joma 53b</strong>, im Namen Raws durch Rawa bar Raw Adda und Rawin bar Raw Adda. Die Mischna (Joma 5:1) bezeugt nur die Praxis. Der <strong>Jeruschalmi Joma 5:2</strong> überliefert eine deutlich längere Fassung; beide stehen nebeneinander und werden nicht ausgeglichen — die kurze in der Box, die lange im Gescher. Das Tetragramm steht nach Projektnorm als אֲדֹנָי.</div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">לְקַצֵּר מִפְּנֵי הַמַּמְתִּינִים</div>
+          <div class="tikkun-title-de">Um der Wartenden willen kürzen</div>
+        </div>
+        <div class="tikkun-src">מִשְׁנָה יוֹמָא ה:א</div>
+      </div>
+      <div class="tikkun-body">Ein Gebet, eine Rede, einen Anruf <strong>um der Wartenden willen kürzen</strong> — und aufhören, wenn man merkt, dass jemand draußen steht, auch wenn man noch etwas sagen wollte. Der Kohen Gadol war der einzige Mensch, der an diesem Tag im Heichal stand, und er betete kurz, damit Israel nicht dächte, ihm sei drinnen etwas zugestoßen.</div>
+      <div class="tikkun-tags"><span class="tikkun-tag">תְּפִלָּה</span><span class="tikkun-tag">יְסוֹד</span><span class="tikkun-tag">קִצּוּר</span><span class="tikkun-tag">יוֹם הַכִּפּוּרִים</span></div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׂיא — mf · קְצָרָה וּשְׁלֵמָה</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Saba opening once, briefly, then straight back. Gitarre: Saba öffnet sich einmal, kurz, und fällt sofort zurück.</div>
+      <div class="climax-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">קְצָרָה! — וּשְׁלֵמָה!</span>
+          <span class="line">לֹא! — לְהַבְעִית!</span>
+          <span class="line">יְסוֹד! — מוֹדֵד! — לְפִי הַזּוּלַת!</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Kurz! — und vollständig!</span>
+          <span class="line">Nicht! — erschrecken!</span>
+          <span class="line">Jesod! — misst sich! — am andern!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — pp · וְהָעָם נָשַׁם</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] One low Saba tone, and the waiting ends. Gitarre: Ein tiefer Saba-Ton, und das Warten hört auf.</div>
+      <div class="coda-box">
+        <div class="coda-whisper">וְיָצָא בְּשָׁלוֹם — וְהָעָם נָשַׁם.<br><em>Und er kam heil heraus — und das Volk atmete.</em></div>
+      </div>
+    </div>
+
+    <div class="perf-box">
+      <div class="perf-row"><span class="perf-k">Maqam</span><span class="perf-v"><strong>Saba</strong> durchgehend, sehr tief. Anschluss an Lied XXXIII (Hidschaz).</span></div>
+      <div class="perf-row"><span class="perf-k">Tempo</span><span class="perf-v">~48 BPM. Der Pizmon endet hörbar schneller als die übrigen Abschnitte — das ist der Inhalt.</span></div>
+      <div class="perf-row"><span class="perf-k">Dynamik</span><span class="perf-v">pp — mf — pp. Der Schia ist der einzige laute Punkt und dauert nur drei Zeilen.</span></div>
+      <div class="perf-row"><span class="perf-k">Vokalführung</span><span class="perf-v">Solo-Männerstimme. Die Formel-Box wird <em>zügig</em> gesungen, nicht andächtig gedehnt.</span></div>
+      <div class="perf-row"><span class="perf-k">Instrument</span><span class="perf-v">Nur akustische Gitarre. Keine Perkussion, keine Trommeln, kein Chor.</span></div>
+      <div class="perf-row"><span class="perf-k">Was nicht vorkommt</span><span class="perf-v">Keine Andachtsverzögerung. Wer dieses Gebet langsam macht, macht das Gegenteil dessen, wovon es handelt.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament"><div class="ornament-line"></div><span class="ornament-star">✦ ✦ ✦</span><div class="ornament-line"></div></div>
+
+<!-- ══════════════════════════════════════════════════════════════════
+     שִׁיר ל״ה — DIE TORALESUNG DES KOHEN GADOL · CHOCHMA · MAQAM RAST
+══════════════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-35">
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">חׇכְמָה</span>
+      ל״ה
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">Chochma — חׇכְמָה · Zu wissen, was man nicht gesagt hat · Karte 35</span>
+      <span class="maqam-badge">Maqam Rast · מַקָּם רַסְת</span>
+      <span class="song-title-he">קְרִיאַת הַתּוֹרָה</span>
+      <span class="song-title-de">Mehr als das, was ich euch vorgelesen habe, steht hier geschrieben</span>
+    </div>
+    <div class="source-badge">
+      מִשְׁנָה יוֹמָא ז:א · וַיִּקְרָא ט״ז · וַיִּקְרָא כ״ג:כ״ו · בְּמִדְבַּר כ״ט:ז׳–י״א · יוֹמָא ע.
+      <span class="source-badge-de">Mischna Joma 7:1 (die Kette der Übergabe; Acharei Mot und Ach be'Assor aus der Rolle, Uwe'Assor auswendig; der Ruf יוֹתֵר מִמַּה שֶּׁקָּרִיתִי לִפְנֵיכֶם כָּתוּב כָּאן) · Wajikra 16 · Wajikra 23:26 · Bamidbar 29:7–11 · Joma 70a</span>
+    </div>
+  </div>
+  <div class="meta-strip"><div class="meta-cell"><span class="meta-k">סְפִירָה · Sefirah</span><span class="meta-v">חׇכְמָה · Chochma</span></div><div class="meta-cell"><span class="meta-k">מַקָּם · Maqam</span><span class="meta-v">Rast · מַקָּם רַסְת</span></div><div class="meta-cell"><span class="meta-k">מִשְׁקָל · Tempo</span><span class="meta-v">~54 BPM rubato · mp → mf → p</span></div><div class="meta-cell"><span class="meta-k">כְּלִי · Instrument</span><span class="meta-v">גִּיטָרָה אֲקוּסְטִית</span></div><div class="meta-cell"><span class="meta-k">מִבְנֶה · Struktur</span><span class="meta-v">Petichah · Bait I · Bait II · Pizmon · Gescher · Tikkun · Schia · Codah</span></div></div>
+  <div class="song-body">
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — חַזַּן הַכְּנֶסֶת נוֹטֵל סֵפֶר תּוֹרָה</div>
+      <div class="instrument-note">[solo acoustic guitar] [no percussion] [no drums] [no choir] Maqam Rast opening warm and clear, a scroll passing from hand to hand, rubato ~54 BPM. Gitarre: Rast öffnet warm und klar — eine Rolle geht von Hand zu Hand.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">אֲדֹנָי — חַזַּן הַכְּנֶסֶת נוֹטֵל סֵפֶר תּוֹרָה,</span>
+        <span class="line">וְנוֹתְנוֹ לְרֹאשׁ הַכְּנֶסֶת,</span>
+        <span class="line">וְרֹאשׁ הַכְּנֶסֶת לַסְּגָן,</span>
+        <span class="line">וְהַסְּגָן לְכֹהֵן גָּדוֹל.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Adonai — der Diener der Versammlung nimmt eine Torarolle,</span>
+        <span class="line">und gibt sie dem Haupt der Versammlung,</span>
+        <span class="line">und das Haupt der Versammlung dem Segan,</span>
+        <span class="line">und der Segan dem Hohepriester.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית א — עוֹמֵד וּמְקַבֵּל וְקוֹרֵא עוֹמֵד</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Rast steady, four hands and one reader. Gitarre: Rast gleichmäßig — vier Hände und ein Vorleser.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">וְכֹהֵן גָּדוֹל עוֹמֵד וּמְקַבֵּל,</span>
+        <span class="line">וְקוֹרֵא עוֹמֵד,</span>
+        <span class="line">אַחֲרֵי מוֹת — וְאַךְ בֶּעָשׂוֹר,</span>
+        <span class="line">וְאַרְבַּע יָדַיִם עַד שֶׁהִגִּיעַ לְיָדוֹ.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Und der Hohepriester steht auf und empfängt sie,</span>
+        <span class="line">und liest im Stehen,</span>
+        <span class="line">Acharei Mot — und Ach be'Assor,</span>
+        <span class="line">und vier Hände, bis sie in seine Hand kam.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — חׇכְמָה: לָדַעַת מַה שֶּׁלֹּא נִקְרָא</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Rast broadening into its most open interval. Gitarre: Rast weitet sich in sein offenstes Intervall.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">חׇכְמָה אֵינָהּ הַנִּקְרָא,</span>
+        <span class="line">חׇכְמָה הִיא לָדַעַת מַה שֶּׁנִּשְׁאַר,</span>
+        <span class="line">וְעַל כֵּן גָּלַל וְאָמַר:</span>
+        <span class="line">יוֹתֵר מִמַּה שֶּׁקָּרִיתִי — כָּתוּב כָּאן.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Chochma ist nicht das Vorgelesene,</span>
+        <span class="line">Chochma ist zu wissen, was übrig bleibt,</span>
+        <span class="line">und darum rollte er zusammen und sprach:</span>
+        <span class="line">Mehr als das, was ich gelesen habe — steht hier geschrieben.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוֹזֵר שָׁלֹשׁ פְּעָמִים · mp · mf · mp</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] [no choir] Rast refrain, two and one. Gitarre: Rast-Refrain — zwei und eins.</div>
+      <div class="refrain-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">שְׁתַּיִם — מִן הַסֵּפֶר,</span>
+          <span class="line">וְאַחַת — עַל פֶּה,</span>
+          <span class="line">וְלֹא גּוֹלְלִים לִפְנֵי הַצִּבּוּר,</span>
+          <span class="line">וְאֵין מַמְתִּינִים לוֹ.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Zwei — aus der Rolle,</span>
+          <span class="line">und eine — auswendig,</span>
+          <span class="line">und man rollt nicht vor der Gemeinde,</span>
+          <span class="line">und man lässt sie nicht warten.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — וְלָמָּה עַל פֶּה</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Rast narrowing to plain recitation. Gitarre: Rast verengt sich zur schlichten Rezitation.</div>
+      <div class="bridge-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">וְלָמָּה קָרָא אֶת הַשְּׁלִישִׁית עַל פֶּה?</span>
+          <span class="line">וְטַעַם נָתְנוּ: שֶׁאֵין גּוֹלְלִין סֵפֶר תּוֹרָה בְּצִבּוּר,</span>
+          <span class="line">וְלֹא רָצוּ שֶׁיַּמְתִּין הָעָם —</span>
+          <span class="line">וּכְבוֹד הַצִּבּוּר קוֹדֵם.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Und warum las er den dritten Abschnitt auswendig?</span>
+          <span class="line">Und man gab den Grund: man rollt keine Torarolle vor der Gemeinde,</span>
+          <span class="line">und man wollte nicht, dass das Volk wartet —</span>
+          <span class="line">und die Ehre der Gemeinde geht vor.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="berachah-box formel-box">
+      <div class="ber-tag">נֻסַּח הַהַכְרָזָה · Mischna Joma 7:1</div>
+      <div class="ber-he">וְגוֹלֵל אֶת סֵפֶר תּוֹרָה וּמַנִּיחוֹ בְּחֵיקוֹ וְאוֹמֵר: יוֹתֵר מִמַּה שֶּׁקָּרִיתִי לִפְנֵיכֶם כָּתוּב כָּאן.</div>
+      <div class="ber-kahal">וּבֶעָשׂוֹר שֶׁבְּחֻמַּשׁ הַפְּקוּדִים קוֹרֵא עַל פֶּה.</div>
+      <div class="ber-de">Und er rollt die Torarolle zusammen, legt sie an seine Brust und spricht: Mehr als das, was ich euch vorgelesen habe, steht hier geschrieben. — Und „Und am Zehnten" aus dem Buch der Zählungen liest er auswendig.</div>
+      <div class="ber-src"><strong>Status (a).</strong> Keine Berachah, sondern die überlieferte Ansage — Mischna Joma 7:1, zeichengenau. Die acht Berachot, die auf diese Lesung folgen, sind bereits vertont (Berachot-Reihe, Lieder XXIX–XXXVI); nach Regel D werden sie hier nicht wiederholt.</div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">לוֹמַר שֶׁיֵּשׁ עוֹד</div>
+          <div class="tikkun-title-de">Sagen, dass noch mehr da ist</div>
+        </div>
+        <div class="tikkun-src">מִשְׁנָה יוֹמָא ז:א</div>
+      </div>
+      <div class="tikkun-body">Am Ende einer Auskunft, einer Erklärung oder eines Vortrags <strong>ausdrücklich dazusagen, dass mehr da ist, als man gesagt hat</strong> — und nicht so tun, als sei die Sache damit erledigt. Der Kohen Gadol rollte die Rolle zusammen, legte sie an seine Brust und sagte genau diesen einen Satz, bevor er weitersprach.</div>
+      <div class="tikkun-tags"><span class="tikkun-tag">קְרִיאַת הַתּוֹרָה</span><span class="tikkun-tag">חׇכְמָה</span><span class="tikkun-tag">יוֹם הַכִּפּוּרִים</span><span class="tikkun-tag">כָּבוֹד הַצִּבּוּר</span></div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׂיא — mf · יוֹתֵר מִמַּה שֶּׁקָּרִיתִי</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Rast at full ring, three calls. Gitarre: Rast in vollem Klang — drei Rufe.</div>
+      <div class="climax-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">שְׁתַּיִם! — מִן הַסֵּפֶר!</span>
+          <span class="line">אַחַת! — עַל פֶּה!</span>
+          <span class="line">חׇכְמָה! — יוֹדַעַת! — מַה שֶּׁנִּשְׁאַר!</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Zwei! — aus der Rolle!</span>
+          <span class="line">Eine! — auswendig!</span>
+          <span class="line">Chochma! — weiß! — was übrig bleibt!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — p · וְעוֹד הַרְבֵּה כָּתוּב</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Rast settling; the scroll is closed and still full. Gitarre: Rast sinkt zurück; die Rolle ist geschlossen und immer noch voll.</div>
+      <div class="coda-box">
+        <div class="coda-whisper">וְהַסֵּפֶר בְּחֵיקוֹ — וְעוֹד הַרְבֵּה כָּתוּב.<br><em>Und die Rolle liegt an seiner Brust — und vieles steht noch geschrieben.</em></div>
+      </div>
+    </div>
+
+    <div class="perf-box">
+      <div class="perf-row"><span class="perf-k">Maqam</span><span class="perf-v"><strong>Rast</strong> durchgehend, hell und offen.</span></div>
+      <div class="perf-row"><span class="perf-k">Tempo</span><span class="perf-v">~54 BPM. Die Petichah geht Hand für Hand voran, vier Zeilen, vier Übergaben.</span></div>
+      <div class="perf-row"><span class="perf-k">Dynamik</span><span class="perf-v">mp — mf — p. Kein Fortissimo; hier wird gelesen, nicht gerufen.</span></div>
+      <div class="perf-row"><span class="perf-k">Vokalführung</span><span class="perf-v">Solo-Männerstimme. Die Formel-Box wie eine Ansage sprechen, nicht wie ein Gebet.</span></div>
+      <div class="perf-row"><span class="perf-k">Instrument</span><span class="perf-v">Nur akustische Gitarre. Keine Perkussion, keine Trommeln, kein Chor.</span></div>
+      <div class="perf-row"><span class="perf-k">Was nicht vorkommt</span><span class="perf-v">Keine Toralesungs-Kantillation. Das Lied handelt vom Satz danach, nicht von der Lesung selbst.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament"><div class="ornament-line"></div><span class="ornament-star">✦ ✦ ✦</span><div class="ornament-line"></div></div>
+
+<!-- ══════════════════════════════════════════════════════════════════
+     שִׁיר ל״ו — DAS ZUSATZOPFER DES TAGES · NETZACH · MAQAM BAYAT
+══════════════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-36">
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">נֶצַח</span>
+      ל״ו
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">Netzach — נֶצַח · Was bleibt, wenn das Große vorbei ist · Karte 36</span>
+      <span class="maqam-badge">Maqam Bayat · מַקָּם בַּיָּאת</span>
+      <span class="song-title-he">מוּסַף יוֹם הַכִּפּוּרִים</span>
+      <span class="song-title-de">Das Gewöhnliche an dem Tag, an dem alles außergewöhnlich ist</span>
+    </div>
+    <div class="source-badge">
+      בְּמִדְבַּר כ״ט:ז׳–י״א · רַמְבַּ״ם תְּמִידִין וּמוּסָפִין י · מִשְׁנָה יוֹמָא ז:ג–ד
+      <span class="source-badge-de">Bamidbar 29:7–11 (ein Stier, ein Widder, sieben Lämmer, ein Ziegenbock — מִלְּבַד חַטַּאת הַכִּפֻּרִים וְעֹלַת הַתָּמִיד) · Rambam, Hilchot Temidin uMussafin 10 · Mischna Joma 7:3–4</span>
+    </div>
+  </div>
+  <div class="meta-strip"><div class="meta-cell"><span class="meta-k">סְפִירָה · Sefirah</span><span class="meta-v">נֶצַח · Netzach</span></div><div class="meta-cell"><span class="meta-k">מַקָּם · Maqam</span><span class="meta-v">Bayat · מַקָּם בַּיָּאת</span></div><div class="meta-cell"><span class="meta-k">מִשְׁקָל · Tempo</span><span class="meta-v">~50 BPM rubato · mp · unverändert</span></div><div class="meta-cell"><span class="meta-k">כְּלִי · Instrument</span><span class="meta-v">גִּיטָרָה אֲקוּסְטִית</span></div><div class="meta-cell"><span class="meta-k">מִבְנֶה · Struktur</span><span class="meta-v">Petichah · Bait I · Bait II · Pizmon · Gescher · Tikkun · Schia · Codah</span></div></div>
+  <div class="song-body">
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — וְאַחֲרֵי הַכֹּל</div>
+      <div class="instrument-note">[solo acoustic guitar] [no percussion] [no drums] [no choir] Maqam Bayat opening patient and plain, after everything else is over, rubato ~50 BPM. Gitarre: Bayat öffnet geduldig und schlicht — nachdem alles andere vorüber ist.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">אֲדֹנָי — וְאַחֲרֵי הַכֹּל,</span>
+        <span class="line">אַחַר הַגּוֹרָל וְאַחַר הַקְּטֹרֶת,</span>
+        <span class="line">בָּא מוּסָף כְּמוֹ בְּכָל מוֹעֵד:</span>
+        <span class="line">פַּר אֶחָד, אַיִל אֶחָד, שִׁבְעָה כְבָשִׂים.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Adonai — und nach allem,</span>
+        <span class="line">nach dem Los und nach dem Räucherwerk,</span>
+        <span class="line">kommt ein Mussaf wie an jedem Fest:</span>
+        <span class="line">ein Stier, ein Widder, sieben Lämmer.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית א — הַנִּשְׁכָּח שֶׁבַּיּוֹם</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat holding, no colour added. Gitarre: Bayat hält, keine Farbe hinzugefügt.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">אֵין לוֹ סִפּוּר וְאֵין לוֹ צֶבַע,</span>
+        <span class="line">אֵין לָשׁוֹן שֶׁל זְהוֹרִית וְאֵין מִדְבָּר,</span>
+        <span class="line">וְעַל כֵּן הוּא נִשְׁכָּח בְּכָל תֵּאוּר —</span>
+        <span class="line">וּבַתּוֹרָה הוּא כָּתוּב.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Es hat keine Erzählung und keine Farbe,</span>
+        <span class="line">keine karmesinrote Zunge und keine Wüste,</span>
+        <span class="line">und darum wird es in jeder Darstellung vergessen —</span>
+        <span class="line">und in der Tora steht es geschrieben.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — נֶצַח: מַה שֶּׁנִּשְׁאָר כְּשֶׁהַגָּדוֹל עָבַר</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat unresolved, no lift. Gitarre: Bayat unaufgelöst, ohne Anstieg.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">נֶצַח אֵינוֹ הַשִּׂיא,</span>
+        <span class="line">נֶצַח הוּא מַה שֶּׁנִּשְׁאָר אַחֲרָיו,</span>
+        <span class="line">שֶׁגַּם בַּיּוֹם הַנּוֹרָא מִכֻּלָּם</span>
+        <span class="line">יֵשׁ עֲבוֹדָה שֶׁל כָּל יוֹם.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Netzach ist nicht der Höhepunkt,</span>
+        <span class="line">Netzach ist das, was nach ihm bleibt,</span>
+        <span class="line">denn auch an dem furchtbarsten aller Tage</span>
+        <span class="line">gibt es den Dienst jedes Tages.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוֹזֵר שָׁלֹשׁ פְּעָמִים · mp · mp · mp</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] [no choir] Bayat refrain, three times without any change. Gitarre: Bayat-Refrain, dreimal ohne jede Veränderung.</div>
+      <div class="refrain-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">פַּר — וְאַיִל,</span>
+          <span class="line">שִׁבְעָה — כְּבָשִׂים,</span>
+          <span class="line">כְּמוֹ בְּכָל מוֹעֵד — וּבַיּוֹם הַזֶּה,</span>
+          <span class="line">וְאֵין הַגָּדוֹל פּוֹטֵר אֶת הָרָגִיל.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Ein Stier — und ein Widder,</span>
+          <span class="line">sieben — Lämmer,</span>
+          <span class="line">wie an jedem Fest — und auch an diesem Tag,</span>
+          <span class="line">und das Große hebt das Gewöhnliche nicht auf.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — וּמִלְּבַד חַטַּאת הַכִּפֻּרִים</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat in three plain layers. Gitarre: Bayat in drei schlichten Schichten.</div>
+      <div class="bridge-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">וּמִלְּבַד חַטַּאת הַכִּפֻּרִים,</span>
+          <span class="line">וּמִלְּבַד עֹלַת הַתָּמִיד וּמִנְחָתָהּ,</span>
+          <span class="line">שָׁלֹשׁ שְׁכָבוֹת בַּיּוֹם הָאֶחָד הַזֶּה —</span>
+          <span class="line">וְכֻלָּן נִשְׂרְפוּ בְּיוֹם שֶׁאֵין אוֹכְלִין בּוֹ.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Und außer dem Sündopfer der Sühne,</span>
+          <span class="line">und außer der beständigen Olah und ihrem Speiseopfer,</span>
+          <span class="line">drei Schichten an diesem einen Tag —</span>
+          <span class="line">und alle verbrannten an einem Tag, an dem niemand isst.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">הָרָגִיל בְּיוֹם הַגָּדוֹל</div>
+          <div class="tikkun-title-de">Das Gewöhnliche am großen Tag</div>
+        </div>
+        <div class="tikkun-src">בְּמִדְבַּר כ״ט:י״א</div>
+      </div>
+      <div class="tikkun-body">Am Tag eines großen Ereignisses — Hochzeit, Prüfung, Umzug, Begräbnis — <strong>die kleinste tägliche Pflicht nicht ausfallen lassen</strong>: dasselbe Gebet, dieselbe Tablette, derselbe Anruf. Am furchtbarsten aller Tage stiegen drei Opfer nebeneinander auf, und eines davon war das ganz gewöhnliche Mussaf.</div>
+      <div class="tikkun-tags"><span class="tikkun-tag">מוּסָף</span><span class="tikkun-tag">נֶצַח</span><span class="tikkun-tag">יוֹם הַכִּפּוּרִים</span><span class="tikkun-tag">רְגִילוּת</span></div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׂיא — mf · כְּמוֹ בְּכָל מוֹעֵד</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat opening once only, then straight back. Gitarre: Bayat öffnet sich ein einziges Mal und fällt sofort zurück.</div>
+      <div class="climax-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">פַּר! — וְאַיִל!</span>
+          <span class="line">כְּמוֹ! — בְּכָל! — מוֹעֵד!</span>
+          <span class="line">נֶצַח! — נִשְׁאָר! — אַחַר הַשִּׂיא!</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Ein Stier! — und ein Widder!</span>
+          <span class="line">Wie! — an jedem! — Fest!</span>
+          <span class="line">Netzach! — bleibt! — nach dem Höhepunkt!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — p · וְהַתָּמִיד הָיָה כְּתָמִיד</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat ending on the tone it began on. Gitarre: Bayat endet auf dem Ton, mit dem es begann.</div>
+      <div class="coda-box">
+        <div class="coda-whisper">וְהַיּוֹם נִגְמַר — וְהַתָּמִיד הָיָה כְּתָמִיד.<br><em>Und der Tag ging zu Ende — und der Tamid war wie jeder Tamid.</em></div>
+      </div>
+    </div>
+
+    <div class="perf-box">
+      <div class="perf-row"><span class="perf-k">Maqam</span><span class="perf-v"><strong>Bajat</strong> durchgehend. Anschluss an Lied XXXV (Rast).</span></div>
+      <div class="perf-row"><span class="perf-k">Tempo</span><span class="perf-v">~50 BPM, unverändert von der ersten bis zur letzten Zeile.</span></div>
+      <div class="perf-row"><span class="perf-k">Dynamik</span><span class="perf-v">mp durchgehend, nur der Schia erreicht kurz mf. Der Pizmon dreimal ohne jede Änderung.</span></div>
+      <div class="perf-row"><span class="perf-k">Vokalführung</span><span class="perf-v">Solo-Männerstimme, sachlich. Keine Feierlichkeit — das ist der Inhalt.</span></div>
+      <div class="perf-row"><span class="perf-k">Instrument</span><span class="perf-v">Nur akustische Gitarre. Keine Perkussion, keine Trommeln, kein Chor.</span></div>
+      <div class="perf-row"><span class="perf-k">Was nicht vorkommt</span><span class="perf-v">Kein Nachklang des vorigen Liedes. Dieses Stück soll klingen, als käme es aus einer anderen Woche.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament"><div class="ornament-line"></div><span class="ornament-star">✦ ✦ ✦</span><div class="ornament-line"></div></div>
+<div class="sec-div">
+  <span class="sec-num">ז</span>
+  <div style="display:flex;flex-direction:column;gap:6px;">
+    <span class="sec-title-he">סֶקְצְיָה ז — סֻכּוֹת</span>
+    <span class="sec-sub">Karten 37–43 des Fahrplans · Sieben Avodot · Wasser, Weiden, Fackeln, siebzig Stiere — die dichtesten Szenen, die die Mischna überhaupt beschreibt</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════
+     שִׁיר ל״ז — DIE SIEBZIG STIERE · CHESED · MAQAM AJAM
+══════════════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-37">
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">חֶסֶד</span>
+      ל״ז
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">Chesed — חֶסֶד · Geben für die, die nicht darum bitten · Karte 37 · Sektion ז</span>
+      <span class="maqam-badge">Maqam Ajam · מַקָּם עַג׳ַם</span>
+      <span class="song-title-he">שִׁבְעִים פָּרִים</span>
+      <span class="song-title-de">Absteigend von dreizehn bis sieben — und keiner davon für uns</span>
+    </div>
+    <div class="source-badge">
+      בְּמִדְבַּר כ״ט:י״ב–ל״ד · כ״ט:ל״ה–ל״ח · סֻכָּה נ״ה:
+      <span class="source-badge-de">Bamidbar 29:12–34 (dreizehn, zwölf, elf … sieben) · Bamidbar 29:35–38 (der achte Tag) · Sukkah 55b (die siebzig Völker; das Gleichnis vom König und seinem Freund)</span>
+    </div>
+  </div>
+  <div class="meta-strip"><div class="meta-cell"><span class="meta-k">סְפִירָה · Sefirah</span><span class="meta-v">חֶסֶד · Chesed</span></div><div class="meta-cell"><span class="meta-k">מַקָּם · Maqam</span><span class="meta-v">Ajam · מַקָּם עַג׳ַם</span></div><div class="meta-cell"><span class="meta-k">מִשְׁקָל · Tempo</span><span class="meta-v">~64 BPM rubato · mf → f → p</span></div><div class="meta-cell"><span class="meta-k">כְּלִי · Instrument</span><span class="meta-v">גִּיטָרָה אֲקוּסְטִית</span></div><div class="meta-cell"><span class="meta-k">מִבְנֶה · Struktur</span><span class="meta-v">Petichah · Bait I · Bait II · Pizmon · Gescher · Tikkun · Schia · Codah</span></div></div>
+  <div class="song-body">
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — שְׁלֹשָׁה עָשָׂר בָּרִאשׁוֹן</div>
+      <div class="instrument-note">[solo acoustic guitar] [no percussion] [no drums] [no choir] Maqam Ajam opening bright and generous, pure major, a count that will go downward, rubato ~64 BPM. Gitarre: Ajam öffnet hell und großzügig, rein-dur — eine Zählung, die abwärts gehen wird.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">אֲדֹנָי — שְׁלֹשָׁה עָשָׂר בָּרִאשׁוֹן,</span>
+        <span class="line">וּשְׁנֵים עָשָׂר בַּשֵּׁנִי,</span>
+        <span class="line">וְאַחַד עָשָׂר, וַעֲשָׂרָה, וְתִשְׁעָה,</span>
+        <span class="line">וּשְׁמוֹנָה, וְשִׁבְעָה — שִׁבְעִים.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Adonai — dreizehn am ersten,</span>
+        <span class="line">und zwölf am zweiten,</span>
+        <span class="line">und elf, und zehn, und neun,</span>
+        <span class="line">und acht, und sieben — siebzig.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית א — יוֹרְדִים וְאֵינָם עוֹלִים</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Ajam descending step by step. Gitarre: Ajam steigt Schritt für Schritt ab.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">בְּכָל הַחַגִּים הַמִּסְפָּר עוֹמֵד,</span>
+        <span class="line">וְכָאן לְבַדּוֹ הוּא יוֹרֵד,</span>
+        <span class="line">וְכָל יוֹם פָּחוֹת מִן הַקּוֹדֵם —</span>
+        <span class="line">וְהַסָּךְ שִׁבְעִים.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">An allen anderen Festen bleibt die Zahl stehen,</span>
+        <span class="line">und hier allein sinkt sie,</span>
+        <span class="line">und jeder Tag weniger als der vorige —</span>
+        <span class="line">und die Summe siebzig.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — חֶסֶד: לָתֵת בְּעַד מִי שֶׁאֵינוֹ מְבַקֵּשׁ</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Ajam broadening warm and open. Gitarre: Ajam wird warm und offen weiter.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">חֶסֶד אֵינוֹ שׁוֹאֵל מִי אַתָּה,</span>
+        <span class="line">חֶסֶד נוֹתֵן בְּעַד מִי שֶׁאֵינוֹ יוֹדֵעַ,</span>
+        <span class="line">וְשִׁבְעִים פָּרִים קְרֵבִים</span>
+        <span class="line">בְּעַד שִׁבְעִים אֻמּוֹת הָעוֹלָם.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Chesed fragt nicht, wer du bist,</span>
+        <span class="line">Chesed gibt für den, der nichts davon weiß,</span>
+        <span class="line">und siebzig Stiere werden dargebracht</span>
+        <span class="line">für die siebzig Völker der Welt.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוֹזֵר שָׁלֹשׁ פְּעָמִים · mf · f · mf</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] [no choir] Ajam refrain, descending inside the line. Gitarre: Ajam-Refrain, in der Linie selbst absteigend.</div>
+      <div class="refrain-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">שְׁלֹשָׁה עָשָׂר — וְעוֹד פָּחוֹת,</span>
+          <span class="line">וְעוֹד פָּחוֹת — עַד שִׁבְעָה,</span>
+          <span class="line">שִׁבְעִים בְּיַחַד — וְלֹא לָנוּ,</span>
+          <span class="line">וְאֵין אִישׁ בָּא לְהוֹדוֹת.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Dreizehn — und wieder weniger,</span>
+          <span class="line">und wieder weniger — bis sieben,</span>
+          <span class="line">siebzig zusammen — und nicht für uns,</span>
+          <span class="line">und niemand kommt und dankt.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — וּבַשְּׁמִינִי אֶחָד</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Ajam softening to a spoken parable. Gitarre: Ajam wird weich für ein gesprochenes Gleichnis.</div>
+      <div class="bridge-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">וּבַשְּׁמִינִי — פַּר אֶחָד וְאַיִל אֶחָד,</span>
+          <span class="line">וְאָמְרוּ: מָשָׁל לְמֶלֶךְ שֶׁאָמַר לְאוֹהֲבוֹ,</span>
+          <span class="line">עֲשֵׂה לִי סְעוּדָה קְטַנָּה</span>
+          <span class="line">כְּדֵי שֶׁאֵהָנֶה מִמְּךָ.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Und am achten — ein Stier und ein Widder,</span>
+          <span class="line">und sie sagten: ein Gleichnis von einem König, der zu seinem Freund sprach,</span>
+          <span class="line">bereite mir ein kleines Mahl,</span>
+          <span class="line">damit ich mich an dir freuen kann.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">לָתֵת בְּעַד מִי שֶׁלֹּא יֵדַע</div>
+          <div class="tikkun-title-de">Für die geben, die es nie erfahren</div>
+        </div>
+        <div class="tikkun-src">סֻכָּה נ״ה:</div>
+      </div>
+      <div class="tikkun-body">Einmal <strong>etwas für Menschen tun, die es nicht erfahren und sich nicht bedanken werden</strong> — eine Spende ohne Namen, eine Reparatur an einem öffentlichen Ding, ein Brief, der eine Sache für Unbekannte leichter macht. Sieben Tage lang wurden siebzig Stiere für die Völker der Welt dargebracht, und keiner von ihnen kam und dankte.</div>
+      <div class="tikkun-tags"><span class="tikkun-tag">סֻכּוֹת</span><span class="tikkun-tag">חֶסֶד</span><span class="tikkun-tag">שִׁבְעִים אֻמּוֹת</span><span class="tikkun-tag">מוּסָף</span></div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׂיא — f · שִׁבְעִים וְלֹא לָנוּ</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Ajam at full brightness, three calls. Gitarre: Ajam in voller Helligkeit — drei Rufe.</div>
+      <div class="climax-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">שִׁבְעִים! — וְלֹא! — לָנוּ!</span>
+          <span class="line">יוֹרְדִים! — וְאֵינָם! — עוֹלִים!</span>
+          <span class="line">חֶסֶד! — נוֹתֵן! — בְּעַד אֲחֵרִים!</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Siebzig! — und nicht! — für uns!</span>
+          <span class="line">Sie sinken! — und steigen! — nicht!</span>
+          <span class="line">Chesed! — gibt! — für andere!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — p · וְנִשְׁאַר אֶחָד לָנוּ</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Ajam settling on one warm tone. Gitarre: Ajam sinkt auf einen warmen Ton.</div>
+      <div class="coda-box">
+        <div class="coda-whisper">וְהַשִּׁבְעִים כָּלוּ — וְנִשְׁאַר אֶחָד לָנוּ.<br><em>Und die siebzig sind zu Ende — und einer blieb für uns.</em></div>
+      </div>
+    </div>
+
+    <div class="perf-box">
+      <div class="perf-row"><span class="perf-k">Maqam</span><span class="perf-v"><strong>Ajam</strong> durchgehend, rein-dur, ohne Molleintrübung.</span></div>
+      <div class="perf-row"><span class="perf-k">Tempo</span><span class="perf-v">~64 BPM — der Sprung aus Sektion ו heraus muss hörbar sein.</span></div>
+      <div class="perf-row"><span class="perf-k">Dynamik</span><span class="perf-v">mf — f — p. Der Pizmon soll in der Linie selbst absteigen.</span></div>
+      <div class="perf-row"><span class="perf-k">Vokalführung</span><span class="perf-v">Solo-Männerstimme, offen. Die Petichah zählt herunter, ohne langsamer zu werden.</span></div>
+      <div class="perf-row"><span class="perf-k">Instrument</span><span class="perf-v">Nur akustische Gitarre. Keine Perkussion, keine Trommeln, kein Chor.</span></div>
+      <div class="perf-row"><span class="perf-k">Was nicht vorkommt</span><span class="perf-v">Keine Festfreude. Dieses Lied handelt von einer Gabe, für die niemand dankt.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament"><div class="ornament-line"></div><span class="ornament-star">✦ ✦ ✦</span><div class="ornament-line"></div></div>
+
+<!-- ══════════════════════════════════════════════════════════════════
+     שִׁיר ל״ח — DIE WASSERLIBATION · BINAH · MAQAM BAYAT
+══════════════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-38">
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">בִּינָה</span>
+      ל״ח
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">Binah — בִּינָה · Ein Gebot, das nicht geschrieben steht · Karte 38</span>
+      <span class="maqam-badge">Maqam Bayat · מַקָּם בַּיָּאת</span>
+      <span class="song-title-he">נִסּוּךְ הַמַּיִם</span>
+      <span class="song-title-de">Hebe deine Hand — damit wir sehen, dass du es wirklich gießt</span>
+    </div>
+    <div class="source-badge">
+      מִשְׁנָה סֻכָּה ד:ט–י · תַּעֲנִית ב: – ג. · יְרוּשַׁלְמִי סֻכָּה ד:א
+      <span class="source-badge-de">Mischna Sukkah 4:9 (die goldene Flasche mit drei Log aus dem Schiloach; das Wassertor; die zwei silbernen Becken mit zwei feinen Öffnungen; der Ruf הַגְבֵּהַּ יָדֶךָ) · Sukkah 4:10 · Ta'anit 2b–3a und Jeruschalmi Sukkah 4:1 (die Ableitung ist strittig)</span>
+    </div>
+  </div>
+  <div class="meta-strip"><div class="meta-cell"><span class="meta-k">סְפִירָה · Sefirah</span><span class="meta-v">בִּינָה · Binah</span></div><div class="meta-cell"><span class="meta-k">מַקָּם · Maqam</span><span class="meta-v">Bayat · מַקָּם בַּיָּאת</span></div><div class="meta-cell"><span class="meta-k">מִשְׁקָל · Tempo</span><span class="meta-v">~58 BPM rubato · mp → f → p</span></div><div class="meta-cell"><span class="meta-k">כְּלִי · Instrument</span><span class="meta-v">גִּיטָרָה אֲקוּסְטִית</span></div><div class="meta-cell"><span class="meta-k">מִבְנֶה · Struktur</span><span class="meta-v">Petichah · Bait I · Bait II · Pizmon · Gescher · Tikkun · Schia · Codah</span></div></div>
+  <div class="song-body">
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — צְלוֹחִית שֶׁל זָהָב</div>
+      <div class="instrument-note">[solo acoustic guitar] [no percussion] [no drums] [no choir] Maqam Bayat opening deep and expectant, water carried uphill, rubato ~58 BPM. Gitarre: Bayat öffnet tief und erwartungsvoll — Wasser wird bergauf getragen.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">אֲדֹנָי — צְלוֹחִית שֶׁל זָהָב מַחֲזֶקֶת שְׁלֹשֶׁת לֻגִּים,</span>
+        <span class="line">הָיָה מְמַלֵּא מִן הַשִּׁלּוֹחַ,</span>
+        <span class="line">הִגִּיעוּ לְשַׁעַר הַמַּיִם —</span>
+        <span class="line">תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Adonai — eine goldene Flasche, die drei Log fasst,</span>
+        <span class="line">füllte er aus dem Schiloach,</span>
+        <span class="line">sie kamen zum Wassertor —</span>
+        <span class="line">man blies Tekiah, Teruah und Tekiah.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית א — שְׁנֵי סְפָלִים וּשְׁנֵי חֳטָמִין</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat plain and precise, two channels side by side. Gitarre: Bayat schlicht und genau — zwei Kanäle nebeneinander.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">עָלָה בַּכֶּבֶשׁ וּפָנָה לִשְׂמֹאלוֹ,</span>
+        <span class="line">שְׁנֵי סְפָלִים שֶׁל כֶּסֶף הָיוּ שָׁם,</span>
+        <span class="line">מְנֻקָּבִין כְּמִין שְׁנֵי חֳטָמִין דַּקִּין,</span>
+        <span class="line">אֶחָד מְעֻבֶּה וְאֶחָד דַּק — כְּדֵי שֶׁיִּכְלוּ כְּאֶחָד.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Er stieg die Rampe hinauf und wandte sich nach links,</span>
+        <span class="line">zwei silberne Becken standen dort,</span>
+        <span class="line">durchbohrt wie zwei feine Nasen,</span>
+        <span class="line">die eine weiter, die andere enger — damit beide zugleich leer würden.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — בִּינָה: הַמִּצְוָה שֶׁאֵינָהּ כְּתוּבָה</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat deepening, unresolved. Gitarre: Bayat vertieft sich, unaufgelöst.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">בִּינָה אֵינָהּ קוֹרֵאת בַּפָּסוּק,</span>
+        <span class="line">בִּינָה שׁוֹמַעַת בֵּין הָאוֹתִיּוֹת,</span>
+        <span class="line">וְנִסּוּךְ הַמַּיִם אֵינוֹ כָּתוּב —</span>
+        <span class="line">וּמַחְלֹקֶת הִיא מֵאַיִן.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Bina liest nicht im Vers,</span>
+        <span class="line">Bina hört zwischen den Buchstaben,</span>
+        <span class="line">und die Wasserlibation steht nicht geschrieben —</span>
+        <span class="line">und woher sie kommt, ist strittig.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוֹזֵר שָׁלֹשׁ פְּעָמִים · mp · mf · mp</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] [no choir] Bayat refrain, two streams that end together. Gitarre: Bayat-Refrain — zwei Ströme, die zugleich enden.</div>
+      <div class="refrain-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">מַיִם — וְלֹא יַיִן בִּלְבַד,</span>
+          <span class="line">מַעֲרָבִי — שֶׁל מַיִם,</span>
+          <span class="line">מִזְרָחִי — שֶׁל יַיִן,</span>
+          <span class="line">וּשְׁנֵיהֶם כָּלִים בְּבַת אַחַת.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Wasser — und nicht Wein allein,</span>
+          <span class="line">das westliche — für das Wasser,</span>
+          <span class="line">das östliche — für den Wein,</span>
+          <span class="line">und beide werden zugleich leer.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — מַחְלֹקֶת בַּדְּרָשָׁה</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat flat and spoken; three opinions, no decision. Gitarre: Bayat flach und gesprochen; drei Meinungen, keine Entscheidung.</div>
+      <div class="bridge-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">יֵשׁ שֶׁלָּמְדוּ מֵאוֹתִיּוֹת יְתֵרוֹת,</span>
+          <span class="line">וְיֵשׁ שֶׁאָמְרוּ: הֲלָכָה לְמֹשֶׁה מִסִּינַי,</span>
+          <span class="line">וְיֵשׁ שֶׁאָמְרוּ: תַּקָּנַת נְבִיאִים —</span>
+          <span class="line">וְלֹא הֻכְרַע.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Manche leiteten sie aus überzähligen Buchstaben ab,</span>
+          <span class="line">und manche sagten: eine Halachah an Mosche vom Sinai,</span>
+          <span class="line">und manche sagten: eine Anordnung der Propheten —</span>
+          <span class="line">und es wurde nicht entschieden.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="berachah-box formel-box">
+      <div class="ber-tag">קְרִיאָה לַמְנַסֵּךְ · Mischna Sukkah 4:9</div>
+      <div class="ber-he">וְלַמְנַסֵּךְ אוֹמְרִים לוֹ: הַגְבֵּהַּ יָדֶךָ.</div>
+      <div class="ber-kahal">שֶׁפַּעַם אַחַת נִסֵּךְ אֶחָד עַל גַּבֵּי רַגְלָיו, וּרְגָמוּהוּ כָּל הָעָם בְּאֶתְרוֹגֵיהֶן.</div>
+      <div class="ber-de">Und dem, der die Libation vollzieht, sagen sie: Hebe deine Hand. — Denn einmal goss einer sie über seine Füße, und das ganze Volk bewarf ihn mit seinen Etrogim.</div>
+      <div class="ber-src"><strong>Status (a).</strong> Keine Berachah, sondern der überlieferte Zuruf — Mischna Sukkah 4:9, zeichengenau samt Begründung. Die Halachah verlangte hier ausdrücklich <em>Sichtbarkeit</em>: der Priester musste die Hand heben, damit alle sahen, dass das Wasser wirklich ins Becken lief.</div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">לוֹמַר שֶׁזֶּה מִנְהָג</div>
+          <div class="tikkun-title-de">Sagen, dass es ein Brauch ist</div>
+        </div>
+        <div class="tikkun-src">תַּעֲנִית ב: – ג. · מִשְׁנָה סֻכָּה ד:ט</div>
+      </div>
+      <div class="tikkun-body">Etwas, das man tut, <strong>ohne dass es geschrieben steht</strong> — ein Familienbrauch, eine eigene Regel, eine Gewohnheit im Haus — einmal offen als das benennen, was es ist: nicht Gesetz, sondern Brauch. Und es dann weiter tun. Die Wasserlibation stand in keinem Vers, und sie wurde sieben Tage lang mit Trompeten begangen.</div>
+      <div class="tikkun-tags"><span class="tikkun-tag">נִסּוּךְ הַמַּיִם</span><span class="tikkun-tag">בִּינָה</span><span class="tikkun-tag">סֻכּוֹת</span><span class="tikkun-tag">מַחְלֹקֶת</span></div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׂיא — f · הַגְבֵּהַּ יָדֶךָ</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat at full force, three calls. Gitarre: Bayat mit voller Kraft — drei Rufe.</div>
+      <div class="climax-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">הַגְבֵּהַּ! — יָדֶךָ!</span>
+          <span class="line">מַיִם! — וְיַיִן! — כְּאֶחָד!</span>
+          <span class="line">בִּינָה! — שׁוֹמַעַת! — בֵּין הָאוֹתִיּוֹת!</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Hebe! — deine Hand!</span>
+          <span class="line">Wasser! — und Wein! — zugleich!</span>
+          <span class="line">Bina! — hört! — zwischen den Buchstaben!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — p · וְהַגֶּשֶׁם עוֹד לֹא בָּא</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Bayat left unresolved; the rain has not come yet. Gitarre: Bayat bleibt unaufgelöst; der Regen ist noch nicht gekommen.</div>
+      <div class="coda-box">
+        <div class="coda-whisper">וּשְׁנֵי הַסְּפָלִים רֵיקִים — וְהַגֶּשֶׁם עוֹד לֹא בָּא.<br><em>Und die beiden Becken sind leer — und der Regen ist noch nicht gekommen.</em></div>
+      </div>
+    </div>
+
+    <div class="perf-box">
+      <div class="perf-row"><span class="perf-k">Maqam</span><span class="perf-v"><strong>Bajat</strong> durchgehend. Anschluss an Lied XXXVII (Ajam).</span></div>
+      <div class="perf-row"><span class="perf-k">Tempo</span><span class="perf-v">~58 BPM. Bait I genau und trocken, ohne Rubato-Dehnung.</span></div>
+      <div class="perf-row"><span class="perf-k">Dynamik</span><span class="perf-v">mp — f — p. Der Schia ist der lauteste Punkt der Sektion ז bisher.</span></div>
+      <div class="perf-row"><span class="perf-k">Vokalführung</span><span class="perf-v">Solo-Männerstimme. Der Gescher gesprochen; die drei Meinungen gleich lang und gleich laut.</span></div>
+      <div class="perf-row"><span class="perf-k">Instrument</span><span class="perf-v">Nur akustische Gitarre. Keine Perkussion, keine Trommeln, kein Chor.</span></div>
+      <div class="perf-row"><span class="perf-k">Was nicht vorkommt</span><span class="perf-v">Kein Wasserklang, kein Gießen, keine Trompeten. Und keine Auflösung am Schluss.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament"><div class="ornament-line"></div><span class="ornament-star">✦ ✦ ✦</span><div class="ornament-line"></div></div>
+
+<!-- ══════════════════════════════════════════════════════════════════
+     שִׁיר ל״ט — DIE WEIDEN UM DEN ALTAR · MALCHUT · MAQAM HIJAZ
+══════════════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-39">
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">מַלְכוּת</span>
+      ל״ט
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">Malchut — מַלְכוּת · Weder Geschmack noch Geruch — und sie umkreist den Altar · Karte 39</span>
+      <span class="maqam-badge">Maqam Hijaz · מַקָּם חִג׳ַאז</span>
+      <span class="song-title-he">עֲרָבָה סְבִיב הַמִּזְבֵּחַ</span>
+      <span class="song-title-de">Elf Ellen hoch aus Moza, und die Spitzen über den Altar gebeugt</span>
+    </div>
+    <div class="source-badge">
+      מִשְׁנָה סֻכָּה ד:ה · תְּהִלִּים קי״ח:כ״ה · סֻכָּה מ״ה. – מ״ה:
+      <span class="source-badge-de">Mischna Sukkah 4:5 (Moza; die Weidenruten an den Altarseiten; ein Umgang täglich, sieben am siebten; der Ruf beim Weggehen) · Tehillim 118:25 · Sukkah 45a–b (die Höhe der Ruten)</span>
+    </div>
+  </div>
+  <div class="meta-strip"><div class="meta-cell"><span class="meta-k">סְפִירָה · Sefirah</span><span class="meta-v">מַלְכוּת · Malchut</span></div><div class="meta-cell"><span class="meta-k">מַקָּם · Maqam</span><span class="meta-v">Hijaz · מַקָּם חִג׳ַאז</span></div><div class="meta-cell"><span class="meta-k">מִשְׁקָל · Tempo</span><span class="meta-v">~68 BPM rubato · mf → f → p</span></div><div class="meta-cell"><span class="meta-k">כְּלִי · Instrument</span><span class="meta-v">גִּיטָרָה אֲקוּסְטִית</span></div><div class="meta-cell"><span class="meta-k">מִבְנֶה · Struktur</span><span class="meta-v">Petichah · Bait I · Bait II · Pizmon · Gescher · Tikkun · Schia · Codah</span></div></div>
+  <div class="song-body">
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — מָקוֹם הָיָה לְמַטָּה מִירוּשָׁלַיִם</div>
+      <div class="instrument-note">[solo acoustic guitar] [no percussion] [no drums] [no choir] Maqam Hijaz opening quick and physical, men going down to cut branches, rubato ~68 BPM. Gitarre: Hidschaz öffnet rasch und körperlich — Männer steigen hinab, um Zweige zu schneiden.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">אֲדֹנָי — מָקוֹם הָיָה לְמַטָּה מִירוּשָׁלַיִם וְנִקְרָא מוֹצָא,</span>
+        <span class="line">יוֹרְדִין לְשָׁם וּמְלַקְּטִין מַרְבִיּוֹת שֶׁל עֲרָבָה,</span>
+        <span class="line">וּבָאִין וְזוֹקְפִין אוֹתָן בְּצִדֵּי הַמִּזְבֵּחַ,</span>
+        <span class="line">וְרָאשֵׁיהֶן כְּפוּפִין עַל גַּבֵּי הַמִּזְבֵּחַ.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Adonai — es gab einen Ort unterhalb von Jeruschalajim, Moza genannt,</span>
+        <span class="line">sie stiegen dorthin hinab und sammelten Weidenruten,</span>
+        <span class="line">und kamen und stellten sie an die Seiten des Altars,</span>
+        <span class="line">und ihre Spitzen waren über den Altar gebeugt.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית א — פַּעַם אַחַת וְשֶׁבַע</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Hijaz circling, the same figure returning. Gitarre: Hidschaz kreist, dieselbe Figur kehrt wieder.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ,</span>
+        <span class="line">וּבְכָל יוֹם מַקִּיפִין אֶת הַמִּזְבֵּחַ פַּעַם אַחַת,</span>
+        <span class="line">וְאוֹתוֹ הַיּוֹם — שֶׁבַע פְּעָמִים,</span>
+        <span class="line">וְהָעֲרָבָה עוֹמֶדֶת וְאֵינָהּ נִטֶּלֶת.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Man blies Tekiah, Teruah und Tekiah,</span>
+        <span class="line">und an jedem Tag umkreisten sie den Altar einmal,</span>
+        <span class="line">und an jenem Tag — siebenmal,</span>
+        <span class="line">und die Weide steht und wird nicht in die Hand genommen.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — מַלְכוּת: מַה שֶּׁאֵין בּוֹ טַעַם וְאֵין בּוֹ רֵיחַ</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Hijaz royal but bare. Gitarre: Hidschaz königlich, aber kahl.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+        <span class="line">מַלְכוּת אֵין בָּהּ טַעַם,</span>
+        <span class="line">מַלְכוּת אֵין בָּהּ רֵיחַ,</span>
+        <span class="line">וְהִיא הָאַחֲרוֹנָה בָּאַרְבָּעָה —</span>
+        <span class="line">וְהִיא לְבַדָּהּ מַקֶּפֶת אֶת הַמִּזְבֵּחַ.</span>
+        </div>
+        <div class="lyrics-de">
+        <span class="line">Malchut hat keinen Geschmack,</span>
+        <span class="line">Malchut hat keinen Geruch,</span>
+        <span class="line">und sie ist die letzte unter den vieren —</span>
+        <span class="line">und sie allein umkreist den Altar.</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוֹזֵר שָׁלֹשׁ פְּעָמִים · mf · f · mf</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] [no choir] Hijaz refrain, circling, three passes. Gitarre: Hidschaz-Refrain, kreisend — drei Durchgänge.</div>
+      <div class="refrain-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">אַחַת — בְּכָל יוֹם,</span>
+          <span class="line">שֶׁבַע — בָּאַחֲרוֹן,</span>
+          <span class="line">עֲרָבָה סְבִיב — וְלֹא בַּיָּד,</span>
+          <span class="line">וְהַמִּזְבֵּחַ בָּאֶמְצַע.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Einmal — an jedem Tag,</span>
+          <span class="line">siebenmal — am letzten,</span>
+          <span class="line">die Weide ringsum — und nicht in der Hand,</span>
+          <span class="line">und der Altar in der Mitte.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — בִּשְׁעַת פְּטִירָתָן</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Hijaz slowing for the parting call, two readings left standing. Gitarre: Hidschaz wird langsamer für den Abschiedsruf; zwei Lesarten bleiben stehen.</div>
+      <div class="bridge-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">בִּשְׁעַת פְּטִירָתָן מָה הֵן אוֹמְרִים?</span>
+          <span class="line">יְפִי לְךָ מִזְבֵּחַ, יְפִי לְךָ מִזְבֵּחַ.</span>
+          <span class="line">רַבִּי אֱלִיעֶזֶר אוֹמֵר: לְיָהּ וּלְךָ, מִזְבֵּחַ —</span>
+          <span class="line">וּשְׁתֵּי הַגִּרְסָאוֹת עוֹמְדוֹת.</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Beim Weggehen — was sagten sie?</span>
+          <span class="line">Schönheit dir, Altar; Schönheit dir, Altar.</span>
+          <span class="line">Rabbi Eliëser sagt: Ihm und dir, Altar —</span>
+          <span class="line">und beide Lesarten bleiben stehen.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="berachah-box formel-box">
+      <div class="ber-tag">נֻסַּח הַהַקָּפָה · Mischna Sukkah 4:5</div>
+      <div class="ber-he">אָנָּא אֲדֹנָי הוֹשִׁיעָה נָּא, אָנָּא אֲדֹנָי הַצְלִיחָה נָא.</div>
+      <div class="ber-kahal">רַבִּי יְהוּדָה אוֹמֵר: אֲנִי וָהוּ הוֹשִׁיעָה נָּא.</div>
+      <div class="ber-de">Bitte, Adonai, rette doch; bitte, Adonai, lass gelingen. — Rabbi Jehuda sagt: Ani waHu, rette doch.</div>
+      <div class="ber-src"><strong>Status (a).</strong> Keine Berachah, sondern der Ruf beim Umgang um den Altar — Mischna Sukkah 4:5, mit <strong>Tehillim 118:25</strong> als Grundvers. Die Mischna schreibt dort <em>אָנָּא ה׳</em>; nach Projektnorm steht hier <strong>אֲדֹנָי</strong>. Die Lesart des R. Jehuda <em>אֲנִי וָהוּ</em> steht daneben und wird nicht ausgeglichen — sie ist eine eigene, seit je diskutierte Überlieferung.</div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">לְהַעֲמִיד אֶת חֲסַר הַטַּעַם בַּמֶּרְכָּז</div>
+          <div class="tikkun-title-de">Das Geschmacklose in die Mitte stellen</div>
+        </div>
+        <div class="tikkun-src">מִשְׁנָה סֻכָּה ד:ה</div>
+      </div>
+      <div class="tikkun-body">Etwas, das <strong>weder Geschmack noch Geruch hat</strong> — die langweiligste Aufgabe, den unscheinbarsten Menschen im Raum, den Teil der Arbeit, den niemand sehen will — einmal bewusst in die Mitte stellen und ihn zuerst behandeln. Die Arawah wird nicht einmal in die Hand genommen; sie steht am Altar, und um sie herum geht der Umzug.</div>
+      <div class="tikkun-tags"><span class="tikkun-tag">עֲרָבָה</span><span class="tikkun-tag">מַלְכוּת</span><span class="tikkun-tag">סֻכּוֹת</span><span class="tikkun-tag">הַקָּפָה</span></div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׂיא — f · אַחַת וְשֶׁבַע</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Hijaz at full force, three calls. Gitarre: Hidschaz mit voller Kraft — drei Rufe.</div>
+      <div class="climax-box">
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+          <span class="line">אַחַת! — וְשֶׁבַע!</span>
+          <span class="line">יְפִי! — לְךָ! — מִזְבֵּחַ!</span>
+          <span class="line">מַלְכוּת! — מַקֶּפֶת! — וְאֵינָהּ נִטֶּלֶת!</span>
+          </div>
+          <div class="lyrics-de">
+          <span class="line">Einmal! — und siebenmal!</span>
+          <span class="line">Schönheit! — dir! — Altar!</span>
+          <span class="line">Malchut! — umkreist! — und wird nicht genommen!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — p · וְהָעָם הָלַךְ</div>
+      <div class="instrument-note">[acoustic guitar] [no percussion] Hijaz stopping; the branches stay, the people go. Gitarre: Hidschaz hält an; die Zweige bleiben, die Menschen gehen.</div>
+      <div class="coda-box">
+        <div class="coda-whisper">וְהָעֲרָבוֹת נִשְׁאֲרוּ — וְהָעָם הָלַךְ.<br><em>Und die Weiden blieben — und das Volk ging.</em></div>
+      </div>
+    </div>
+
+    <div class="perf-box">
+      <div class="perf-row"><span class="perf-k">Maqam</span><span class="perf-v"><strong>Hidschaz</strong> durchgehend. Anschluss an Lied XXXVIII (Bajat).</span></div>
+      <div class="perf-row"><span class="perf-k">Tempo</span><span class="perf-v">~68 BPM, das schnellste Lied dieser Lieferung. Der Pizmon kreist hörbar.</span></div>
+      <div class="perf-row"><span class="perf-k">Dynamik</span><span class="perf-v">mf — f — p. Der Gescher wird langsamer, nicht leiser.</span></div>
+      <div class="perf-row"><span class="perf-k">Vokalführung</span><span class="perf-v">Solo-Männerstimme. Der Doppelruf <em>jefi lecha misbe'ach</em> zweimal identisch, ohne Steigerung.</span></div>
+      <div class="perf-row"><span class="perf-k">Instrument</span><span class="perf-v">Nur akustische Gitarre. Keine Perkussion, keine Trommeln, kein Chor.</span></div>
+      <div class="perf-row"><span class="perf-k">Was nicht vorkommt</span><span class="perf-v">Kein Prozessionsschritt im Rhythmus, keine Menge, kein Schofar. Der Umgang steht im Text.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="check-box">
+  <div class="sources-title">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung · שִׁירִים ל״ד–ל״ט</div>
+  <div class="chk">
+    <div class="chk-head">‏· כַּרְטִיס כ״ח — כְּבָר מוּשָׁר<span class="tag-ok">bestätigt</span><span class="chk-de">Warum diese Lieferung bei Karte 34 beginnt</span></div>
+    <div class="chk-body">Die Anfrage lautete auf die Karten 34–39 — sechs statt fünf. Alle sechs sind offen, deshalb sind alle sechs vertont. Mit Lied XXXVI ist <strong>Sektion ו vollständig</strong>: die zehn Avodot des Jom Kippur, die im Fahrplan als größte Lücke ausgewiesen waren, sind damit alle gesungen.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· מַעֲמַד הַבְּרָכוֹת — a · a · c · c · a · a<span class="tag-ok">bestätigt</span><span class="chk-de">Pflichtpunkt: vier belegte Formeln, zwei ohne Text</span></div>
+    <div class="chk-body">Karten 34, 35, 38 und 39 → <strong>(a)</strong>: das kurze Gebet (Joma 53b), die Ansage über die Rolle (Joma 7:1), der Zuruf <em>הַגְבֵּהַּ יָדֶךָ</em> (Sukkah 4:9) und der Hakafah-Ruf (Sukkah 4:5). Karten 36 und 37 → <strong>(c)</strong>: für die Mussafim ist kein Wortlaut überliefert, und es wurde keiner rekonstruiert.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· תְּפִלָּה קְצָרָה — בַּבְלִי מוּל יְרוּשַׁלְמִי<span class="tag-ok">bestätigt</span><span class="chk-de">Zwei Fassungen, beide stehen gelassen</span></div>
+    <div class="chk-body">Die Mischna (Joma 5:1) bezeugt nur die Praxis: <em>וְלֹא הָיָה מַאֲרִיךְ בִּתְפִלָּתוֹ שֶׁלֹּא לְהַבְעִית אֶת יִשְׂרָאֵל</em>. Den Wortlaut geben zwei Quellen verschieden: <strong>Joma 53b</strong> im Namen Raws sehr kurz — <em>שֶׁתְּהֵא הַשָּׁנָה הַזֹּאת גְּשׁוּמָה וּשְׁחוּנָה</em>; der <strong>Jeruschalmi Joma 5:2</strong> deutlich länger, mit Jahr der niedrigen Preise, der Sättigung, des Handels und der Bitte, dass Israel einander nicht bedürfe. Die kurze Fassung steht in der Box, die lange im Gescher — ausgeglichen wird nichts.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· יוֹתֵר מִמַּה שֶּׁקָּרִיתִי<span class="tag-ok">bestätigt</span><span class="chk-de">Die Leitstelle von Lied XXXV, wortgleich</span></div>
+    <div class="chk-body"><strong>Mischna Joma 7:1</strong>: der Diener der Versammlung gibt die Rolle dem Haupt der Versammlung, dieser dem Segan, der Segan dem Hohepriester — vier Hände. Er liest im Stehen Acharei Mot und Ach be'Assor, <em>rollt die Rolle zusammen, legt sie an seine Brust und spricht: mehr als das, was ich euch vorgelesen habe, steht hier geschrieben</em>, und den dritten Abschnitt liest er auswendig. Der Grund dafür — man rollt keine Torarolle vor der Gemeinde — ist als <em>Begründung der Ausleger</em> gekennzeichnet, nicht als Mischna.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· מוּסַף יוֹם הַכִּפּוּרִים<span class="tag-ok">bestätigt</span><span class="chk-de">Der stille Befund von Lied XXXVI</span></div>
+    <div class="chk-body"><strong>Bamidbar 29:7–11</strong>: ein Stier, ein Widder, sieben Lämmer, ein Ziegenbock — <em>מִלְּבַד חַטַּאת הַכִּפֻּרִים וְעֹלַת הַתָּמִיד וּמִנְחָתָהּ</em>. Drei Schichten an einem Tag, und alle verbrannten an einem Tag, an dem niemand isst. Der Gescher wiederholt bewusst nicht die Formulierung aus Lied XXIV (Mussaf Rosch HaSchanah), obwohl beide Karten dasselbe <em>milvad</em> tragen.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· שִׁבְעִים פָּרִים · מָשָׁל לְמֶלֶךְ<span class="tag-ok">bestätigt</span><span class="chk-de">Die Leitstelle von Lied XXXVII</span></div>
+    <div class="chk-body"><strong>Bamidbar 29:12–34</strong>: dreizehn, zwölf, elf, zehn, neun, acht, sieben — zusammen siebzig. <strong>Sukkah 55b</strong> deutet sie auf die siebzig Völker und bringt das Gleichnis vom König, der zu seinem Freund sagt: bereite mir ein kleines Mahl, damit ich mich an dir freuen kann — für den achten Tag mit seinem einen Stier. Beides steht im Lied.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· הַגְבֵּהַּ יָדֶךָ<span class="tag-ok">bestätigt</span><span class="chk-de">Die Formel von Lied XXXVIII, mit ihrer Begründung</span></div>
+    <div class="chk-body"><strong>Mischna Sukkah 4:9</strong>: eine goldene Flasche mit drei Log aus dem Schiloach, das Wassertor mit Tekiah–Teruah–Tekiah, die Rampe und die Wendung nach links, zwei silberne Becken mit zwei feinen Öffnungen — <em>eine weiter, eine enger, damit beide zugleich leer würden</em>. Und dem Priester rief man zu: <strong>הַגְבֵּהַּ יָדֶךָ</strong>, denn einmal goss einer über seine Füße, und das Volk bewarf ihn mit Etrogim. Die Halachah verlangte hier ausdrücklich Sichtbarkeit.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· מֵאַיִן נִסּוּךְ הַמַּיִם<span class="tag-open">offen</span><span class="chk-de">Die Ableitung bleibt strittig</span></div>
+    <div class="chk-body"><strong>Ta'anit 2b–3a</strong> und <strong>Jeruschalmi Sukkah 4:1</strong>: manche leiten sie aus überzähligen Buchstaben ab, manche sagen Halachah leMosche miSinai, manche eine Anordnung der Propheten. Der Gescher nennt alle drei und entscheidet nicht — nach Regel 12 und in Übereinstimmung mit Punkt 2 der Fahrplan-Quellenprüfung.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· יְפִי לְךָ מִזְבֵּחַ<span class="tag-ok">bestätigt</span><span class="chk-de">Der Gescher von Lied XXXIX, mit zwei Lesarten</span></div>
+    <div class="chk-body"><strong>Mischna Sukkah 4:5</strong>: Weidenruten aus Moza, an die Altarseiten gestellt, die Spitzen darüber gebeugt; ein Umgang täglich, sieben am siebten Tag; beim Weggehen <em>יְפִי לְךָ מִזְבֵּחַ</em>, und Rabbi Eliëser sagt <em>לְיָהּ וּלְךָ, מִזְבֵּחַ</em>. Beide Lesarten stehen im Lied nebeneinander. <strong>Sukkah 45a–b</strong> gibt die Höhe der Ruten mit elf Ellen an.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· שֵׁם הַשֵּׁם בַּפְּסוּקִים<span class="tag-ok">bestätigt</span><span class="chk-de">Zwei Ersetzungen nach Projektnorm</span></div>
+    <div class="chk-body">In der Formel von Lied XXXIV schreibt der Bawli <em>ה׳ אֱלֹהֵינוּ</em>, in der von Lied XXXIX schreibt die Mischna <em>אָנָּא ה׳</em> (Tehillim 118:25). Beide stehen hier nach Projektnorm als <strong>אֲדֹנָי</strong>; die Ersetzungen sind in den Boxen ausgewiesen und betreffen nur die Schreibung.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· מַקָּמִים · BPM<span class="tag-ok">bestätigt</span><span class="chk-de">Kanon und Sektionsspannen eingehalten</span></div>
+    <div class="chk-body">Jesod → Saba, Chochma → Rast, Netzach → Bajat, Chesed → Ajam, Bina → Bajat, Malchut → Hidschaz — <strong>sechs von sechs kanonisch</strong>. BPM 48 · 54 · 50 · 64 · 58 · 68; die Karten 34–36 liegen in der Spanne 44–56 der Sektion ו, die Karten 37–39 in 52–72 der Sektion ז. Keine zwei aufeinanderfolgenden gleich, und der Anschluss an Lied XXXIII (56, Hidschaz) ist in Tempo und Maqam verschieden.</div>
+  </div>
+  <div class="chk">
+    <div class="chk-head">‏· תַּרְחִישִׁים<span class="tag-ok">bestätigt</span><span class="chk-de">Keine Hörerszenarien</span></div>
+    <div class="chk-body">Nach Projektnorm enthalten diese sechs Lieder <strong>keine</strong> vier Hörerszenarien. Jedes trägt eine <em>Aufführungshinweise</em>-Box mit sechs Feldern.</div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-world">הַשְׁלָמוֹת ל״ד–ל״ט · סֶקְצְיָה ו הֻשְׁלְמָה · סֶקְצְיָה ז נִפְתְּחָה</div>
+  <div class="footer-chain">יְסוֹד → חׇכְמָה → נֶצַח → חֶסֶד → בִּינָה → מַלְכוּת</div>
+  <div class="footer-de">
+    Sephardische Autorität · Maqam-Tradition: Aleppo, Jerusalem ·
+    Instrument: Akustische Gitarre, solo · Quellen: Mischna Joma 5 und 7 · Mischna Sukkah 4 ·
+    Talmud Joma 53b und 70a · Sukkah 45a–b und 55b · Ta'anit 2b–3a ·
+    Jeruschalmi Joma 5:2 und Sukkah 4:1 · Bamidbar 29 · Tehillim 118:25 ·
+    Tetragramm durchgängig als אֲדֹנָי · Maschiach ben David · Nussach Zadoq
+    <br><br>
+    <em>Ein Gebet, das kurz bleibt, damit draußen niemand erschrickt. Ein Satz nach der
+    Lesung: mehr als das steht hier geschrieben. Ein Mussaf, das niemand erzählt, an dem
+    Tag, von dem alle erzählen. Siebzig Stiere für Völker, die nicht danken. Ein Wasser,
+    das in keinem Vers steht und mit Trompeten gegossen wird. Und ein Zweig ohne Geschmack
+    und ohne Geruch, um den herum sieben Umgänge gehen.</em>
+  </div>
+  <div class="footer-amen">וּבָנִינוּ הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ — אָמֵן</div>
+</footer>
+
+</div>
+</body>
+</html>
