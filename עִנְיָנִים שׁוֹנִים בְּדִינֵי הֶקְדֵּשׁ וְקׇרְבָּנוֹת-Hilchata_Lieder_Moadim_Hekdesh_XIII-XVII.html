@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="he-IL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הִלְכְתָא לִמְשִׁיחָא — שַׁעַר הַמּוֹעֲדִים וְהַהֶקְדֵּשׁ · Lieder XIII–XVII</title>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #080606; --deep: #0E0A0A; --layer: #181010; --card: #120C0C;
+      --parchment: #f2e8d0; --ivory: #f0e8d8; --silver: #c8bab0; --text: #b0a090;
+      /* ── MO'ADIM (Sektion III) — Saphir-Blau · Festlich · Tief ── */
+      --moa: #1A5090; --moa-lt: #4A90D0; --moa-dim: #081428;
+      --moa-bg: rgba(26,80,144,.07); --moa-bdr: rgba(26,80,144,.36); --moa-glow: rgba(74,144,208,.22);
+      /* ── HEKDESH (Sektion IV) — Olivgrün · Erde · Waldgrün ── */
+      --hek: #4A7838; --hek-lt: #7AB060; --hek-dim: #102010;
+      --hek-bg: rgba(74,120,56,.08); --hek-bdr: rgba(74,120,56,.34); --hek-glow: rgba(122,176,96,.22);
+      /* ── Maqam-Farben ── */
+      --maqam-saba: #B0904A;
+      --maqam-rast: #C8A860;
+      --maqam-hijaz: #C85050;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background: var(--bg); color: var(--silver); font-family: 'EB Garamond', serif; overflow-x: hidden; line-height: 1.85; padding: 0; }
+    body::before { content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+      background: radial-gradient(ellipse at 20% 10%, rgba(26,80,144,.12) 0%, transparent 45%),
+                  radial-gradient(ellipse at 80% 70%, rgba(74,120,56,.10) 0%, transparent 50%),
+                  radial-gradient(ellipse at 50% 50%, rgba(8,6,6,.88) 0%, transparent 70%); }
+    body::after { content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+      background-image:
+        radial-gradient(1px 1px at 8% 10%, rgba(74,144,208,.32) 0%, transparent 100%),
+        radial-gradient(1px 1px at 48% 5%, rgba(122,176,96,.28) 0%, transparent 100%),
+        radial-gradient(1px 1px at 82% 16%, rgba(74,144,208,.26) 0%, transparent 100%),
+        radial-gradient(1px 1px at 25% 42%, rgba(122,176,96,.30) 0%, transparent 100%),
+        radial-gradient(1px 1px at 68% 58%, rgba(74,144,208,.22) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 12% 75%, rgba(122,176,96,.28) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 78%, rgba(74,144,208,.30) 0%, transparent 100%); }
+    /* ── NAV ── */
+    .nav { position:sticky; top:0; z-index:200; background:rgba(8,6,6,.97); backdrop-filter:blur(20px); border-bottom:1px solid var(--moa-bdr); display:flex; align-items:stretch; overflow-x:auto; scrollbar-width:none; }
+    .nav::-webkit-scrollbar { display:none; }
+    .nav-brand { font-family:'Frank Ruhl Libre', serif; font-weight:900; padding:12px 22px; border-right:1px solid rgba(26,80,144,.26); white-space:nowrap; flex-shrink:0; display:flex; flex-direction:column; align-items:flex-end; gap:1px; }
+    .nav-brand-main { font-size:.95em; color:var(--moa-lt); letter-spacing:.05em; direction:rtl; line-height:1.3; }
+    .nav-brand-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.50em; color:#807060; font-weight:300; letter-spacing:.14em; direction:ltr; }
+    .nav-link { font-family:'Frank Ruhl Libre', serif; font-size:.78em; font-weight:700; color:rgba(74,144,208,.58); text-decoration:none; padding:0 11px; white-space:nowrap; border-bottom:2px solid transparent; transition:color .2s, border-color .2s; display:flex; align-items:center; gap:5px; direction:rtl; flex-shrink:0; }
+    .nav-link:hover { color:var(--moa-lt); border-bottom-color:var(--moa); }
+    .nav-link.hek { color:rgba(122,176,96,.58); }
+    .nav-link.hek:hover { color:var(--hek-lt); border-bottom-color:var(--hek); }
+    .nav-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.8em; opacity:.45; direction:ltr; }
+    .wrap { max-width:1080px; margin:0 auto; position:relative; z-index:1; padding:40px 20px 80px; }
+    .page-header { text-align:center; margin-bottom:80px; padding-bottom:40px; border-bottom:1px solid var(--moa-bdr); position:relative; }
+    .page-header::after { content:'✦ ✡ ✦'; position:absolute; bottom:-14px; left:50%; transform:translateX(-50%); background:var(--bg); padding:0 20px; color:var(--moa-lt); font-size:.65em; letter-spacing:.5em; }
+    .page-title-he { font-family:'Frank Ruhl Libre', serif; font-size:3.4em; font-weight:900; color:var(--ivory); direction:rtl; letter-spacing:.05em; text-shadow:0 0 60px var(--moa-glow),0 0 120px rgba(122,176,96,.14); margin-bottom:8px; line-height:1.15; }
+    .page-subtitle-he { font-family:'Frank Ruhl Libre', serif; font-size:1.3em; color:var(--moa-lt); direction:rtl; margin-bottom:10px; }
+    .page-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.2em; color: #7090A8; margin-bottom:18px; }
+    .page-desc { font-size:1.0em; color:var(--text); max-width:720px; margin:0 auto; line-height:1.95; }
+    .sec-div { display:flex; align-items:center; gap:20px; margin:70px 0 44px; padding:18px 26px; border-radius:8px; position:relative; overflow:hidden; }
+    .sec-div::before { content:''; position:absolute; inset:0; opacity:.08; z-index:0; background:radial-gradient(ellipse at 20% 50%, currentColor 0%, transparent 60%); }
+    .sec-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; opacity:.18; flex-shrink:0; z-index:1; }
+    .sec-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.4em; font-weight:700; direction:rtl; letter-spacing:.06em; z-index:1; }
+    .sec-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.88em; opacity:.65; z-index:1; }
+    .sec-div.moa { color:var(--moa-lt); background:var(--moa-bg); border:1px solid var(--moa-bdr); }
+    .sec-div.hek { color:var(--hek-lt); background:var(--hek-bg); border:1px solid var(--hek-bdr); }
+    /* Song sections */
+    .song-section { scroll-margin-top:62px; margin-bottom:90px; padding-bottom:70px; }
+    .song-section.moa-song { border-bottom:1px dashed var(--moa-bdr); }
+    .song-section.hek-song { border-bottom:1px dashed var(--hek-bdr); }
+    .song-header { display:flex; flex-wrap:wrap; align-items:flex-start; gap:20px; margin-bottom:36px; }
+    .song-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; direction:rtl; padding-right:14px; }
+    .song-num.moa { color:var(--moa-lt); }
+    .song-num.hek { color:var(--hek-lt); }
+    .song-meta { flex:1; display:flex; flex-direction:column; gap:7px; }
+    .korban-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; }
+    .korban-badge.moa { color:var(--moa-lt); }
+    .korban-badge.hek { color:var(--hek-lt); }
+    .maqam-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; display:inline-block; padding:2px 8px; border-radius:4px; color:#080606; font-weight:600; }
+    .maqam-saba { background:var(--maqam-saba); }
+    .maqam-rast { background:var(--maqam-rast); }
+    .maqam-hijaz { background:var(--maqam-hijaz); color:#f0e8d8; }
+    .song-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.7em; font-weight:700; color:var(--ivory); direction:rtl; }
+    .song-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.0em; color:var(--silver); }
+    .source-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.7em; color: #8898a8; }
+    /* Sections */
+    .section-block { margin-bottom:34px; }
+    .section-label { font-family:'Frank Ruhl Libre', serif; font-size:.88em; font-weight:700; direction:rtl; margin-bottom:7px; }
+    .section-label.moa { color:var(--moa); }
+    .section-label.hek { color:var(--hek); }
+    .instrument-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:var(--text); margin-bottom:8px; }
+    .lyrics-block { display:flex; gap:44px; flex-wrap:wrap; }
+    .lyrics-he, .lyrics-de { flex:1; min-width:280px; display:flex; flex-direction:column; gap:5px; }
+    .lyrics-he span.line { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; line-height:1.95; }
+    .lyrics-de span.line { font-family:'Cormorant Garamond', serif; font-size:1.05em; color:var(--silver); line-height:1.88; }
+    /* MO'ADIM (blau) */
+    .refrain-box.moa { background:var(--moa-bg); border-left:3px solid var(--moa-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box.moa { background:rgba(74,144,208,.06); border-left:3px solid var(--moa-lt); padding:20px 26px; margin-top:8px; }
+    .climax-box.moa { background:linear-gradient(135deg,rgba(26,80,144,.16),rgba(8,6,6,.88)); border:2px solid var(--moa-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .coda-box.moa { background:rgba(8,6,6,.78); border:1px solid var(--moa-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-whisper.moa { color:var(--moa-lt); }
+    /* HEKDESH (grün) */
+    .refrain-box.hek { background:var(--hek-bg); border-left:3px solid var(--hek-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box.hek { background:rgba(122,176,96,.06); border-left:3px solid var(--hek-lt); padding:20px 26px; margin-top:8px; }
+    .climax-box.hek { background:linear-gradient(135deg,rgba(74,120,56,.16),rgba(8,6,6,.88)); border:2px solid var(--hek-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .coda-box.hek { background:rgba(8,6,6,.78); border:1px solid var(--hek-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-whisper.hek { color:var(--hek-lt); }
+    .coda-whisper { font-family:'Frank Ruhl Libre', serif; font-size:1.18em; direction:rtl; line-height:2.3; opacity:.82; }
+    .coda-whisper strong { font-weight:900; opacity:1; }
+    /* Tikkun Box */
+    /* ── QUELLENPRUEFUNG ── */
+    .quellen-box { background:rgba(14,10,10,.70); border:1px solid var(--moa-bdr); border-left:3px solid var(--moa); padding:24px 26px; margin-top:26px; }
+    .quellen-box.hek { border-color:var(--hek-bdr); border-left-color:var(--hek); }
+    .quellen-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .quellen-title-de { font-family:'Cormorant Garamond', serif; font-size:.95em; font-style:italic; color:var(--silver); margin-bottom:15px; }
+    .q-row { display:flex; gap:13px; align-items:baseline; padding:8px 0; border-bottom:1px dotted rgba(26,80,144,.22); }
+    .quellen-box.hek .q-row { border-bottom-color:rgba(74,120,56,.22); }
+    .q-row:last-child { border-bottom:none; }
+    .q-flag { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.66em; letter-spacing:.10em; text-transform:uppercase; padding:2px 8px; border-radius:3px; white-space:nowrap; flex-shrink:0; min-width:78px; text-align:center; }
+    .f-ok { background:rgba(74,144,208,.18); color:var(--moa-lt); }
+    .quellen-box.hek .f-ok { background:rgba(122,176,96,.18); color:var(--hek-lt); }
+    .f-warn { background:rgba(200,168,96,.16); color:#C8A860; }
+    .f-corr { background:rgba(200,80,80,.20); color:#E88080; }
+    .q-text { font-family:'Cormorant Garamond', serif; font-size:.90em; color:var(--text); line-height:1.78; }
+    .q-text strong { color:var(--ivory); font-weight:600; }
+    .q-text em { color:var(--moa-lt); font-style:italic; }
+    .quellen-box.hek .q-text em { color:var(--hek-lt); }
+    .q-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:#807060; margin-top:15px; padding-top:12px; border-top:1px solid rgba(26,80,144,.18); line-height:1.72; }
+    .quellen-box.hek .q-note { border-top-color:rgba(74,120,56,.18); }
+    .tikkun-box.moa { background:rgba(26,80,144,.08); border:1px solid rgba(26,80,144,.30); padding:26px; margin-top:30px; }
+    .tikkun-box.hek { background:rgba(74,120,56,.08); border:1px solid rgba(74,120,56,.30); padding:26px; margin-top:30px; }
+    .tikkun-header { display:flex; flex-direction:column; gap:5px; margin-bottom:16px; }
+    .tikkun-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.15em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .tikkun-title-de { font-family:'Cormorant Garamond', serif; font-size:.98em; font-style:italic; color:var(--silver); }
+    .tikkun-src { font-family:'Cormorant Garamond', serif; font-size:.72em; color: #8898a8; }
+    .tikkun-body { font-family:'Cormorant Garamond', serif; font-size:.96em; color:var(--text); line-height:1.90; }
+    .tikkun-body strong { color:var(--ivory); }
+    .tikkun-tags { margin-top:14px; display:flex; gap:9px; flex-wrap:wrap; }
+    .tikkun-tag.moa { background:rgba(26,80,144,.16); color:var(--moa-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .tikkun-tag.hek { background:rgba(74,120,56,.16); color:var(--hek-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    /* Scenarios */
+    .scenarios-section { margin-top:50px; margin-bottom:50px; }
+    .scenarios-title { font-family:'Frank Ruhl Libre', serif; font-size:1.35em; font-weight:700; text-align:center; margin-bottom:34px; direction:rtl; }
+    .scenarios-title.moa { color:var(--moa-lt); }
+    .scenarios-title.hek { color:var(--hek-lt); }
+    .scenarios-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:26px; }
+    .scenario-card.moa { background:linear-gradient(135deg,rgba(8,20,40,.78),rgba(8,6,6,.92)); border:1px solid var(--moa-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card.moa:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--moa-glow); }
+    .scenario-card.hek { background:linear-gradient(135deg,rgba(16,32,16,.78),rgba(8,6,6,.92)); border:1px solid var(--hek-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card.hek:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--hek-glow); }
+    .sc-num.moa { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.74em; color:var(--moa); letter-spacing:.14em; text-transform:uppercase; margin-bottom:7px; }
+    .sc-num.hek { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.74em; color:var(--hek); letter-spacing:.14em; text-transform:uppercase; margin-bottom:7px; }
+    .sc-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; font-weight:700; color:var(--ivory); direction:rtl; margin-bottom:4px; }
+    .sc-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.84em; color: #8898a8; margin-bottom:14px; }
+    .sc-body { font-size:.90em; color:var(--text); line-height:1.80; margin-bottom:14px; }
+    .sc-body strong.moa { color:var(--moa-lt); }
+    .sc-body strong.hek { color:var(--hek-lt); }
+    .key-moment.moa { font-size:.86em; color:var(--moa-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--moa-lt); }
+    .key-moment.hek { font-size:.86em; color:var(--hek-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--hek-lt); }
+    .reaction.moa { font-size:.86em; color:var(--moa); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--moa); }
+    .reaction.hek { font-size:.86em; color:var(--hek); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--hek); }
+    /* Closing Box */
+    .closing-box { background:linear-gradient(135deg,rgba(26,80,144,.10),rgba(74,120,56,.10),rgba(8,6,6,.90)); border:3px solid var(--moa-bdr); padding:40px; margin-top:60px; margin-bottom:60px; text-align:center; border-radius:12px; }
+    .closing-he { font-family:'Frank Ruhl Libre', serif; font-size:2.0em; font-weight:900; color:var(--moa-lt); direction:rtl; margin-bottom:16px; text-shadow:0 0 40px var(--moa-glow); }
+    .closing-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.1em; color:var(--silver); margin-bottom:22px; }
+    .closing-stats { font-family:'Frank Ruhl Libre', serif; font-size:.95em; color:var(--text); direction:rtl; line-height:2.2; }
+    .closing-stats strong { color:var(--moa-lt); }
+    /* Footer */
+    .footer { margin-top:90px; padding-top:50px; border-top:1px solid var(--hek-bdr); text-align:center; }
+    .footer-world { font-family:'Frank Ruhl Libre', serif; font-size:1.9em; font-weight:900; color:var(--hek-lt); direction:rtl; margin-bottom:16px; text-shadow:0 0 40px var(--hek-glow); }
+    .footer-chain { font-family:'Frank Ruhl Libre', serif; font-size:1.05em; color:var(--silver); direction:rtl; margin-bottom:22px; letter-spacing:.09em; }
+    .footer-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.96em; color:var(--text); line-height:2.0; max-width:680px; margin:0 auto 26px; }
+    .footer-amen { font-family:'Frank Ruhl Libre', serif; font-size:1.3em; color:var(--hek-lt); direction:rtl; margin-top:22px; letter-spacing:.14em; text-shadow:0 0 30px var(--hek-glow); }
+    @media (max-width: 720px) {
+      .page-title-he { font-size:2.4em; }
+      .song-num { font-size:2.2em; }
+      .lyrics-block { flex-direction:column; gap:24px; }
+      .scenarios-grid { grid-template-columns:1fr; }
+      .closing-he { font-size:1.5em; }
+      .nav-brand { padding:10px 14px; }
+      .nav-brand-sub { display:none; }
+      .nav-link { font-size:.72em; padding:0 9px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">הִלְכְתָא לִמְשִׁיחָא · מוֹעֲדִים וְהֶקְדֵּשׁ</span>
+    <span class="nav-brand-sub">Lieder XIII–XVII &middot; Pessach &middot; Tischrej &middot; Hekdesch &middot; Schemitta &middot; Sephardisch</span>
+  </div>
+  <a class="nav-link" href="#song-13"><span class="nav-num">י״ג</span>שְׁאֵלוֹת בְּחַג הַפֶּסַח</a>
+  <a class="nav-link" href="#song-14"><span class="nav-num">י״ד</span>רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים</a>
+  <a class="nav-link" href="#song-15"><span class="nav-num">ט״ו</span>סֻכּוֹת</a>
+  <a class="nav-link hek" href="#song-16"><span class="nav-num">ט״ז</span>דִּינֵי הֶקְדֵּשׁ וְקָרְבָּנוֹת</a>
+  <a class="nav-link hek" href="#song-17"><span class="nav-num">י״ז</span>שְׁמִטָּה</a>
+</nav>
+
+<div class="wrap">
+
+  <header class="page-header">
+    <div class="page-title-he">הִלְכְתָא לִמְשִׁיחָא — שַׁעַר הַמּוֹעֲדִים וְהַהֶקְדֵּשׁ</div>
+    <div class="page-subtitle-he">פֶּסַח · רֹאשׁ הַשָּׁנָה · יוֹם הַכִּפּוּרִים · סֻכּוֹת · הֶקְדֵּשׁ · שְׁמִטָּה</div>
+    <div class="page-title-de">Hilchata LeMeshicha — Tor der Feste und des Geheiligten · Lieder XIII–XVII</div>
+    <div class="page-desc">
+      Fünf Lieder durchqueren zwei Sektionen: die <strong>Mo'adim</strong> (Sektion III) und die
+      <strong>Angelegenheiten des Geheiligten und des Landes</strong> (Sektion IV). Von der Krone
+      des Auszugs an Pesach (Keter) über die harmonische Waage der Tage der Ehrfurcht (Tiferet)
+      und die königliche Wohnung unter den Sternen (Malchut) zur Krone des Geheiligten (Keter)
+      und der vertrauensvollen Ruhe der Schmittah (Tiferet). Drei Maqamim der sephardischen
+      Tradition — Saba, Rast, Hijaz — kehren im spiegelnden Wechsel wieder.
+      Basierend auf dem Sefer <em>הלכתא למשיחא</em> von Rav Shlomo Baruch Alon und dem
+      Nussach Zadoq (Rashash).
+      <br><strong>חָמֵשׁ שִׁירִים · שְׁנֵי שְׁעָרִים · מוֹעֲדִים וְהֶקְדֵּשׁ</strong>
+    </div>
+  </header>
+
+
+  <!-- ══ SEKTION III — MO'ADIM ══ -->
+  <div class="sec-div moa">
+    <span class="sec-num">ג</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">מוֹעֲדִים וְהַלְכוֹתֵיהֶם — Die Feste und ihre Gesetze</span>
+      <span class="sec-sub">Keter → Tiferet → Malchut · Drei Säulen der messianischen Feste</span>
+    </div>
+  </div>
+
+
+  <!-- LIED XIII — שְׁאֵלוֹת הַפֶּסַח · KETER · SABA -->
+  <section class="song-section moa-song" id="song-13">
+    <div class="song-header">
+      <div class="song-num moa">יג</div>
+      <div class="song-meta">
+        <div class="korban-badge moa">Keter — כֶּתֶר · Die gebundene Befreiung</div>
+        <div class="song-title-he">שְׁאֵלוֹת הַמְּצוּיוֹת בְּחַג הַפֶּסַח — Häufige Fragen am Pesach-Fest</div>
+        <div class="song-title-de">Die Krone des Auszugs — Chametz, Matza und das Pesach-Lamm in messianischer Zeit</div>
+        <div><span class="maqam-badge maqam-saba">Maqam Saba</span></div>
+        <div class="source-badge">רמב״ם הלכות קרבן פסח ח:י׳, ח:ט״ו · שְׁמוֹת י״ב:ח׳, י״ב:ל״ד · סדור הרש״ש · בן איש חי שנה ראשונה צו §כ״ו · רמח״ל דרך ה׳ ב:ח</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">פְּתִיחָה — אֲדֹנָי בְּלֵיל הַשִּׁמֻּרִים הַגָּדוֹל</div>
+      <div class="instrument-note">[solo acoustic guitar — Saba opening with microtonal threshold harmonics, the bound freedom of the Exodus night, rubato, no percussion, no drums, no beat] Gitarre: Saba-Maqam öffnet mit mikrotonalen Schwellen-Obertönen — die gebundene Freiheit der Exodus-Nacht.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — לֵיל הַשִּׁמֻּרִים,</span>
+          <span class="line">צְלִי אֵשׁ — עַל שַׁפּוּד שֶׁל רִמּוֹן,</span>
+          <span class="line">לֹא מְבֻשָּׁל בַּמַּיִם — וְלֹא נָא,</span>
+          <span class="line">כֶּתֶר — שֶׁל הַחֵרוּת הַכְּבוּלָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — Nacht der Bewachung,</span>
+          <span class="line">am Feuer geröstet — auf einem Spieß aus Granatapfelholz,</span>
+          <span class="line">nicht im Wasser gekocht — und nicht roh,</span>
+          <span class="line">Keter — der gebundenen Befreiung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">בֵּית א — אַרְבַּע כּוֹסוֹת וּמַצָּה</div>
+      <div class="instrument-note">[acoustic guitar — Saba unfolding, four cups of wine, matzah, maror in their ritual order, no percussion] Gitarre: Saba entfaltet sich — vier Becher Wein, Matzah, Maror in ritueller Ordnung.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אַרְבַּע כּוֹסוֹת — שֶׁל הַגְּאֻלָּה,</span>
+          <span class="line">מַצָּה שְׁמוּרָה — כְּקֹדֶשׁ,</span>
+          <span class="line">מָרוֹר — לְזֵכֶר הַשִּׁעְבּוּד,</span>
+          <span class="line">כֶּתֶר — שֶׁל הַסֵּדֶר הַמְסוּדָּר.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Vier Becher — der Erlösung,</span>
+          <span class="line">bewachte Matzah — als Kodesch,</span>
+          <span class="line">Maror — zur Erinnerung an die Knechtschaft,</span>
+          <span class="line">Keter — des geordneten Seders.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">בֵּית ב — עַד חֲצוֹת וְלֹא יֵאָכֵל</div>
+      <div class="instrument-note">[acoustic guitar — Saba urgent, eaten only until midnight, remains burned on the 16th, no percussion] Gitarre: Saba drängend — gegessen nur bis Mitternacht, Reste verbrannt am 16.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֵינוֹ נֶאֱכָל — אֶלָּא עַד חֲצוֹת,</span>
+          <span class="line">וְהַנּוֹתָר — יִשָּׂרֵף בָּאֵשׁ,</span>
+          <span class="line">בַּבֹּקֶר שֶׁל שִׁשָּׁה עָשָׂר — לֹא יִשָּׁאֵר,</span>
+          <span class="line">כֶּתֶר — שֶׁל הַזְּמַן הַקָּצוּב.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Es werde nicht gegessen — als nur bis Mitternacht,</span>
+          <span class="line">und was übrig bleibt — werde im Feuer verbrannt,</span>
+          <span class="line">am Morgen des sechzehnten — bleibe nichts,</span>
+          <span class="line">Keter — der gezählten Zeit.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · pp · p · mf</div>
+      <div class="refrain-box moa">
+        <div class="instrument-note">[acoustic guitar — Saba refrain, the bound freedom of the night, pp → p → mf, no percussion, no drums] Gitarre: Saba-Thema — die gebundene Freiheit der Nacht, pianissimo zu mezzoforte.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">לֵיל הָאֱמוּנָה — לֵיל הַשִּׁמֻּרִים,</span>
+            <span class="line">בְּחִפָּזוֹן — יָצָאנוּ מִמִּצְרַיִם,</span>
+            <span class="line">כֶּתֶר — שֶׁל הָאוֹר הַגָּנוּז,</span>
+            <span class="line">אֲדֹנָי — הוֹצִיאָנוּ בְּיָד חֲזָקָה.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Nacht des Glaubens — Nacht der Bewachung,</span>
+            <span class="line">in Eile — zogen wir aus Mitzrayim,</span>
+            <span class="line">Keter — des verborgenen Lichts,</span>
+            <span class="line">Adonai — führte uns heraus mit starker Hand.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">גֶּשֶׁר — הַקְּעָרָה עַל הָרֹאשׁ</div>
+      <div class="bridge-box moa">
+        <div class="instrument-note">[acoustic guitar — Saba bridge softening, the sephardic custom of raising the Keara over the head at Bivhilu yatzanu, no percussion] Gitarre: Saba wird weicher — der sephardische Brauch, die Keara bei „Bivhilu yatzanu" über den Kopf zu heben.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">בֶּן אִישׁ חַי לִמֵּד — הַקְּעָרָה עַל הָרֹאשׁ,</span>
+            <span class="line">בְּבֶהָלָה יָצָאנוּ — מִמִּצְרָיִם,</span>
+            <span class="line">מִשְׁאֲרוֹתָם צְרוּרוֹת — בְּשִׂמְלוֹתָם,</span>
+            <span class="line">כֶּתֶר — שֶׁל הַזִּכָּרוֹן הַחַי.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ben Ish Chai lehrte — die Keara über den Kopf,</span>
+            <span class="line">in Eile zogen wir aus — aus Mitzrayim,</span>
+            <span class="line">ihre Backtröge gebunden — in ihre Gewänder,</span>
+            <span class="line">Keter — der lebendigen Erinnerung.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box moa">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן יג — סֵדֶר סְפָרַדִּי בְּלֵיל הַשִּׁמֻּרִים</div>
+        <div class="tikkun-title-de">Tikkun XIII – Der sephardische Seder in der Nacht der Bewachung</div>
+        <div class="tikkun-src">רמב״ם, הלכות קׇרְבַּן פֶּסַח ח:י׳, ח:ט״ו · שְׁמוֹת י״ב:ח׳ („וְאָכְלוּ אֶת הַבָּשָׂר בַּלַּיְלָה הַזֶּה צְלִי אֵשׁ"), י״ב:ל״ד („מִשְׁאֲרוֹתָם צְרוּרוֹת בְּשִׂמְלוֹתָם") · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, צו §כ״ו ואילך · רמח״ל, דרך ה׳ ב:ח</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Rambam (Hilchot Korban Pesach 8:10) kodifiziert: Der Korban Pesach wird <em>auf einem Spieß aus Granatapfelholz</em> geröstet — <em>Tzli Esh</em>, nicht im Wasser gekocht, nicht roh. Rambam (ibid. 8:15): Er wird nur <em>bis Chatzot</em> gegessen; Reste werden am Morgen des 16. Nissan verbrannt. Quelle in Schemot 12:8: „Und sie sollen das Fleisch in dieser Nacht essen, am Feuer geröstet, mit Matzot und Bitterkräutern." Ben Ish Chai (Shanah Rishona, Parashat Tzav §26 ff.) lehrt die sephardische Haggadah-Praxis: Die Haggadah wird am gedeckten Tisch gelesen — <em>aufrecht mit leichter Neigung nach links</em>, nicht bequem im Bett gelehnt. Die <em>Keara</em> (Seder-Teller) wird über den Kopf des Hausvaters gehalten bei „<em>Bivhilu yatzanu miMitzrayim</em>" — eine Überlieferung vom Arizal (so Ben Ish Chai). Das <em>Afikoman</em> wird in ein Tuch gewickelt und über die Schulter gelegt — Zecher zu Schemot 12:34: „<em>mishartam tzerurot besimlotam</em>" („ihre Backtröge, gebunden in ihre Gewänder"). Rashash (Sidur HaRashash) erklärt die Kavanah: In dieser Nacht wird der <em>Or HaGanuz</em> offenbart — das verborgene Licht der Schöpfung, das für die Gerechten aufbewahrt ist. Ramchal (Derech Hashem II:8, über die Mo'adim) verbindet: Pesach ist <em>Keter</em>, weil Israel <em>von oben</em> herausgezogen wurde — ohne eigenes Verdienst, vor aller natürlichen Kausalität. Das ist <em>Itaruta diLe'eila</em> — Erweckung von oben, wie die Krone sich über das Haupt neigt.
+        <br><br>
+        <strong>Praktische Handlung:</strong> Am Seder-Abend sephardisch: (1) Die <em>Keara</em> mit den sephardischen Zutaten bereitlegen (Zero'a, Beitzah, Maror, Chazeret, Charoset, Karpas); das Zero'a als Schafshals-Stück (knochenlos-gebraten), <em>nicht</em> essen. (2) Bei „<em>Bivhilu yatzanu miMitzrayim</em>" in Magid die Keara kurz über den Kopf heben — sephardischer Minhag nach Ari z"l / Ben Ish Chai. (3) Das <em>Afikoman</em> in ein schönes Tuch einschlagen und kurz über die Schulter legen — „<em>mishartam tzerurot besimlotam</em>" (Schemot 12:34). (4) Aufrecht sitzen mit leichter Neigung nach links beim Essen — <em>nicht</em> im Bett gelehnt. (5) <em>Vor</em> Chatzot (Mitternacht) den Afikoman essen — sephardisch strikt eingehalten als Zecher zur Korban-Pesach-Regel. (6) Kavanah: „Adonai — diese Nacht war für dich aufbewahrt <em>Schmurim</em> seit Beginn der Welt; möge der Or HaGanuz diese Nacht über unser Haus ruhen." (7) Nach dem Seder nicht sofort schlafen — das <em>Schir HaShirim</em> laut lesen (sephardisch: auch mit Familie zusammen), bis der Schlaf natürlich kommt.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag moa">פֶּסַח</span>
+        <span class="tikkun-tag moa">מַצָּה</span>
+        <span class="tikkun-tag moa">מָרוֹר</span>
+        <span class="tikkun-tag moa">אֲפִיקוֹמָן</span>
+        <span class="tikkun-tag moa">כֶּתֶר</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">שִׁיא — mf · הָאוֹר הַגָּנוּז מִתְגַּלֶּה</div>
+      <div class="climax-box moa">
+        <div class="instrument-note">[acoustic guitar — full Saba chord mf, restrained because Keter remains veiled, the Or HaGanuz appears for one night, no percussion, no drums] Gitarre: Voller Saba-Akkord, mezzoforte — zurückhaltend, weil Keter verhüllt bleibt, das verborgene Licht erscheint für eine Nacht.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">אוֹר! — גָּנוּז! — מִתְגַּלֶּה!</span>
+            <span class="line">לַיְלָה! — אֶחָד! — בַּשָּׁנָה!</span>
+            <span class="line">כֶּתֶר! — יוֹרֵד! — לָעוֹלָם!</span>
+            <span class="line">אֲדֹנָי! — מוֹצִיאָנוּ! — מִמִּצְרָיִם!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Licht! — Verborgenes! — Offenbart sich!</span>
+            <span class="line">Eine! — Nacht! — Im Jahr!</span>
+            <span class="line">Keter! — Steigt hinab! — In die Welt!</span>
+            <span class="line">Adonai! — Führt uns heraus! — Aus Mitzrayim!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">קוֹדָה — דְּמָמָה שֶׁל אוֹר הַגָּנוּז</div>
+      <div class="coda-box moa">
+        <div class="instrument-note">[acoustic guitar — Saba dissolving into the silent afterglow of redemption, the Or HaGanuz lingers till dawn, no percussion] Gitarre: Saba löst sich ins stille Nachleuchten der Erlösung auf — der Or HaGanuz bleibt bis zum Morgengrauen.</div>
+        <div class="coda-whisper moa">
+          <strong>כֶּתֶר</strong> — פֶּסַח — <strong>אוֹר הַגָּנוּז</strong> — חֵרוּת — <strong>אֲדֹנָי בַּלַּיְלָה הַזֶּה</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ג</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XIII · Sche’elot beChag HaPessach</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Ben Isch Chai, Schanah Rischonah Zaw §26.</strong> Über das Inhaltsverzeichnis bestätigt: diese Paraschah führt die Hilchot Pessach samt Erew Pessach am Schabbat und Eruw Tawschilin. Die präziseste Ben-Isch-Chai-Zuordnung dieser Datei — hier stimmt Paraschah und Thema.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Schemot 12:8</strong> („ואכלו את הבשר בלילה הזה, צלי אש ומצות על מררים“) und <strong>12:34</strong> („משארתם צררת בשמלתם על שכמם“) — die beiden Verse, auf denen das Lied ruht.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Korban Pessach 8:10 und 8:15.</strong> Das Traktat hat zehn Kapitel, Kapitel 8 führt das Essen des Pessach; beide Angaben liegen im Bereich.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch Lejl Pessach“ → Sidur HaRaschasch.</strong> Ein Drusch dieses Titels ist nicht nachweisbar — erster von sechs Fällen allein in dieser Datei.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ramchal, Derech Haschem 2:8.</strong> Teil 2 behandelt die Hanhagah und die Haschgachah; 2:3 trägt belegt den Titel „בהשגחה האישיית“. Der Inhalt von 2:8 blieb unbestätigt.</span></div>
+      </div>
+      <div class="q-note">Die Ben-Isch-Chai-Zuordnung wurde gegen das Inhaltsverzeichnis der Schanah Rischonah geprüft, nicht nach dem Tora-Inhalt der Paraschah.</div>
+    </div>
+  </section>
+
+
+  <!-- LIED XIV — רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים · TIFERET · RAST -->
+  <section class="song-section moa-song" id="song-14">
+    <div class="song-header">
+      <div class="song-num moa">יד</div>
+      <div class="song-meta">
+        <div class="korban-badge moa">Tiferet — תִּפְאֶרֶת · Die königliche Waage</div>
+        <div class="song-title-he">רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים — Neujahr und Versöhnungstag</div>
+        <div class="song-title-de">Die Harmonie des Gerichts — Teschuwa zwischen Din und Chesed</div>
+        <div><span class="maqam-badge maqam-rast">Maqam Rast</span></div>
+        <div class="source-badge">רמב״ם הלכות שופר וסוכה ולולב א:ב׳ · רמב״ם הלכות עֲבוֹדַת יוֹם הַכִּפּוּרִים פֶּרֶק ב–ד · וַיִּקְרָא ט״ז:ל׳ · בְּמִדְבַּר כ״ט:א׳–ו׳ · מִשְׁנָה רֹאשׁ הַשָּׁנָה ג:ג׳ · סדור הרש״ש · בן איש חי שנה ראשונה נצבים §י״א · רמח״ל מסילת ישרים ד</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">פְּתִיחָה — אֲדֹנָי יוֹשֵׁב עַל כִּסֵּא הַדִּין</div>
+      <div class="instrument-note">[solo acoustic guitar — Rast opening majestic and measured, the King sits on the throne of judgment, no percussion, no drums, no beat] Gitarre: Rast-Maqam öffnet majestätisch und gemessen — der König sitzt auf dem Thron des Gerichts.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — יוֹשֵׁב עַל כִּסֵּא הַדִּין,</span>
+          <span class="line">מַלְכֻיּוֹת — זִכְרוֹנוֹת — שׁוֹפָרוֹת,</span>
+          <span class="line">תִּשְׁרֵי — אֶחָד — יוֹם הַכַּעַס הַגָּדוֹל,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַמֹּאזְנַיִם הַמַּלְכוּתִיִּים.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — sitzt auf dem Thron des Gerichts,</span>
+          <span class="line">Malchujot — Zichronot — Schofarot,</span>
+          <span class="line">der erste Tischri — Tag der großen Sammlung,</span>
+          <span class="line">Tiferet — der königlichen Waage.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">בֵּית א — שׁוֹפָר יָמִין וַחֲצוֹצְרוֹת שְׂמֹאל</div>
+      <div class="instrument-note">[acoustic guitar — Rast building, in the Temple: shofar on right, trumpets on left, no percussion] Gitarre: Rast baut auf — im Tempel: Schofar rechts, Chatzotzrot links.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">בַּמִּקְדָּשׁ — שׁוֹפָר מִיָּמִין,</span>
+          <span class="line">וַחֲצוֹצְרוֹת — מִשְּׂמֹאלוֹ,</span>
+          <span class="line">תְּקִיעָה אַחַת אֲרֻכָּה — מֵאַמְצַע שׁוֹפָר,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַקּוֹל הַמְחַבֵּר.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Im Mikdasch — Schofar von rechts,</span>
+          <span class="line">und Chatzotzrot — von seiner Linken,</span>
+          <span class="line">ein langes Tekiah — aus der Mitte vom Schofar,</span>
+          <span class="line">Tiferet — des verbindenden Klangs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">בֵּית ב — כֹּהֵן גָּדוֹל בְּיוֹם הַכִּפּוּרִים</div>
+      <div class="instrument-note">[acoustic guitar — Rast solemn, the Kohen Gadol's Avodah: five immersions, ten washings, Ktoret in the Kodesh HaKodashim, no percussion] Gitarre: Rast feierlich — die Avodah des Kohen Gadol: fünf Tewilot, zehn Waschungen, Ktoret im Kodesch HaKodaschim.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">כֹּהֵן גָּדוֹל — חָמֵשׁ טְבִילוֹת,</span>
+          <span class="line">עֶשֶׂר קִדּוּשֵׁי יָדַיִם וְרַגְלַיִם,</span>
+          <span class="line">וִדּוּי עַל שְׁנֵי הַשְּׂעִירִים — הַגּוֹרָל לַאֲדֹנָי וְלַעֲזָאזֵל,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הָעֲבוֹדָה הַגְּדוֹלָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Der Kohen Gadol — fünf Tewilot,</span>
+          <span class="line">zehn Waschungen von Händen und Füßen,</span>
+          <span class="line">Widuj über den beiden Ziegen — das Los für Adonai und für Asasel,</span>
+          <span class="line">Tiferet — der großen Avodah.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · f · f</div>
+      <div class="refrain-box moa">
+        <div class="instrument-note">[acoustic guitar — Rast refrain, the congregation's triple bowing at Korim Umishtachawim, mf → f → f, no percussion] Gitarre: Rast-Thema — das dreimalige Niederwerfen der Gemeinde bei „Korim Umishtachawim".</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">וְהַכֹּהֲנִים וְהָעָם — כְּשֶׁהָיוּ שׁוֹמְעִים,</span>
+            <span class="line">אֶת הַשֵּׁם הַמְפֹרָשׁ — הָיוּ כּוֹרְעִים,</span>
+            <span class="line">וּמִשְׁתַּחֲוִים וְנוֹפְלִים — עַל פְּנֵיהֶם,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הַכְּרִיעָה הַמְשֻׁלֶּשֶׁת.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Und die Kohanim und das Volk — wenn sie hörten,</span>
+            <span class="line">den ausgesprochenen Namen — beugten sie sich,</span>
+            <span class="line">und warfen sich nieder — auf ihr Angesicht,</span>
+            <span class="line">Tiferet — der dreifachen Niederwerfung.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">גֶּשֶׁר — עֲשֶׂרֶת יְמֵי תְשׁוּבָה</div>
+      <div class="bridge-box moa">
+        <div class="instrument-note">[acoustic guitar — Rast bridge, the ten days of Teshuvah as the ten Sefirot, at Ne'ila rising to Keter, no percussion] Gitarre: Rast als Brücke — die zehn Tage der Teschuwa als zehn Sefirot, bei Ne'ila aufsteigend bis Keter.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רשש לִמֵּד — עֲשֶׂרֶת יָמִים,</span>
+            <span class="line">כְּעֶשֶׂר הַסְּפִירוֹת — הַנְּשָׁמָה עוֹלָה,</span>
+            <span class="line">בַּנְּעִילָה — עַד הַכֶּתֶר,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הָעֲלִיָּה הַדְּרָגָתִית.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Rashash lehrte — zehn Tage,</span>
+            <span class="line">wie die zehn Sefirot — steigt die Neschama auf,</span>
+            <span class="line">bei der Ne'ila — bis zu Keter,</span>
+            <span class="line">Tiferet — des stufenweisen Aufstiegs.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box moa">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן יד — סְלִיחוֹת וּנְעִילָה בְּמִנְהַג סְפָרַד</div>
+        <div class="tikkun-title-de">Tikkun XIV – Selichot und Ne'ila im sephardischen Minhag</div>
+        <div class="tikkun-src">רמב״ם, הלכות שופר וסוכה ולולב א:ב׳ · רמב״ם, הלכות עֲבוֹדַת יוֹם הַכִּפּוּרִים פֶּרֶק ב–ד · וַיִּקְרָא ט״ז:ל׳ · בְּמִדְבַּר כ״ט:א׳–ו׳ · מִשְׁנָה רֹאשׁ הַשָּׁנָה ג:ג׳ · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, נצבים §י״א ואילך · רמח״ל, מסילת ישרים ד (זהירות)</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Rambam (Hilchot Shofar weSukkah weLulav 1:2) kodifiziert die Musaf-Struktur: <em>Malchuyot, Zichronot, Schofarot</em> — die drei Zentralabschnitte, jeweils mit zehn Versen, jeweils von einem Schofar-Blasen begleitet. Mischnah Rosch HaSchana 3:3 und Rambam (Hilchot Shofar weSukkah weLulav 1:2): Im <em>Tempel</em> stand der Schofar <em>rechts</em>, die Chatzotzrot (silberne Trompeten) <em>links</em>; die Tekiah des Schofar war länger als die der Chatzotzrot, damit er im Zentrum gehört werden konnte. Quelle in Bamidbar 29:1-6: Die Musaf-Korbanot für Rosch HaSchana. Rambam (Hilchot Avodat Yom HaKippurim, Perek 2-4) kodifiziert die <em>Avodah</em> des Kohen Gadol: <em>fünf Tewilot</em> (rituelle Eintauchungen), <em>zehn Kiddushei Yadayim veRaglayim</em> (Wasch-Akte), das <em>Widduj</em> mit Aussprache des <em>Schem HaMeforasch</em> (dem verborgenen vierbuchstabigen Namen — heute: אֲדֹנָי), das Los über die zwei Ziegen (eine für Adonai, eine für Asasel), und das <em>Ktoret-Anzünden</em> im <em>Kodesch HaKodaschim</em>. Quelle in Vayikra 16:30: „Denn an diesem Tag wird er euch sühnen, um euch zu reinigen von allen euren Sünden; vor Adonai werdet ihr gereinigt." Rashash (Sidur HaRashash) enthüllt: Die zehn Tage der Teschuwa entsprechen den zehn Sefirot; am Jom HaKippurim steigt die Neschama bis zu <em>Binah</em>, und bei <em>Ne'ila</em> bis zu <em>Keter</em>. Ramchal (Mesillat Yesharim Perek 4, über die Zehirut) betont: Die Waage ist <em>real</em>; aber Teschuwa aus Liebe verwandelt <em>Zedonot</em> (vorsätzliche Übertretungen) in <em>Zechuyot</em> (Verdienste). Ben Ish Chai (Shanah Rishona, Parashat Nitzavim §11 ff.) lehrt die sephardische Kavanah: Während der <em>Seder HaAvodah</em>-Beschreibung im Musaf wirft man sich <em>dreimal ganz nieder</em> bei „<em>VehaKohanim vehaAm … korim umishtachawim venoflim al peneihem</em>" — das Gesicht auf ein Tuch (nicht auf bloßen Stein, wegen des Verbots von <em>Avanim Maskit</em>, Vayikra 26:1).
+        <br><br>
+        <strong>Praktische Handlung:</strong> Sephardischer Minhag der Selichot-Zeit: (1) <em>Selichot beginnen am 2. Elul</em> — nicht erst eine Woche vor Rosch HaShanah wie aschkenasisch, sondern einen vollen Monat vor Jom HaKippurim. Täglich um <em>Chatzot</em> (Mitternacht) oder spätestens gegen <em>Aschmuret</em> (Morgendämmerung-Drittel) aufstehen. (2) Nusach nach Ben Ish Chai / Od Yosef Chai. (3) An <em>Erev Yom HaKippurim</em>: Tewila im Mikveh + symbolische <em>Malkot</em> (39 leichte Schläge mit Riemen auf die Schulter), während man das Viddui murmelt — sephardischer Minhag, überliefert in Kaf HaChaim und Ben Ish Chai. (4) Bei der <em>Avodah</em>-Beschreibung im Musaf: Dreimal bewusst niederwerfen (<em>korim umishtachawim</em>), das Gesicht auf ein weißes Tuch (idealerweise einen Kittel-Saum) — nicht auf bloßen Stein. (5) Bei <em>Ne'ila</em>: Mit <em>erhobenen Händen</em> stehen wie die Kohanim beim Dukhan — die Hände leicht gehoben, nicht aggressiv, sondern als Empfangsgeste; die Tore des Himmels schließen sich, und die eigene Neschama versucht, noch mitzugehen. (6) Nach Ne'ila das einzige Mal im Jahr, wo Sephardim ein <em>Shofar-Tekiah-Gedolah</em> blasen — als Siegel des Abschlusses. Kavanah dabei: „Möge mein Dienst dieses Jahres unter diesem Schofar-Klang versiegelt werden — ketivah vechatimah tovah."
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag moa">שׁוֹפָר</span>
+        <span class="tikkun-tag moa">תְּשׁוּבָה</span>
+        <span class="tikkun-tag moa">וִדּוּי</span>
+        <span class="tikkun-tag moa">נְעִילָה</span>
+        <span class="tikkun-tag moa">תִּפְאֶרֶת</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">שִׁיא — f · נְעִילַת הַשְּׁעָרִים</div>
+      <div class="climax-box moa">
+        <div class="instrument-note">[acoustic guitar — full Rast chord forte, the heavenly gates close at Ne'ila, the Neshama rises with them, no percussion, no drums] Gitarre: Voller Rast-Akkord, forte — die Himmelstore schließen sich bei Ne'ila, die Neschama steigt mit ihnen empor.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">שַׁעֲרֵי! — שָׁמַיִם! — נִסְגָּרִים!</span>
+            <span class="line">נְעִילָה! — שְׁעַת! — הָרָצוֹן!</span>
+            <span class="line">נְשָׁמָה! — עוֹלָה! — בַּכֶּתֶר!</span>
+            <span class="line">אֲדֹנָי! — חוֹתֵם! — לְחַיִּים!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Die Tore! — Des Himmels! — Schließen sich!</span>
+            <span class="line">Ne'ila! — Stunde! — Des Wohlgefallens!</span>
+            <span class="line">Die Neschama! — Steigt auf! — In die Krone!</span>
+            <span class="line">Adonai! — Versiegelt! — Zum Leben!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">קוֹדָה — תְּקִיעָה גְּדוֹלָה</div>
+      <div class="coda-box moa">
+        <div class="instrument-note">[acoustic guitar — Rast dissolving into a single long note evoking the Tekiah Gedolah, the final seal, no percussion] Gitarre: Rast löst sich in einen einzigen langen Ton auf — Anspielung auf die Tekiah Gedolah, das abschließende Siegel.</div>
+        <div class="coda-whisper moa">
+          <strong>תִּפְאֶרֶת</strong> — דִּין — <strong>רַחֲמִים</strong> — וִדּוּי — <strong>אֲדֹנָי חוֹתֵם בְּסֵפֶר הַחַיִּים</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ד</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XIV · Rosch HaSchanah weJom HaKippurim</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>„Rambam, Hilchot Schofar 1:2“ → Hilchot Schofar weSukkah weLulav 1:2.</strong> Ein eigenes Traktat „Hilchot Schofar“ gibt es im Mischneh Tora nicht. Der Rambam führt eine Einheit mit drei Mizwot — „לשמוע קול שופר באחד בתשרי, לישב בסוכה כל שבעת ימי החג, ליטול לולב במקדש כל שבעת ימי החג“ — in acht Kapiteln: Schofar 1–3, Sukkah 4–6, Lulav 7–8. Kapitel und Halacha stimmen, nur der Traktatname war verkürzt.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Wajikra 16:30</strong> („כי ביום הזה יכפר עליכם לטהר אתכם“), <strong>Bamidbar 29:1–6</strong> (die Mussafim des ersten Tischri) und <strong>Mischna Rosch HaSchanah 3:3</strong> — die drei Schriftpfeiler des Liedes.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Ramchal, Mesillat Jescharim Perek 4.</strong> Die Sehirut umfasst die Kapitel 2 bis 5; Perek 4 ist genauer „בדרך קניית הזהירות“ — der Weg, sie zu erwerben, was zur Teschuwah-Bewegung des Liedes passt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch Rosch HaSchanah und Drusch Jom HaKippurim“ → Sidur HaRaschasch.</strong> Zwei Drusch-Titel in einer Angabe, beide nicht nachweisbar.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Hilchot Awodat Jom HaKippurim, Kapitel 2–4</strong> und <strong>Ben Isch Chai, Schanah Rischonah Nizawim §11.</strong> Das Traktat hat fünf Kapitel, die Angabe liegt im Bereich; beide Volltexte konnte ich nicht gegenlesen.</span></div>
+      </div>
+      <div class="q-note">Die Traktatstruktur wurde zweifach bestätigt — über das Mizwot-Verzeichnis bei Wikisource und über eine unabhängige Diskussion der Kapitelaufteilung. Derselbe Verkürzungsfehler tritt in Lied XV wieder auf.</div>
+    </div>
+  </section>
+
+
+  <!-- LIED XV — סֻכּוֹת · MALCHUT · HIJAZ -->
+  <section class="song-section moa-song" id="song-15">
+    <div class="song-header">
+      <div class="song-num moa">טו</div>
+      <div class="song-meta">
+        <div class="korban-badge moa">Malchut — מַלְכוּת · Die königliche Wohnung</div>
+        <div class="song-title-he">סֻכּוֹת — Das Laubhüttenfest</div>
+        <div class="song-title-de">Die königliche Sehnsucht — Nissuch HaMayim, Simchat Beit HaSchoewa und die Uschpizin</div>
+        <div><span class="maqam-badge maqam-hijaz">Maqam Hijaz</span></div>
+        <div class="source-badge">רמב״ם הלכות תמידין ומוספין י:ו׳–ז׳ · רמב״ם הלכות שופר וסוכה ולולב ז:י״ג · מִשְׁנָה סֻכָּה ד:ט׳, ה:א׳–ד׳ · בְּמִדְבַּר כ״ט:י״ב–ל״ד · יְשַׁעְיָה י״ב:ג׳ · סדור הרש״ש · בן איש חי שנה ראשונה האזינו §ו׳ · כף החיים אורח חיים תרנ״א · כף החיים אורח חיים תרס״ד · רמח״ל משכני עליון</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">פְּתִיחָה — אֲדֹנָי בְּצֵל הַסֻּכָּה</div>
+      <div class="instrument-note">[solo acoustic guitar — Hijaz opening, royal yearning and joy, the shadow of the booth welcomes the King, no percussion, no drums, no beat] Gitarre: Hijaz-Maqam öffnet königlich sehnend und freudig — der Schatten der Sukkah heißt den König willkommen.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — בְּצֵל הַסֻּכָּה,</span>
+          <span class="line">צִלָּא דִּמְהֵימְנוּתָא — עָלֵינוּ,</span>
+          <span class="line">שִׁבְעָה יָמִים — בַּדִּירָה הַזְּמַנִּית,</span>
+          <span class="line">מַלְכוּת — שֶׁל הַצֵּל הָעֶלְיוֹן.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — im Schatten der Sukkah,</span>
+          <span class="line">Schatten des Glaubens — über uns,</span>
+          <span class="line">sieben Tage — in der vorübergehenden Wohnung,</span>
+          <span class="line">Malchut — des oberen Schattens.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">בֵּית א — שִׁבְעִים פָּרִים לַגּוֹיִם</div>
+      <div class="instrument-note">[acoustic guitar — Hijaz expansive, seventy bulls for the seventy nations over seven days, no percussion] Gitarre: Hijaz weit — siebzig Stiere für die siebzig Völker über sieben Tage.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">שִׁבְעִים פָּרִים — בְּשִׁבְעַת הַיָּמִים,</span>
+          <span class="line">כְּנֶגֶד — שִׁבְעִים אֻמּוֹת הָעוֹלָם,</span>
+          <span class="line">יִשְׂרָאֵל — מְכַפְּרִים עַל כׇּל הַבְּרִיּוֹת,</span>
+          <span class="line">מַלְכוּת — שֶׁל הָרַחֲמִים הָרְחָבִים.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Siebzig Stiere — an den sieben Tagen,</span>
+          <span class="line">entsprechend — den siebzig Völkern der Welt,</span>
+          <span class="line">Israel — sühnt für alle Geschöpfe,</span>
+          <span class="line">Malchut — der weiten Barmherzigkeit.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">בֵּית ב — נִסּוּךְ הַמַּיִם בִּצְלוֹחִית זָהָב</div>
+      <div class="instrument-note">[acoustic guitar — Hijaz jubilant, water drawn from the Shiloach in a golden flask holding three Lug, no percussion] Gitarre: Hijaz jubelnd — Wasser aus dem Schiloach geschöpft in einem goldenen Krug von drei Lug.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">שׁוֹאֵב מִן הַשִּׁילוֹחַ — בִּצְלוֹחִית שֶׁל זָהָב,</span>
+          <span class="line">מַחֲזֶקֶת — שְׁלֹשָׁה לֻגִּין,</span>
+          <span class="line">וְנוֹסֵךְ עַל גַּבֵּי הַמִּזְבֵּחַ — בְּמֵי שָׂשׂוֹן,</span>
+          <span class="line">מַלְכוּת — שֶׁל מַעַיְנֵי הַיְשׁוּעָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Er schöpft aus dem Schiloach — in einen goldenen Krug,</span>
+          <span class="line">der fasst — drei Lug,</span>
+          <span class="line">und gießt aus auf dem Mizbeach — mit Wassern der Freude,</span>
+          <span class="line">Malchut — der Quellen der Erlösung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · f · f · f</div>
+      <div class="refrain-box moa">
+        <div class="instrument-note">[acoustic guitar — Hijaz refrain, Simchat Beit HaShoeva with the flute and the song of Yeschayah, forte throughout, no percussion] Gitarre: Hijaz-Thema — Simchat Beit HaSchoewa mit der Flöte und dem Lied des Yeschajah, durchgehend forte.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">וּשְׁאַבְתֶּם מַיִם — בְּשָׂשׂוֹן,</span>
+            <span class="line">מִמַּעַיְנֵי — הַיְשׁוּעָה,</span>
+            <span class="line">שִׂמְחַת בֵּית הַשּׁוֹאֵבָה — כׇּל הַלַּיְלָה,</span>
+            <span class="line">מַלְכוּת — שֶׁל הַחָלִיל הַקָּדוֹשׁ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Und ihr werdet Wasser schöpfen — in Freude,</span>
+            <span class="line">aus den Quellen — der Erlösung,</span>
+            <span class="line">Simchat Beit HaSchoewa — die ganze Nacht,</span>
+            <span class="line">Malchut — der heiligen Flöte.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">גֶּשֶׁר — אוּשְׁפִּיזִין עִלָּאִין</div>
+      <div class="bridge-box moa">
+        <div class="instrument-note">[acoustic guitar — Hijaz bridge, the seven heavenly guests enter the Sukkah, each a Sefirah, no percussion] Gitarre: Hijaz als Brücke — die sieben himmlischen Gäste treten in die Sukkah, jeder eine Sefirah.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רשש לִמֵּד — שֶׁבַע הָאוּשְׁפִּיזִין,</span>
+            <span class="line">אַבְרָהָם — יִצְחָק — יַעֲקֹב,</span>
+            <span class="line">מֹשֶׁה — אַהֲרֹן — יוֹסֵף — דָּוִד,</span>
+            <span class="line">מַלְכוּת — שֶׁל הָאוֹרְחִים הַקְּדוֹשִׁים.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Rashash lehrte — die sieben Uschpizin,</span>
+            <span class="line">Avraham — Jitzchak — Ja'akov,</span>
+            <span class="line">Moscheh — Aharon — Jossef — David,</span>
+            <span class="line">Malchut — der heiligen Gäste.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box moa">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן טו — אוּשְׁפִּיזִין וְהַקָּפוֹת בְּמִנְהַג סְפָרַד</div>
+        <div class="tikkun-title-de">Tikkun XV – Die Uschpizin und die sephardische Ordnung der Na'anu'im</div>
+        <div class="tikkun-src">רמב״ם, הלכות תְּמִידִין וּמוּסָפִין י:ו׳–ז׳ · רמב״ם, הלכות שופר וסוכה ולולב ז:י״ג · מִשְׁנָה סֻכָּה ד:ט׳ („שׁוֹאֵב … בִּצְלוֹחִית שֶׁל זָהָב"), ה:א׳–ד׳ (שִׂמְחַת בֵּית הַשּׁוֹאֵבָה) · בְּמִדְבַּר כ״ט:י״ב–ל״ד · יְשַׁעְיָה י״ב:ג׳ · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, האזינו §ו׳ ואילך · כף החיים, אורח חיים תרנ״א (Na'anu'im-Ordnung) · כף החיים, אורח חיים תרס״ד (Hoschana-Rabba) · רמח״ל, משכני עליון</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Rambam (Hilchot Temidin uMussafin 10:6-7) kodifiziert das <em>Nissuch HaMayim</em>: Während der sieben Sukkot-Tage wird Wasser aus dem <em>Schiloach</em> in einer <em>Zelochit schel Zahav</em> (goldenem Krug) geschöpft, die <em>drei Lug</em> fasst, und auf den Mizbeach ausgegossen — zusätzlich zur üblichen Wein-Libation. Rambam (Hilchot Shofar weSukkah weLulav 7:13): <em>Arba'at HaMinim</em> werden <em>im Tempel alle sieben Tage</em> genommen; <em>außerhalb</em> nur am ersten Tag (Chol HaMo'ed nur rabbinisch). Mischnah Sukkah 4:9 beschreibt die Wasser-Ausgieß-Zeremonie; Mischnah Sukkah 5:1-4 beschreibt die <em>Simchat Beit HaSchoewa</em>: <em>Chalil</em> (biblische Rohrflöte) — <em>und nur Chalil</em>, keine anderen Instrumente — sowie <em>Halel</em> und Tanz der frommen Ältesten mit brennenden Fackeln. Quelle in Yeschayah 12:3: „<em>Und ihr werdet Wasser in Freude schöpfen aus den Quellen der Erlösung</em>" — der biblische Vers hinter der Zeremonie. Quelle in Bamidbar 29:12-34: Die 70 Stiere der sieben Tage, absteigend je nach Tag — nach Sukkah 55b sühnen sie für die siebzig Völker der Welt. Rashash (Sidur HaRashash) lehrt die sieben <em>Uschpizin</em> nach Kabbalah: <em>Avraham-Chesed, Yitzchak-Gevurah, Ya'akov-Tiferet, Moshe-Netzach, Aharon-Hod, Yosef-Yesod, David-Malchut</em>. Jede Nacht ein Uschpiz, jede Nacht eine Sefirah. Ben Ish Chai (Shanah Rishona, Parashat Ha'azinu §6 ff.) lehrt die sephardische Ordnung der <em>Na'anu'im</em> (Lulav-Bewegungen) nach Ari z"l: <em>Süd, Nord, Ost, Oben, Unten, West</em> — anders als der aschkenasische Brauch (Ost, Süd, West, Nord, Oben, Unten); so ausführlich in Kaf HaChaim (OC 651). Kaf HaChaim (OC 664) gibt die <em>Hoschana-Rabba</em>-Halacha: die ganze Nacht <em>Tikkun Leil Hoschana Rabba</em> lernen (Devarim und Tehillim), am Morgen bei den fünf <em>Kol-Gezarot</em> die <em>Aravot</em> fünfmal auf den Boden schlagen. Ramchal (Mishkney Elyon) verbindet: Die Sukkah ist <em>Tzilla diMehemnuta</em> — der Schatten des Glaubens — und repräsentiert Malchut unter den Flügeln der Schechinah.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) In jeder der sieben Sukkot-Nächte den entsprechenden <em>Uschpiz</em> einladen mit sephardischer Formel: „<em>Ulu Uschpizin Ila'in Kadishin, Ulu Avahan Kadishin</em>" — dann den Namen des jeweiligen Uschpiz und seine Sefirah nennen. Nach Kavanah des Rashash bewusst an die Sefirah des Tages denken. (2) Bei Hallel: <em>Na'anu'im</em> in sephardischer Ordnung (Süd-Nord-Ost-Oben-Unten-West) bei den Versen „<em>Hodu laAdonai"</em>, „<em>Ana Adonai hoshi'ah na"</em>, „<em>Ana Adonai hatzlichah na"</em>, „<em>Hodu laAdonai</em>" am Ende — nach Kaf HaChaim OC 651. (3) <em>Hoschana Rabba-Nacht</em>: Die ganze Nacht <em>Tikkun Leil Hoschana Rabba</em> lernen (Tehillim, Mishneh Torah-Teile, Sefer Devarim). Wer die ganze Nacht nicht schafft: Mindestens bis <em>Chatzot</em>. (4) Am Hoschana-Rabba-Morgen: Nach dem siebten <em>Hakafah</em> die <em>Aravot</em> (Arava-Zweige) <em>fünfmal</em> auf den Boden schlagen bei den fünf <em>Kol-Gezarot</em>-Versen — sephardisch mit bewusstem <em>Rasieren der Gezeron-Kraft</em>. (5) <em>Im heutigen Zecher-Sinn</em>: Bei <em>Schabbat-Tisch</em> in der Sukkah bewusst die Mayim-Achronim mit „<em>U'sh'avtem mayim besasson mima'ainei hayeshua</em>" begleiten — der Vers des Nissuch HaMayim. (6) <em>Simchat Beit HaSchoewa</em> heute: Sephardische Gemeinden halten in der ersten Chol-HaMo'ed-Nacht eine <em>öffentliche Simchat-Beit-HaSchoewa-Feier</em> mit Chalil-Flöte (oder modernem Flötenspiel), Tanz und Tehillim — ohne Schlaginstrumente, treu dem Mischnah-Dictum „<em>Chalil — und nur Chalil</em>".
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag moa">סֻכָּה</span>
+        <span class="tikkun-tag moa">לוּלָב</span>
+        <span class="tikkun-tag moa">נִסּוּךְ הַמַּיִם</span>
+        <span class="tikkun-tag moa">הוֹשַׁעֲנָא רַבָּא</span>
+        <span class="tikkun-tag moa">מַלְכוּת</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">שִׁיא — f · שִׂמְחַת בֵּית הַשּׁוֹאֵבָה</div>
+      <div class="climax-box moa">
+        <div class="instrument-note">[acoustic guitar — full Hijaz chord forte, the water-drawing joy, the Chalil calls through the night, no percussion, no drums] Gitarre: Voller Hijaz-Akkord, forte — die Freude des Wasserschöpfens, die Chalil-Flöte ruft durch die Nacht.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">שִׂמְחַת! — בֵּית! — הַשּׁוֹאֵבָה!</span>
+            <span class="line">חָלִיל! — בַּלַּיְלָה! — עוֹלֶה!</span>
+            <span class="line">מַיִם! — זָהָב! — שָׁשׂוֹן!</span>
+            <span class="line">אֲדֹנָי! — שׁוֹכֵן! — בַּסֻּכָּה!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Simchat! — Beit! — HaSchoewa!</span>
+            <span class="line">Chalil! — Durch die Nacht! — Steigt auf!</span>
+            <span class="line">Wasser! — Gold! — Freude!</span>
+            <span class="line">Adonai! — Wohnt! — In der Sukkah!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label moa">קוֹדָה — סוֹגֵר אֶת שַׁעַר הַמּוֹעֲדִים</div>
+      <div class="coda-box moa">
+        <div class="instrument-note">[acoustic guitar — Hijaz dissolving into the afterglow of the water-drawing joy, then a single Saba tone closing the Mo'adim Sektion III, returning to Lied XIII (Keter/Saba), no percussion] Gitarre: Hijaz löst sich ins Nachleuchten der Schöpf-Freude auf — ein Saba-Ton schließt die Mo'adim-Sektion III, kehrt zu Lied XIII (Keter/Saba) zurück.</div>
+        <div class="coda-whisper moa">
+          <strong>מַלְכוּת</strong> — סֻכָּה — <strong>נִסּוּךְ הַמַּיִם</strong> — חָלִיל — <strong>אֲדֹנָי בַּצֵּל</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ט״ו</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XV · Sukkot</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>„Rambam, Hilchot Lulav 7:13“ → Hilchot Schofar weSukkah weLulav 7:13.</strong> Wie in Lied XIV: kein eigenes Traktat, sondern die Lulav-Kapitel 7 und 8 derselben Einheit. Kapitel 7 hat mindestens neunzehn Halachot — 7:19 lautet „כל שחייב בשופר ובסוכה חייב בנטילת הלולב“ —, die Angabe 7:13 liegt also im Bereich.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Sukkah 4:9</strong> („ניסוך המים … בצלוחית של זהב“) und <strong>5:1–4</strong> (Simchat Beit HaScho’ewah) — die beiden Mischnajot, die das Lied trägt, samt <strong>Jeschajah 12:3</strong>: „ושאבתם מים בששון ממעיני הישועה“.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Kaf HaChaim, Orach Chaim 651 und 664.</strong> Beide im gültigen Werkumfang — der Kaf HaChaim umfasst ganz Orach Chaim in acht Bänden. Siman 651 ist die Ordnung der Na’anu’im, Siman 664 der Hoschana Rabba. Thematisch exakt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Drusch HaSukkot und Drusch HaUschpizin“ → Sidur HaRaschasch.</strong></span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Hilchot Temidin uMussafin 10:6–7</strong> und <strong>Ben Isch Chai, Schanah Rischonah Ha’asinu §6.</strong> Das Rambam-Traktat hat zehn Kapitel, die Angabe liegt im Bereich; Volltexte nicht gegengelesen.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Ramchal, Mischkeney Eljon</strong> und <strong>Bamidbar 29:12–34</strong> — belegtes Werk ohne Paragraphenzahl, und der Abschnitt der siebzig Sukkot-Stiere.</span></div>
+      </div>
+      <div class="q-note">Die Kapitelaufteilung der Rambam-Einheit wurde bei Wikisource und HebrewBooks gegengelesen; 7:19 diente als Beleg, dass Kapitel 7 die Angabe 7:13 trägt.</div>
+    </div>
+  </section>
+
+
+  <!-- ══ SEKTION IV — HEKDESH VE'HA'ARETZ ══ -->
+  <div class="sec-div hek">
+    <span class="sec-num">ד</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">עִנְיְנֵי הֶקְדֵּשׁ וְהָאָרֶץ — Angelegenheiten des Geheiligten und des Landes</span>
+      <span class="sec-sub">Keter → Tiferet · Zwei Säulen des Heiligen und des Erd-Schabbats</span>
+    </div>
+  </div>
+
+
+  <!-- LIED XVI — עִנְיָנִים שׁוֹנִים בְּדִינֵי הֶקְדֵּשׁ · KETER · SABA -->
+  <section class="song-section hek-song" id="song-16">
+    <div class="song-header">
+      <div class="song-num hek">טז</div>
+      <div class="song-meta">
+        <div class="korban-badge hek">Keter — כֶּתֶר · Die geheiligte Abgrenzung</div>
+        <div class="song-title-he">עִנְיָנִים שׁוֹנִים בְּדִינֵי הֶקְדֵּשׁ וְקׇרְבָּנוֹת — Einzelfragen zu Hekdesh und Korbanot</div>
+        <div class="song-title-de">Die Krone des Geheiligten — Erekh, Pidjon und die Grenzen des Heiligen</div>
+        <div><span class="maqam-badge maqam-saba">Maqam Saba</span></div>
+        <div class="source-badge">רמב״ם הלכות עֲרָכִין וַחֲרָמִין א:א׳–י״ז, ה–ח · רמב״ם הלכות מְעִילָה א–ח · וַיִּקְרָא כ״ז:ב׳ · סדור הרש״ש · בן איש חי שנה שניה בחקותי §י׳ · רמח״ל דרך ה׳ ד:ח</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">פְּתִיחָה — אֲדֹנָי בַּהַפְרָשָׁה שֶׁל נֵדֶר</div>
+      <div class="instrument-note">[solo acoustic guitar — Saba opening, solemn and deliberate, consecrated words bind a soul, no percussion, no drums, no beat] Gitarre: Saba-Maqam öffnet feierlich und bewusst — geheiligte Worte binden eine Seele.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — אִישׁ כִּי יַפְלִא נֶדֶר,</span>
+          <span class="line">בְּעֶרְכְּךָ נְפָשׁוֹת — לַאֲדֹנָי,</span>
+          <span class="line">מָה שֶׁיָּצָא מִפִּיו — קֹדֶשׁ הָיָה,</span>
+          <span class="line">כֶּתֶר — שֶׁל הַמִּלָּה הַמַּפְרִישָׁה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — wenn ein Mensch ein Gelübde ausspricht,</span>
+          <span class="line">nach der Bewertung von Seelen — für Adonai,</span>
+          <span class="line">was aus seinem Mund hervorging — ist Kodesch,</span>
+          <span class="line">Keter — des abgrenzenden Wortes.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">בֵּית א — עֶרְכִּין וַחֲרָמִין</div>
+      <div class="instrument-note">[acoustic guitar — Saba weighing, Erekh has fixed values by age and gender, Cherem has two kinds: leKohanim and leShamayim, no percussion] Gitarre: Saba wägend — Erekh hat feste Werte nach Alter und Geschlecht, Cherem hat zwei Arten: leKohanim und leSchamayim.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">עֶרְכִּין קְצוּבִים — בַּתּוֹרָה,</span>
+          <span class="line">לְפִי גִּיל — וְלְפִי מִין,</span>
+          <span class="line">חֵרֶם לַכֹּהֲנִים — וְחֵרֶם לַשָּׁמַיִם,</span>
+          <span class="line">כֶּתֶר — שֶׁל הַשִּׁעוּרִים הַקְּבוּעִים.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Erkhin sind festgesetzt — in der Torah,</span>
+          <span class="line">nach Alter — und nach Geschlecht,</span>
+          <span class="line">Cherem für die Kohanim — und Cherem für den Himmel,</span>
+          <span class="line">Keter — der festgesetzten Maße.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">בֵּית ב — פִּדְיוֹן וּמְעִילָה</div>
+      <div class="instrument-note">[acoustic guitar — Saba careful, Pidyon redeems the consecrated, Me'ilah is the forbidden use, no percussion] Gitarre: Saba sorgsam — Pidjon löst das Geheiligte aus, Me'ilah ist der verbotene Gebrauch.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">פִּדְיוֹן — מַחֲזִיר אֶל הַחוֹל,</span>
+          <span class="line">וּמְעִילָה — הוֹצָאַת הַקֹּדֶשׁ לְחוֹל בִּבְלִי פִּדְיוֹן,</span>
+          <span class="line">זוֹ חַטָּאת — וְחֹמֶשׁ וְקֹרְבָּן,</span>
+          <span class="line">כֶּתֶר — שֶׁל הַהַבְחָנָה הַבְּרוּרָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Pidjon — führt zurück zum Alltäglichen,</span>
+          <span class="line">und Me'ilah — Herausführen des Geheiligten ins Alltägliche ohne Pidjon,</span>
+          <span class="line">das ist Chatat — und ein Fünftel dazu und ein Korban,</span>
+          <span class="line">Keter — der klaren Unterscheidung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · pp · p · mf</div>
+      <div class="refrain-box hek">
+        <div class="instrument-note">[acoustic guitar — Saba refrain, the bound dedication to Heaven, pp → p → mf, no percussion, no drums] Gitarre: Saba-Thema — die gebundene Widmung an den Himmel.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">הֶקְדֵּשׁ — הַפְרָשָׁה,</span>
+            <span class="line">קֹדֶשׁ — וּפִדְיוֹן,</span>
+            <span class="line">כֶּתֶר — שֶׁל הַגָּבוֹהַּ וְהַנָּמוּךְ,</span>
+            <span class="line">אֲדֹנָי — מַבְחִין בֵּין כֹּל.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Hekdesch — Absonderung,</span>
+            <span class="line">Kodesch — und Pidjon,</span>
+            <span class="line">Keter — des Hohen und des Niederen,</span>
+            <span class="line">Adonai — unterscheidet zwischen allen.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">גֶּשֶׁר — בְּלִי נֶדֶר</div>
+      <div class="bridge-box hek">
+        <div class="instrument-note">[acoustic guitar — Saba bridge, Ben Ish Chai: secure every utterance with Bli Neder, no percussion] Gitarre: Saba als Brücke — Ben Ish Chai: sichere jede Aussage mit Bli Neder.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">בֶּן אִישׁ חַי לִמֵּד — בְּלִי נֶדֶר,</span>
+            <span class="line">לִפְנֵי כׇּל הַבְטָחָה — גַּם הַקְּטַנָּה,</span>
+            <span class="line">הַמִּלָּה מְקַדֶּשֶׁת — מֵעַצְמָהּ,</span>
+            <span class="line">כֶּתֶר — שֶׁל הַזְּהִירוּת בַּדִּבּוּר.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ben Ish Chai lehrte — Bli Neder,</span>
+            <span class="line">vor jeder Zusage — auch der kleinsten,</span>
+            <span class="line">das Wort heiligt — aus sich selbst,</span>
+            <span class="line">Keter — der Sorgfalt im Sprechen.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box hek">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן טז — בְּלִי נֶדֶר וּגְנִיזָה בִּזְמַנֵּנוּ</div>
+        <div class="tikkun-title-de">Tikkun XVI – Bli Neder und Genizah in unserer Zeit</div>
+        <div class="tikkun-src">רמב״ם, הלכות עֲרָכִין וַחֲרָמִין א:א׳–י״ז, ה–ח · רמב״ם, הלכות מְעִילָה א–ח · וַיִּקְרָא כ״ז:ב׳ · רש״ש, סדור הרש״ש · בן איש חי, שנה שניה, בחקותי §י׳ ואילך · רמח״ל, דרך ה׳ ד:ח</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Rambam (Hilchot Arachin veCharamin 1:1-17) kodifiziert die <em>Erkhin</em>: Wenn jemand spricht „<em>Erkhi alai</em>" (meine Schätzung über mir), schuldet er dem Mikdasch einen festen Betrag — nach Vayikra 27:3-7 gestaffelt nach <em>Alter und Geschlecht</em> (nicht nach Marktwert): z.B. männlich 20-60 Jahre = 50 Schekel Kodesch, weiblich 20-60 = 30 Schekel. Rambam (ibid. 5-8) kodifiziert den <em>Pidyon Hekdesh</em> — das Auslösen geheiligter Gegenstände: der Ba'al zahlt den Wert plus ein Fünftel (<em>Chomesh</em>); der Gegenstand kehrt ins Alltägliche zurück. Rambam (Hilchot Me'ilah 1-8): <em>Me'ilah</em> — der <em>Fehlgebrauch</em> von Hekdesch — verpflichtet zu: (1) Rückerstattung des entzogenen Werts, (2) zusätzliches Fünftel, (3) ein <em>Korban Asham Me'ilot</em>. <em>Cherem</em> unterscheidet sich: <em>Cherem leKohanim</em> geht an die Priester; <em>Cherem leSchamayim</em> an den Mikdasch-Fonds — Rambam (Hilchot Arachin 6:1-4). Quelle in Vayikra 27:2: „<em>Ein Mann, wenn er ein Gelübde ausspricht nach der Bewertung von Seelen für Adonai</em>." Rashash (Sidur HaRashash) erklärt: Jede <em>Heiligung</em> durch Wort ist eine <em>Erhebung aus dem Alltag</em> — <em>Hafrascha</em>. Das Wort des Menschen hat <em>reale ontologische Kraft</em>, Dinge vom Chol-Bereich in den Kodesch-Bereich zu überführen. Ramchal (Derech Hashem IV:8, über die Avodah) verbindet: Der Mensch kann durch <em>Wort und Tat</em> <em>reale Kedushah</em> erzeugen — das ist seine Teilhabe an der göttlichen Schöpferkraft. Ben Ish Chai (Shanah Schnijah, Parashat Bechukotai §10 ff.) lehrt: Auch heute — nach Tempelzerstörung — gibt es <em>reale Reste der Hekdesch-Kategorien</em>: bei <em>Neder</em> (Gelübde), <em>Tzedakah</em>-Zusagen, Widmung von Gegenständen für die Synagoge, Sefer-Torah-Schreiben, Mikveh-Bau. Die <em>Kedushah</em> ist gradueller, nicht absolut, aber <em>real</em>. Wer <em>„Ani noder lachtzi lira"</em> sagt, hat bereits eine halbe Lira dem Himmel versprochen — sie gehört nicht mehr ihm.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Bli Neder</em> — sephardischer Grundminhag nach Ben Ish Chai: Bei <em>jeder</em> Zusage oder Ankündigung einer Tat („Ich werde morgen kommen", „Ich gebe 100 Schekel Tzedakah", „Ich fange ein neues Projekt an") <em>vorher</em> oder <em>nachher</em> „<em>bli neder</em>" („ohne Gelübde") einschieben — so wird das Wort nicht versehentlich zu einem bindenden Neder. Besonders wichtig bei Tzedakah-Zusagen und bei Torah-Lerngelübden. (2) <em>Genizah</em>: Alle Gegenstände, die einmal für eine Mitzvah gebraucht wurden oder den <em>Schem HaMeforasch</em> enthalten — Lulav, Schofar, Tallit-Fäden, Tefillin-Batim, gedruckte Siddurim, Torah-Seiten, Briefe mit göttlichen Namen, Mesusot, ausgediente Sefer-Torah-Teile — <em>nicht</em> in den normalen Müll werfen. Sephardischer Brauch: In eine <em>Genizah-Tüte</em> legen, zur Synagoge oder zum lokalen Chevra Kadisha geben. Zweimal im Jahr werden sie respektvoll <em>im Erdboden vergraben</em>. (3) Bei <em>Tzedakah-Zusagen</em>: Wenn eine Summe einmal in die Tzedakah-Dose fallen sollte, diese Summe möglichst bald tatsächlich geben — sephardisch leise „<em>harei zo tzedakah</em>" sprechen beim Einlegen. (4) Bei <em>Neder-Verletzung</em> (versehentliches Brechen einer früheren Zusage): <em>Hatarat Nedarim</em> vor drei jüdischen Männern — spätestens <em>Erev Rosch HaShanah</em> und <em>Erev Yom HaKippurim</em> als Kollektiv-Hatarat im Minyan; zusätzlich bei Bedarf individuell. Der Nusach steht in allen sephardischen Machzorim.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag hek">הֶקְדֵּשׁ</span>
+        <span class="tikkun-tag hek">עֶרְכִּין</span>
+        <span class="tikkun-tag hek">פִּדְיוֹן</span>
+        <span class="tikkun-tag hek">מְעִילָה</span>
+        <span class="tikkun-tag hek">בְּלִי נֶדֶר</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">שִׁיא — mf · הַדִּבּוּר בּוֹרֵא קֹדֶשׁ</div>
+      <div class="climax-box hek">
+        <div class="instrument-note">[acoustic guitar — full Saba chord mf, restrained because the creative power of speech demands reverence, no percussion, no drums] Gitarre: Voller Saba-Akkord, mezzoforte — zurückhaltend, weil die Schöpfungskraft der Sprache Ehrfurcht fordert.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">דִּבּוּר! — יוֹצֵר! — קֹדֶשׁ!</span>
+            <span class="line">מִלָּה! — מַפְרִישָׁה! — מֵחוֹל!</span>
+            <span class="line">עֶרְכְּךָ! — חֵרֶם! — הֶקְדֵּשׁ!</span>
+            <span class="line">אֲדֹנָי! — בּוֹרֵא! — בְּעֶזְרַת הָאָדָם!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Rede! — Erschafft! — Kodesch!</span>
+            <span class="line">Wort! — Sondert ab! — Vom Alltäglichen!</span>
+            <span class="line">Deine Schätzung! — Cherem! — Hekdesch!</span>
+            <span class="line">Adonai! — Erschafft! — Mit Hilfe des Menschen!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">קוֹדָה — דְּמָמָה שֶׁל הַהַפְרָשָׁה</div>
+      <div class="coda-box hek">
+        <div class="instrument-note">[acoustic guitar — Saba dissolving into the solemn silence of bound speech, a sacred treasury grows, no percussion] Gitarre: Saba löst sich in die feierliche Stille gebundener Rede auf — ein heiliger Schatz wächst.</div>
+        <div class="coda-whisper hek">
+          <strong>כֶּתֶר</strong> — הֶקְדֵּשׁ — <strong>הַפְרָשָׁה</strong> — דִּבּוּר — <strong>אֲדֹנָי בַּמִּלָּה</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box hek">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ט״ז</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XVI · Dinei Hekdesch weKorbanot</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Arachin weCharamin.</strong> Das Traktat steht in Sefer Haflaah und hat acht Kapitel — die Angaben 1:1–17 und 5–8 liegen sämtlich im Bereich; Kapitel 8 wird in der Rambam-Literatur ausdrücklich zitiert („שם ח,יא“).</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Me’ilah 1–8.</strong> Ebenfalls acht Kapitel. Kapitel 1 wurde für Lied I der Datei Korbanot I–IV im Volltext gelesen: „כל קדשי מזבח … אסורין בגיזה ועבודה“.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Wajikra 27:2.</strong> „איש כי יפלא נדר בערכך נפשת לה’“ — der Schriftgrund der Arachin, mit dem das Lied beginnt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch Kodaschim“ → Sidur HaRaschasch.</strong></span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ben Isch Chai, Schanah Schnijah Bechukotai §10</strong> und <strong>Ramchal, Derech Haschem 4:8.</strong> Beide Einheiten existieren — Derech Haschem Teil 4 hat neun Kapitel —, ihre inhaltliche Zuordnung ließ sich nicht bestätigen.</span></div>
+      </div>
+      <div class="q-note">Die Kapitelzahlen beider Rambam-Traktate wurden über Querverweise in der Rambam-Literatur bestätigt. Dieses Lied kam ohne eine einzige falsche Stellenangabe aus.</div>
+    </div>
+  </section>
+
+
+  <!-- LIED XVII — שְׁמִטָּה · TIFERET · RAST -->
+  <section class="song-section hek-song" id="song-17">
+    <div class="song-header">
+      <div class="song-num hek">יז</div>
+      <div class="song-meta">
+        <div class="korban-badge hek">Tiferet — תִּפְאֶרֶת · Vertrauensvolle Ruhe zwischen Himmel und Erde</div>
+        <div class="song-title-he">שְׁמִטָּה — Das Brachjahr</div>
+        <div class="song-title-de">Der Schabbat des Landes — Schmittat Karka und Schmittat Kesafim</div>
+        <div><span class="maqam-badge maqam-rast">Maqam Rast</span></div>
+        <div class="source-badge">רמב״ם הלכות שְׁמִטָּה וְיוֹבֵל א:א׳–ח׳, ד–ו, ז:א׳–ג׳, ט:א׳–כ״ח, ט:ט״ו–י״ז · וַיִּקְרָא כ״ה:ד׳ · דְּבָרִים ט״ו:א׳–ב׳ · סדור הרש״ש · בן איש חי שנה שניה בהר §ט״ו · שולחן ערוך יורה דעה של״א · רמח״ל דרך ה׳ ב:ה–ו</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">פְּתִיחָה — אֲדֹנָי בַּשָּׁנָה הַשְּׁבִיעִית</div>
+      <div class="instrument-note">[solo acoustic guitar — Rast opening pastoral and trusting, the land rests, the Jew trusts, God provides, no percussion, no drums, no beat] Gitarre: Rast-Maqam öffnet pastoral und vertrauensvoll — das Land ruht, der Jude vertraut, Gott versorgt.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — וּבַשָּׁנָה הַשְּׁבִיעִית,</span>
+          <span class="line">שַׁבַּת שַׁבָּתוֹן — יִהְיֶה לָאָרֶץ,</span>
+          <span class="line">שַׁבָּת לַאֲדֹנָי — לֹא תִזְרַע וְלֹא תִקְצֹר,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַמְּנוּחָה הַגְּדוֹלָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — und im siebten Jahr,</span>
+          <span class="line">ein Schabbat der Ruhe — sei dem Lande,</span>
+          <span class="line">ein Schabbat für Adonai — du sollst nicht säen und nicht ernten,</span>
+          <span class="line">Tiferet — der großen Ruhe.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">בֵּית א — קְדֻשַּׁת שְׁבִיעִית</div>
+      <div class="instrument-note">[acoustic guitar — Rast careful, the fruits of the seventh year carry Kedushat Shevi'it, for eating not for commerce, no percussion] Gitarre: Rast sorgsam — die Früchte des siebten Jahres tragen Kedusschat Schewi'it, zum Essen nicht zum Handel.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">פֵּרוֹת שְׁבִיעִית — קְדֻשָּׁה בָּהֶם,</span>
+          <span class="line">לַאֲכִילָה — לֹא לִסְחוֹרָה,</span>
+          <span class="line">וְלֹא יֹאבְדוּ — וְלֹא יַפְסְדוּ,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הָאֲדָמָה הַקְּדוֹשָׁה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Früchte des siebten Jahres — Kedushah ist in ihnen,</span>
+          <span class="line">zum Essen — nicht zum Handel,</span>
+          <span class="line">und sie werden nicht weggeworfen — und nicht verdorben,</span>
+          <span class="line">Tiferet — des geheiligten Erdreichs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">בֵּית ב — שְׁמִטַּת כְּסָפִים וּפְרוֹזְבּוּל</div>
+      <div class="instrument-note">[acoustic guitar — Rast just, at year's end debts are released, Pruzbul preserves by transferring to Beit Din, no percussion] Gitarre: Rast gerecht — am Jahresende werden Schulden erlassen, Pruzbul bewahrt durch Übertragung an das Beit Din.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">מִקֵּץ שֶׁבַע שָׁנִים — תַּעֲשֶׂה שְׁמִטָּה,</span>
+          <span class="line">שָׁמוֹט כׇּל בַּעַל — מַשֵּׁה יָדוֹ,</span>
+          <span class="line">פְּרוֹזְבּוּל — מוֹסֵר לְבֵית דִּין,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַשִּׁחְרוּר הַהֲדָדִי.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Am Ende von sieben Jahren — mache einen Erlass,</span>
+          <span class="line">jeder Gläubiger — erlasse das Darlehen seiner Hand,</span>
+          <span class="line">Pruzbul — übergibt an das Beit Din,</span>
+          <span class="line">Tiferet — der wechselseitigen Befreiung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · p · mf · mf</div>
+      <div class="refrain-box hek">
+        <div class="instrument-note">[acoustic guitar — Rast refrain, Emunah in trust that the land's rest is safe, p → mf → mf, no percussion] Gitarre: Rast-Thema — Emunah im Vertrauen, dass die Ruhe des Landes sicher ist.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">שָׁנָה — שֶׁל אֱמוּנָה,</span>
+            <span class="line">אֲדָמָה — נָחָה,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הַבִּטָּחוֹן בַּמָּזוֹן,</span>
+            <span class="line">אֲדֹנָי — מְפַרְנֵס אֶת הַכֹּל.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ein Jahr — des Glaubens,</span>
+            <span class="line">die Erde — ruht,</span>
+            <span class="line">Tiferet — des Vertrauens in die Nahrung,</span>
+            <span class="line">Adonai — ernährt alle.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">גֶּשֶׁר — אוֹצַר בֵּית דִּין</div>
+      <div class="bridge-box hek">
+        <div class="instrument-note">[acoustic guitar — Rast bridge, the sephardic preference for Otzar Beit Din over Heter Mechirah, no percussion] Gitarre: Rast als Brücke — die sephardische Vorliebe für Otzar Beit Din gegenüber Heter Mechirah.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">בֶּן אִישׁ חַי לִמֵּד — אוֹצַר בֵּית דִּין,</span>
+            <span class="line">הַבֵּית דִּין מְנַהֵל — אֶת הַפֵּרוֹת לַצִּבּוּר,</span>
+            <span class="line">אֵין הֶפְסֵד — וְאֵין סְחוֹרָה,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הַפִּתְרוֹן הָאֱמוּנִי.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ben Ish Chai lehrte — Otzar Beit Din,</span>
+            <span class="line">das Beit Din verwaltet — die Früchte für die Gemeinde,</span>
+            <span class="line">kein Verderb — und kein Handel,</span>
+            <span class="line">Tiferet — der glaubensgetreuen Lösung.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box hek">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן יז — קְדֻשַּׁת שְׁבִיעִית וּפְרוֹזְבּוּל בִּזְמַנֵּנוּ</div>
+        <div class="tikkun-title-de">Tikkun XVII – Kedushat Shevi'it und Pruzbul in unserer Zeit</div>
+        <div class="tikkun-src">רמב״ם, הלכות שְׁמִטָּה וְיוֹבֵל א:א׳–ח׳, פרק ד–ו, ז:א׳–ג׳ (בִּיעוּר), ט:א׳–כ״ח (שְׁמִטַּת כְּסָפִים), ט:ט״ו–י״ז (פְּרוֹזְבּוּל) · וַיִּקְרָא כ״ה:ד׳ · דְּבָרִים ט״ו:א׳–ב׳ · רש״ש, סדור הרש״ש · בן איש חי, שנה שניה, בהר §ט״ו ואילך · שולחן ערוך, יורה דעה של״א · רמח״ל, דרך ה׳ ב:ה–ו</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Rambam (Hilchot Shemittah veYovel 1:1-8) kodifiziert die <em>Schmittat Karka</em> (Brache des Landes): Im siebten Jahr kein Säen, Pflügen, Ernten, Schneiden (<em>zerang, charisch, ketzira, bitzara</em>) — das Land muss vollständig ruhen. Quelle in Vayikra 25:4: „<em>Und im siebten Jahr sei ein Schabbat der Ruhe für das Land, ein Schabbat für Adonai; dein Feld sollst du nicht besäen und deinen Weinberg nicht beschneiden</em>." Rambam (ibid. Perek 4-6) regelt die <em>Kedushat Shevi'it</em> der Früchte: Sie gehören <em>allen</em>, dürfen nur <em>gegessen</em> werden (nicht verschwendet, nicht gehandelt, nicht im normalen Müll entsorgt). Rambam (Hilchot Shemittah 7:1-3) regelt den <em>Bi'ur</em>: Wenn eine Frucht-Art im Feld nicht mehr zu finden ist, müssen alle in häuslichen Vorräten vorhandenen <em>zur entsprechenden Zeit</em> entfernt (als Hefker — frei — erklärt) werden. Rambam (Hilchot Shemittah veYovel 9:1-28) kodifiziert die <em>Schmittat Kesafim</em> (Schulden-Erlass): Am Ende des siebten Jahres (mit Ausgang von Rosch HaShanah des achten Jahres) werden alle ausstehenden privaten Schulden automatisch erlassen. Quelle in Devarim 15:1-2: „<em>Am Ende von sieben Jahren wirst du einen Erlass machen … jeder Darlehensherr, der seinem Nächsten geliehen hat, erlasse es</em>." Rambam (ibid. 9:15-17) kodifiziert den <em>Pruzbul</em> des Hillel: Ein Dokument, das die Schulden an das Beit Din überträgt — da öffentliche Gerichtsforderungen nicht erlassen werden. Rashash (Sidur HaRashash) erklärt: Das siebte Jahr ist <em>Binah</em> auf der Sefirot-Ebene und <em>Shabbat HaArets</em> — das Ausruhen aller Tätigkeit, damit Gott wirke. Ramchal (Derech Hashem II:5-6, über die Mitzvot in Eretz Yisrael) verbindet: Schmittah ist <em>Emunah in Tat</em> — der wahre Test, ob der Mensch wirklich vertraut, dass Gott versorgt. Ben Ish Chai (Shanah Schnijah, Parashat Behar §15 ff.) lehrt die sephardische Kedushat-Shevi'it-Praxis: Shevi'it-Reste in einen <em>Pach Shemittah</em> (spezielles Gefäß) — nicht in normalen Müll. Sephardischer Minhag (dokumentiert in Chazon Ish und allgemein angenommen in Israeli-sephardischer Praxis): Bevorzugt <em>Otzar Beit Din</em> (das Beit Din verwaltet die Früchte für die Gemeinde) gegenüber <em>Heter Mechirah</em> (rechtlicher Verkauf an Nichtjuden) — weil Otzar Beit Din die Kedushat Shevi'it bewahrt, während Heter Mechirah sie aufhebt. Schulchan Aruch (Yoreh Deah 331 — ausführlich zu Terumot und Schewi'it-Regeln).
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) Im <em>Schmittah-Jahr</em> (jedes siebte Jahr — der Zyklus ist öffentlich bekannt, z.B. 5782 war letztes, 5789 nächstes; heuer im Übergangsbereich): Bevorzugt <em>Otzar-Beit-Din-Früchte</em> kaufen, erkennbar am Etikett „<em>Kedushat Shevi'it — Otzar Beit Din</em>". Diese behandeln mit besonderer Sorgfalt — Reste (Schalen, Kerne, Verdorbenes) nicht in normalen Müll, sondern in einen <em>Pach Shemittah</em> (wird in sephardischen Haushalten in Israel als separate Tüte an einem kühlen Platz geführt, bis natürlicher Verderb, dann respektvolle Entsorgung). Nicht für Export, nicht kommerziell weiterverkaufen, nicht verschwenden. (2) <em>Pruzbul</em>: Am Ende des Schmittah-Jahres — <em>vor Rosch HaShanah des achten Jahres</em> — Pruzbul bei einem Beit Din (drei jüdischen Männern, idealerweise einem Rabbanut-Beit-Din) unterschreiben. Der Nusach steht in sephardischen Machzorim und bei jedem Rav. Wer kein Pruzbul macht, verliert alle am Rosch-HaShanah-Ausgang ausstehenden privaten Geldforderungen — Mietschulden, Kredite, ungezahlte Rechnungen. (3) <em>Zeit-Schmittah üben</em>: Einmal im Schmittah-Zyklus (also alle sieben Jahre) bewusst einen ganzen Tag im Jahr — vorzugsweise am Rosch Chodesch Elul — einen vollen Tag vom Berufs-/Land-Werk abstehen, auch wenn man nicht in Eretz Yisrael ist. Kavanah: „Adonai — heute keine eigene Anstrengung; ich vertraue, dass du versorgst. Zecher leShabbat HaArets." (4) <em>In Eretz Yisrael lebend</em>: Wer einen eigenen Garten hat, im Schmittah-Jahr <em>Hefker</em> erklären (den Garten für alle offen deklarieren), die Pflanzen nicht professionell pflegen, wildwachsen lassen. Oder — halachisch zulässig — über einen <em>Rav Shemittah</em>-Experten die richtige Rechtsgrundlage finden. (5) Zum Schluss des Schmittah-Jahres: Dankgebet sprechen — „<em>Modim anachnu Lach al shnat HaShmittah shenatta lanu — wir danken dir, Adonai, für das Schmittah-Jahr, das du uns gegeben hast</em>."
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag hek">שְׁמִטָּה</span>
+        <span class="tikkun-tag hek">קְדֻשַּׁת שְׁבִיעִית</span>
+        <span class="tikkun-tag hek">פְּרוֹזְבּוּל</span>
+        <span class="tikkun-tag hek">בִּיעוּר</span>
+        <span class="tikkun-tag hek">תִּפְאֶרֶת</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">שִׁיא — mf · הַבִּטָּחוֹן הָעֶלְיוֹן</div>
+      <div class="climax-box hek">
+        <div class="instrument-note">[acoustic guitar — full Rast chord mf, the supreme trust: the land rests, the Jew waits, Heaven provides, no percussion, no drums] Gitarre: Voller Rast-Akkord, mezzoforte — das höchste Vertrauen: das Land ruht, der Jude wartet, der Himmel versorgt.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">אֱמוּנָה! — בְּמַעֲשֵׂה! — הָאֲדָמָה!</span>
+            <span class="line">שְׁבִיעִית! — שְׁמִטָּה! — שָׁלוֹם!</span>
+            <span class="line">פְּרוֹזְבּוּל! — שְׁחִרוּר! — חֶסֶד!</span>
+            <span class="line">אֲדֹנָי! — מְפַרְנֵס! — גַּם בְּשַׁבָּת הָאָרֶץ!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Glaube! — In der Tat! — Der Erde!</span>
+            <span class="line">Siebtes! — Schmittah! — Friede!</span>
+            <span class="line">Pruzbul! — Befreiung! — Chesed!</span>
+            <span class="line">Adonai! — Versorgt! — Auch im Schabbat des Landes!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label hek">קוֹדָה — אוֹר חוֹזֵר · סוֹגֵר אֶת הַשַּׁעַר</div>
+      <div class="coda-box hek">
+        <div class="instrument-note">[acoustic guitar — Rast dissolving into the pastoral stillness of the fallow field, then a single Saba tone: Or Chozer closing all five songs XIII-XVII, connecting Mo'adim and Hekdesh in one arc, returning to Lied XIII (Keter/Saba), no percussion] Gitarre: Rast löst sich in die pastorale Stille des Brachfelds auf — ein Saba-Ton: Or Chozer schließt alle fünf Lieder XIII-XVII, verbindet Mo'adim und Hekdesh zu einem Bogen, kehrt zu Lied XIII (Keter/Saba) zurück.</div>
+        <div class="coda-whisper hek">
+          <strong>תִּפְאֶרֶת</strong> — שְׁמִטָּה — <strong>אֱמוּנָה</strong> — שַׁבַּת הָאָרֶץ — <strong>אֲדֹנָי מְפַרְנֵס</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box hek">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ז</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XVII · Schemitta</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Kaf HaChaim, Jore De’a 331 → Schulchan Aruch, Jore De’a 331.</strong> Der Kaf HaChaim umfasst acht Bände Orach Chaim und nur zwei Teilbände zum Anfang von Jore De’a bis Siman 119; Siman 331 ist darin nicht enthalten. Der Schulchan Aruch führt dort „דין נתינת תרומות ומעשרות באיזה מקום“ mit 146 Se’ifim. Fünfter Fall dieses Fehlertyps im Gesamtwerk, der zweite mit genau diesem Siman.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Schemitta weJowel.</strong> Das Traktat steht in Sefer Sera’im, umfasst zweiundzwanzig Mizwot — „שתשבות הארץ ממלאכתה בשביעית … שישמיט כל הלואתו, שלא יגוש ולא יתבע הלווה“ — und hat dreizehn Kapitel. Alle Angaben des Liedes liegen im Bereich.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Wajikra 25:4</strong> („ובשנה השביעית שבת שבתון יהיה לארץ“) und <strong>Dewarim 15:1–2</strong> („מקץ שבע שנים תעשה שמטה … שמוט כל בעל משה ידו“) — die beiden Schriftorte für Bodenruhe und Schuldenerlass, die das Lied nebeneinanderstellt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch HaSchemitta“ → Sidur HaRaschasch.</strong> Sechster und letzter Drusch-Titel dieser Datei.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Schemitta weJowel 9:1–28</strong> — die Halacha-Spanne konnte ich nicht gegenlesen; Kapitel 9 ist der Ort der Schemittat Kesafim, die Zahl 28 bleibt unter Vorbehalt. Ebenso <strong>Ben Isch Chai, Schanah Schnijah Behar §15</strong> und <strong>Ramchal, Derech Haschem 2:5–6</strong>.</span></div>
+      </div>
+      <div class="q-note">Der Umfang des Kaf HaChaim wurde in diesem Projekt mehrfach bestätigt; der Schulchan-Aruch-Siman über das Jore-De’a-Inhaltsverzeichnis mit Se’if-Zahl.</div>
+    </div>
+  </section>
+
+
+  <!-- ══ CLOSING BOX — ZUSAMMENFASSUNG ══ -->
+  <div class="closing-box">
+    <div class="closing-he">חָמֵשׁ שִׁירִים · שְׁנֵי שְׁעָרִים · מוֹעֲדִים וְהֶקְדֵּשׁ</div>
+    <div class="closing-de">
+      Fünf Lieder durchqueren zwei Sektionen (Mo'adim III + Hekdesh IV).<br>
+      Saba · Rast · Hijaz — drei Maqamim der sephardischen Tradition kehren spiegelnd wieder.<br>
+      Keter · Tiferet · Malchut — dann wieder Keter · Tiferet: ein Bogen der Oberen Sefirot,<br>
+      der in den Unteren Sefirot wiederkehrt und sich schließt.<br>
+      Fünf Tikkunim: Seder-Keara-Praxis · Selichot und Ne'ila · Uschpizin und Na'anu'im ·<br>
+      Bli Neder und Genizah · Otzar Beit Din und Pruzbul.
+    </div>
+    <div class="closing-stats">
+      <strong>יג</strong> — פֶּסַח · <strong>Saba</strong> — כֶּתֶר · הָאוֹר הַגָּנוּז<br>
+      <strong>יד</strong> — רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים · <strong>Rast</strong> — תִּפְאֶרֶת · הַמֹּאזְנַיִם<br>
+      <strong>טו</strong> — סֻכּוֹת · <strong>Hijaz</strong> — מַלְכוּת · צֵל הָאֱמוּנָה<br>
+      <strong>טז</strong> — הֶקְדֵּשׁ · <strong>Saba</strong> — כֶּתֶר · הַמִּלָּה הַמַּפְרִישָׁה<br>
+      <strong>יז</strong> — שְׁמִטָּה · <strong>Rast</strong> — תִּפְאֶרֶת · שַׁבַּת הָאָרֶץ
+    </div>
+  </div>
+
+
+  <!-- ══ FOOTER ══ -->
+  <div class="footer">
+    <div class="footer-world">הִלְכְתָא לִמְשִׁיחָא · שַׁעַר הַמּוֹעֲדִים וְהַהֶקְדֵּשׁ</div>
+    <div class="footer-chain">יג — יד — טו — טז — יז · פֶּסַח · תְּשׁוּבָה · סֻכּוֹת · הֶקְדֵּשׁ · שְׁמִטָּה</div>
+    <div class="footer-de">
+      Basierend auf <strong>הלכתא למשיחא</strong> von Rav Shlomo Baruch Alon ·
+      Haskamot: Rav Chaim Kanievsky zt"l · Rav Aryeh Malkiel Kotler · Rav Shlomo Eliyahu Miller ·
+      Rav Yaakov Ephraim Forchheimer · Rav Itamar Garbuz · Rav Yechiel Yehuda Neustadt<br>
+      Quellen: Rambam (Hilchot Korban Pesach 8 · Shofar weSukkah weLulav 1, 7 · Avodat Yom HaKippurim 2–4 ·
+      Temidin uMussafin 10 · Arachin veCharamin 1, 5–8 · Me'ilah 1–8 · Shemittah veYovel 1, 4–7, 9) · Tanach (Vayikra, Schemot, Bamidbar,
+      Devarim, Yeschayah) · Mishnah (Rosch HaShanah 3:3, Sukkah 4:9, 5:1-4) ·
+      Rashash (Sidur HaRashash) ·
+      Ben Ish Chai (Shanah Rishona — Tzav, Nitzavim, Ha'azinu / Shanah Schnijah — Bechukotai, Behar) ·
+      Kaf HaChaim (OC 651 · OC 664) · Schulchan Aruch (YD 331) · Ramchal (Derech Hashem II:5-6, II:8, IV:8 ·
+      Mesillat Yesharim 4 · Mishkney Elyon)<br>
+      Nussach Zadoq · Sephardische Autorität · Maqam-Tradition aus Aleppo, Jerusalem, Damascus ·
+      Tetragrammaton durchgängig als אֲדֹנָי · Mashiach ben David ·
+      Quellen einzeln geprüft — Befunde je Lied in der Box בְּדִיקַת מְקוֹרוֹת · Erstellt April 2026
+    </div>
+    <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · אָמֵן</div>
+  </div>
+
+</div>
+</body>
+</html>

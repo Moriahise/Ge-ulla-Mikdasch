@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="he-IL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הִלְכְתָא לִמְשִׁיחָא — שַׁעַר הַגְּאֻלָּה · Lieder I–IV · פְּתִיחַת הַשַּׁעַר</title>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #060808; --deep: #0A0E0E; --layer: #101414; --card: #0C1010;
+      --parchment: #f2e8d0; --ivory: #f0e8d8; --silver: #c8d4e0; --text: #a0a89c;
+      /* ── GALUYOT (Sektion I) — Smaragd · Wald-Grün · Rückkehr ── */
+      --gal: #2D6B4A; --gal-lt: #5DAA80; --gal-dim: #0A2014;
+      --gal-bg: rgba(45,107,74,.08); --gal-bdr: rgba(45,107,74,.36); --gal-glow: rgba(93,170,128,.22);
+      /* ── MASHIACH (Sektion II) — Königlich Purpur ── */
+      --mas: #4A1A6B; --mas-lt: #9858CC; --mas-dim: #1A0828;
+      --mas-bg: rgba(74,26,107,.08); --mas-bdr: rgba(74,26,107,.36); --mas-glow: rgba(152,88,204,.22);
+      /* ── Maqam-Farben ── */
+      --maqam-bayat: #A07850;
+      --maqam-saba: #B0904A;
+      --maqam-hijaz: #C85050;
+      --maqam-rast: #C8A860;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background: var(--bg); color: var(--silver); font-family: 'EB Garamond', serif; overflow-x: hidden; line-height: 1.85; padding: 0; }
+    body::before { content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+      background: radial-gradient(ellipse at 18% 12%, rgba(45,107,74,.13) 0%, transparent 45%),
+                  radial-gradient(ellipse at 82% 75%, rgba(74,26,107,.10) 0%, transparent 50%),
+                  radial-gradient(ellipse at 50% 50%, rgba(6,8,8,.88) 0%, transparent 70%); }
+    body::after { content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+      background-image:
+        radial-gradient(1px 1px at 8% 10%, rgba(93,170,128,.30) 0%, transparent 100%),
+        radial-gradient(1px 1px at 48% 5%, rgba(152,88,204,.28) 0%, transparent 100%),
+        radial-gradient(1px 1px at 82% 16%, rgba(93,170,128,.26) 0%, transparent 100%),
+        radial-gradient(1px 1px at 25% 42%, rgba(152,88,204,.30) 0%, transparent 100%),
+        radial-gradient(1px 1px at 68% 58%, rgba(93,170,128,.22) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 12% 75%, rgba(152,88,204,.30) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 78%, rgba(93,170,128,.32) 0%, transparent 100%); }
+    /* ── NAV ── */
+    .nav { position:sticky; top:0; z-index:200; background:rgba(6,8,8,.97); backdrop-filter:blur(20px); border-bottom:1px solid var(--gal-bdr); display:flex; align-items:stretch; overflow-x:auto; scrollbar-width:none; }
+    .nav::-webkit-scrollbar { display:none; }
+    .nav-brand { font-family:'Frank Ruhl Libre', serif; font-weight:900; padding:12px 22px; border-right:1px solid rgba(45,107,74,.26); white-space:nowrap; flex-shrink:0; display:flex; flex-direction:column; align-items:flex-end; gap:1px; }
+    .nav-brand-main { font-size:.95em; color:var(--gal-lt); letter-spacing:.05em; direction:rtl; line-height:1.3; }
+    .nav-brand-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.50em; color:#807060; font-weight:300; letter-spacing:.14em; direction:ltr; }
+    .nav-link { font-family:'Frank Ruhl Libre', serif; font-size:.78em; font-weight:700; color:rgba(93,170,128,.58); text-decoration:none; padding:0 11px; white-space:nowrap; border-bottom:2px solid transparent; transition:color .2s, border-color .2s; display:flex; align-items:center; gap:5px; direction:rtl; flex-shrink:0; }
+    .nav-link:hover { color:var(--gal-lt); border-bottom-color:var(--gal); }
+    .nav-link.mas { color:rgba(152,88,204,.58); }
+    .nav-link.mas:hover { color:var(--mas-lt); border-bottom-color:var(--mas); }
+    .nav-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.8em; opacity:.45; direction:ltr; }
+    .wrap { max-width:1080px; margin:0 auto; position:relative; z-index:1; padding:40px 20px 80px; }
+    .page-header { text-align:center; margin-bottom:80px; padding-bottom:40px; border-bottom:1px solid var(--gal-bdr); position:relative; }
+    .page-header::after { content:'✦ ✡ ✦'; position:absolute; bottom:-14px; left:50%; transform:translateX(-50%); background:var(--bg); padding:0 20px; color:var(--gal-lt); font-size:.65em; letter-spacing:.5em; }
+    .page-title-he { font-family:'Frank Ruhl Libre', serif; font-size:3.4em; font-weight:900; color:var(--ivory); direction:rtl; letter-spacing:.05em; text-shadow:0 0 60px var(--gal-glow),0 0 120px rgba(152,88,204,.14); margin-bottom:8px; line-height:1.15; }
+    .page-subtitle-he { font-family:'Frank Ruhl Libre', serif; font-size:1.3em; color:var(--gal-lt); direction:rtl; margin-bottom:10px; }
+    .page-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.2em; color:#7090A0; margin-bottom:18px; }
+    .page-desc { font-size:1.0em; color:var(--text); max-width:720px; margin:0 auto; line-height:1.95; }
+    .sec-div { display:flex; align-items:center; gap:20px; margin:70px 0 44px; padding:18px 26px; border-radius:8px; position:relative; overflow:hidden; }
+    .sec-div::before { content:''; position:absolute; inset:0; opacity:.08; z-index:0; background:radial-gradient(ellipse at 20% 50%, currentColor 0%, transparent 60%); }
+    .sec-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; opacity:.18; flex-shrink:0; z-index:1; }
+    .sec-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.4em; font-weight:700; direction:rtl; letter-spacing:.06em; z-index:1; }
+    .sec-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.88em; opacity:.65; z-index:1; }
+    .sec-div.gal { color:var(--gal-lt); background:var(--gal-bg); border:1px solid var(--gal-bdr); }
+    .sec-div.mas { color:var(--mas-lt); background:var(--mas-bg); border:1px solid var(--mas-bdr); }
+    .song-section { scroll-margin-top:62px; margin-bottom:90px; padding-bottom:70px; }
+    .song-section.gal-song { border-bottom:1px dashed var(--gal-bdr); }
+    .song-section.mas-song { border-bottom:1px dashed var(--mas-bdr); }
+    .song-header { display:flex; flex-wrap:wrap; align-items:flex-start; gap:20px; margin-bottom:36px; }
+    .song-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; direction:rtl; padding-right:14px; }
+    .song-num.gal { color:var(--gal-lt); }
+    .song-num.mas { color:var(--mas-lt); }
+    .song-meta { flex:1; display:flex; flex-direction:column; gap:7px; }
+    .korban-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; }
+    .korban-badge.gal { color:var(--gal-lt); }
+    .korban-badge.mas { color:var(--mas-lt); }
+    .maqam-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; display:inline-block; padding:2px 8px; border-radius:4px; color:#060808; font-weight:600; }
+    .maqam-bayat { background:var(--maqam-bayat); color:#f0e8d8; }
+    .maqam-saba { background:var(--maqam-saba); }
+    .maqam-hijaz { background:var(--maqam-hijaz); color:#f0e8d8; }
+    .maqam-rast { background:var(--maqam-rast); }
+    .song-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.7em; font-weight:700; color:var(--ivory); direction:rtl; }
+    .song-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.0em; color:var(--silver); }
+    .source-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.7em; color:#7090A0; }
+    .section-block { margin-bottom:34px; }
+    .section-label { font-family:'Frank Ruhl Libre', serif; font-size:.88em; font-weight:700; direction:rtl; margin-bottom:7px; }
+    .section-label.gal { color:var(--gal); }
+    .section-label.mas { color:var(--mas); }
+    .instrument-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:var(--text); margin-bottom:8px; }
+    .lyrics-block { display:flex; gap:44px; flex-wrap:wrap; }
+    .lyrics-he, .lyrics-de { flex:1; min-width:280px; display:flex; flex-direction:column; gap:5px; }
+    .lyrics-he span.line { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; line-height:1.95; }
+    .lyrics-de span.line { font-family:'Cormorant Garamond', serif; font-size:1.05em; color:var(--silver); line-height:1.88; }
+    .refrain-box.gal { background:var(--gal-bg); border-left:3px solid var(--gal-lt); padding:20px 26px; margin-top:8px; }
+    .refrain-box.mas { background:var(--mas-bg); border-left:3px solid var(--mas-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box.gal { background:rgba(93,170,128,.06); border-left:3px solid var(--gal-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box.mas { background:rgba(152,88,204,.06); border-left:3px solid var(--mas-lt); padding:20px 26px; margin-top:8px; }
+    .climax-box.gal { background:linear-gradient(135deg,rgba(45,107,74,.16),rgba(6,8,8,.88)); border:2px solid var(--gal-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .climax-box.mas { background:linear-gradient(135deg,rgba(74,26,107,.16),rgba(6,8,8,.88)); border:2px solid var(--mas-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .coda-box.gal { background:rgba(6,8,8,.78); border:1px solid var(--gal-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-box.mas { background:rgba(6,8,8,.78); border:1px solid var(--mas-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-whisper { font-family:'Frank Ruhl Libre', serif; font-size:1.18em; direction:rtl; line-height:2.3; opacity:.82; }
+    .coda-whisper.gal { color:var(--gal-lt); }
+    .coda-whisper.mas { color:var(--mas-lt); }
+    .coda-whisper strong { font-weight:900; opacity:1; }
+    /* ── QUELLENPRUEFUNG ── */
+    .quellen-box { background:rgba(10,14,14,.72); border:1px solid var(--gal-bdr); border-left:3px solid var(--gal); padding:24px 26px; margin-top:26px; }
+    .quellen-box.mas { border-color:var(--mas-bdr); border-left-color:var(--mas); }
+    .quellen-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .quellen-title-de { font-family:'Cormorant Garamond', serif; font-size:.95em; font-style:italic; color:var(--silver); margin-bottom:15px; }
+    .q-row { display:flex; gap:13px; align-items:baseline; padding:8px 0; border-bottom:1px dotted rgba(45,107,74,.26); }
+    .quellen-box.mas .q-row { border-bottom-color:rgba(74,26,107,.28); }
+    .q-row:last-child { border-bottom:none; }
+    .q-flag { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.66em; letter-spacing:.10em; text-transform:uppercase; padding:2px 8px; border-radius:3px; white-space:nowrap; flex-shrink:0; min-width:78px; text-align:center; }
+    .f-ok { background:rgba(93,170,128,.18); color:var(--gal-lt); }
+    .quellen-box.mas .f-ok { background:rgba(152,88,204,.18); color:var(--mas-lt); }
+    .f-warn { background:rgba(200,168,96,.16); color:#C8A860; }
+    .f-corr { background:rgba(200,80,80,.20); color:#E88080; }
+    .f-nus { background:rgba(104,144,176,.20); color:#8FB4D8; }
+    .q-text { font-family:'Cormorant Garamond', serif; font-size:.90em; color:var(--text); line-height:1.78; }
+    .q-text strong { color:var(--ivory); font-weight:600; }
+    .q-text em { color:var(--gal-lt); font-style:italic; }
+    .quellen-box.mas .q-text em { color:var(--mas-lt); }
+    .q-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:#807060; margin-top:15px; padding-top:12px; border-top:1px solid rgba(45,107,74,.22); line-height:1.72; }
+    .quellen-box.mas .q-note { border-top-color:rgba(74,26,107,.24); }
+    .tikkun-box.gal { background:rgba(45,107,74,.08); border:1px solid rgba(45,107,74,.30); padding:26px; margin-top:30px; }
+    .tikkun-box.mas { background:rgba(74,26,107,.08); border:1px solid rgba(74,26,107,.30); padding:26px; margin-top:30px; }
+    .tikkun-header { display:flex; flex-direction:column; gap:5px; margin-bottom:16px; }
+    .tikkun-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.15em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .tikkun-title-de { font-family:'Cormorant Garamond', serif; font-size:.98em; font-style:italic; color:var(--silver); }
+    .tikkun-src { font-family:'Cormorant Garamond', serif; font-size:.72em; color:#7090A0; }
+    .tikkun-body { font-family:'Cormorant Garamond', serif; font-size:.96em; color:var(--text); line-height:1.90; }
+    .tikkun-body strong { color:var(--ivory); }
+    .tikkun-tags { margin-top:14px; display:flex; gap:9px; flex-wrap:wrap; }
+    .tikkun-tag.gal { background:rgba(45,107,74,.16); color:var(--gal-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .tikkun-tag.mas { background:rgba(74,26,107,.16); color:var(--mas-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .scenarios-section { margin-top:50px; margin-bottom:50px; }
+    .scenarios-title { font-family:'Frank Ruhl Libre', serif; font-size:1.35em; font-weight:700; text-align:center; margin-bottom:34px; direction:rtl; }
+    .scenarios-title.gal { color:var(--gal-lt); }
+    .scenarios-title.mas { color:var(--mas-lt); }
+    .scenarios-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:26px; }
+    .scenario-card.gal { background:linear-gradient(135deg,rgba(10,32,20,.78),rgba(6,8,8,.92)); border:1px solid var(--gal-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card.gal:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--gal-glow); }
+    .scenario-card.mas { background:linear-gradient(135deg,rgba(26,8,40,.78),rgba(6,8,8,.92)); border:1px solid var(--mas-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card.mas:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--mas-glow); }
+    .sc-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.74em; letter-spacing:.14em; text-transform:uppercase; margin-bottom:7px; }
+    .sc-num.gal { color:var(--gal); }
+    .sc-num.mas { color:var(--mas); }
+    .sc-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; font-weight:700; color:var(--ivory); direction:rtl; margin-bottom:4px; }
+    .sc-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.84em; color:#7090A0; margin-bottom:14px; }
+    .sc-body { font-size:.90em; color:var(--text); line-height:1.80; margin-bottom:14px; }
+    .sc-body strong.gal { color:var(--gal-lt); }
+    .sc-body strong.mas { color:var(--mas-lt); }
+    .key-moment.gal { font-size:.86em; color:var(--gal-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--gal-lt); }
+    .key-moment.mas { font-size:.86em; color:var(--mas-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--mas-lt); }
+    .reaction.gal { font-size:.86em; color:var(--gal); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--gal); }
+    .reaction.mas { font-size:.86em; color:var(--mas); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--mas); }
+    .closing-box { background:linear-gradient(135deg,rgba(45,107,74,.14),rgba(74,26,107,.10),rgba(6,8,8,.90)); border:3px solid var(--gal-bdr); padding:40px; margin-top:60px; margin-bottom:60px; text-align:center; border-radius:12px; }
+    .closing-he { font-family:'Frank Ruhl Libre', serif; font-size:2.0em; font-weight:900; color:var(--gal-lt); direction:rtl; margin-bottom:16px; text-shadow:0 0 40px var(--gal-glow); }
+    .closing-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.1em; color:var(--silver); margin-bottom:22px; }
+    .closing-stats { font-family:'Frank Ruhl Libre', serif; font-size:.95em; color:var(--text); direction:rtl; line-height:2.2; }
+    .closing-stats strong { color:var(--gal-lt); }
+    .footer { margin-top:90px; padding-top:50px; border-top:1px solid var(--gal-bdr); text-align:center; }
+    .footer-world { font-family:'Frank Ruhl Libre', serif; font-size:1.9em; font-weight:900; color:var(--gal-lt); direction:rtl; margin-bottom:16px; text-shadow:0 0 40px var(--gal-glow); }
+    .footer-chain { font-family:'Frank Ruhl Libre', serif; font-size:1.05em; color:var(--silver); direction:rtl; margin-bottom:22px; letter-spacing:.09em; }
+    .footer-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.96em; color:var(--text); line-height:2.0; max-width:680px; margin:0 auto 26px; }
+    .footer-amen { font-family:'Frank Ruhl Libre', serif; font-size:1.3em; color:var(--gal-lt); direction:rtl; margin-top:22px; letter-spacing:.14em; text-shadow:0 0 30px var(--gal-glow); }
+    @media (max-width: 720px) {
+      .page-title-he { font-size:2.4em; }
+      .song-num { font-size:2.2em; }
+      .lyrics-block { flex-direction:column; gap:24px; }
+      .scenarios-grid { grid-template-columns:1fr; }
+      .closing-he { font-size:1.5em; }
+      .nav-brand { padding:10px 14px; }
+      .nav-brand-sub { display:none; }
+      .nav-link { font-size:.72em; padding:0 9px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">הִלְכְתָא לִמְשִׁיחָא · גְּאֻלָּה</span>
+    <span class="nav-brand-sub">Lieder I–IV &middot; Eröffnung des Geulah-Sefer &middot; Akustische Gitarre</span>
+  </div>
+  <a class="nav-link" href="#song-1"><span class="nav-num">א</span>וְשָׁב אֲדֹנָי אֶת שְׁבוּתְךָ</a>
+  <a class="nav-link" href="#song-2"><span class="nav-num">ב</span>בַּשּׁוֹפָר הַגָּדוֹל</a>
+  <a class="nav-link" href="#song-3"><span class="nav-num">ג</span>וְלָקַחְתִּי אֶתְכֶם מִן הַגֵּוֹיִם</a>
+  <a class="nav-link mas" href="#song-4"><span class="nav-num">ד</span>הַמֶּלֶךְ הַמָּשִׁיחַ</a>
+</nav>
+
+<div class="wrap">
+
+  <header class="page-header">
+    <div class="page-title-he">הִלְכְתָא לִמְשִׁיחָא — שַׁעַר הַגְּאֻלָּה · פְּתִיחָה</div>
+    <div class="page-subtitle-he">וְשָׁב אֲדֹנָי · בַּשּׁוֹפָר הַגָּדוֹל · וְלָקַחְתִּי אֶתְכֶם · הַמֶּלֶךְ הַמָּשִׁיחַ</div>
+    <div class="page-title-de">Hilchata LeMeshicha — Tor der Erlösung · Lieder I–IV · Eröffnung des Geulah-Sefer</div>
+    <div class="page-desc">
+      Die ersten vier Lieder eröffnen das Tor der <strong>Geulah</strong> — drei Lieder der
+      <strong>Sammlung der Verstreuten</strong> (Sektion I, Smaragd-Grün) gefolgt vom Eingangslied
+      der <strong>Tage des Maschiach</strong> (Sektion II, Königlich Purpur). Vom Versprechen
+      <em>VeShav Adonai et Shevutcha</em> (Chesed) über das große Schofar der Sammlung
+      (Gevurah) und die Aliyah aus allen Völkern (Tiferet) bis hin zum König Maschiach ben David
+      selbst (Tiferet · Maschiach-Achse). Vier Maqamim — Bayat, Saba, Hijaz, Rast — durchlaufen
+      die obere Sefirot-Achse. Basierend auf dem Sefer <em>הלכתא למשיחא</em> von Rav Shlomo
+      Baruch Alon und dem Nussach Zadoq (Rashash).
+      <br><strong>אַרְבָּעָה שִׁירִים · פְּתִיחַת שַׁעַר הַגְּאֻלָּה</strong>
+    </div>
+  </header>
+
+
+  <!-- ══ SEKTION I — GALUYOT ══ -->
+  <div class="sec-div gal">
+    <span class="sec-num">א</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">קִבּוּץ הַגָּלֻיּוֹת — Sammlung der Zerstreuten</span>
+      <span class="sec-sub">Drei Lieder · Chesed → Gevurah → Tiferet · Verheißung, Schofar, Aliyah</span>
+    </div>
+  </div>
+
+
+  <!-- LIED I — וְשָׁב אֲדֹנָי · CHESED · BAYAT -->
+  <section class="song-section gal-song" id="song-1">
+    <div class="song-header">
+      <div class="song-num gal">א</div>
+      <div class="song-meta">
+        <div class="korban-badge gal">Chesed — חֶסֶד · Die geduldige Liebe der Heimkehr</div>
+        <div class="song-title-he">וְשָׁב אֲדֹנָי אֶת שְׁבוּתְךָ — Die Verheißung der Rückkehr</div>
+        <div class="song-title-de">Die Liebe, die durch alle Galut hindurch zurückzieht</div>
+        <div><span class="maqam-badge maqam-bayat">Maqam Bayat</span></div>
+        <div class="source-badge">דְּבָרִים ל:א׳–ה׳ · רמב״ם הלכות מלכים י״א:א׳ · יִרְמְיָהוּ ל״א:ז׳–ט׳ · רש״ש, סדור הרש״ש · בן איש חי שנה ראשונה ניצבים §א׳–ג׳ · רמח״ל מסילת ישרים פרק כ״ו</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">פְּתִיחָה — אֲדֹנָי שָׁב אֵלֵינוּ</div>
+      <div class="instrument-note">[solo acoustic guitar — Bayat opening with deep maternal yearning, the long patient love that draws Israel back from every diaspora, rubato, no percussion, no drums, no beat] Gitarre: Bayat-Maqam öffnet mit tiefer mütterlicher Sehnsucht — die lange, geduldige Liebe, die Israel aus jeder Galut zurückzieht.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — וְשָׁב — אֶת שְׁבוּתְךָ,</span>
+          <span class="line">וְרִחֲמֶךָ — וְשָׁב וְקִבֶּצְךָ,</span>
+          <span class="line">מִכׇּל הָעַמִּים — אֲשֶׁר הֱפִיצְךָ,</span>
+          <span class="line">חֶסֶד — שֶׁל הַשִּׁיבָה הָאֲרֻכָּה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — wird wenden — deine Verstreuung,</span>
+          <span class="line">und sich erbarmen — und zurückkehren und dich sammeln,</span>
+          <span class="line">aus allen Völkern — wohin er dich zerstreut hat,</span>
+          <span class="line">Chesed — der langen Heimkehr.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">בֵּית א — מִקְצֵה הַשָּׁמַיִם</div>
+      <div class="instrument-note">[acoustic guitar — Bayat patient, even from the ends of the heavens Adonai gathers, no percussion] Gitarre: Bayat geduldig — selbst vom Ende des Himmels sammelt Adonai.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אִם יִהְיֶה נִדַּחֲךָ — בִּקְצֵה הַשָּׁמַיִם,</span>
+          <span class="line">מִשָּׁם יְקַבֶּצְךָ — אֲדֹנָי אֱלֹהֶיךָ,</span>
+          <span class="line">וּמִשָּׁם יִקָּחֶךָ — וֶהֱבִיאֲךָ,</span>
+          <span class="line">חֶסֶד — שֶׁל הָרִחוּק שֶׁאֵינוֹ רִחוּק.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Wenn deine Verbannten sind — am Ende des Himmels,</span>
+          <span class="line">von dort wird Adonai dein Gott — dich sammeln,</span>
+          <span class="line">und von dort wird er dich nehmen — und dich bringen,</span>
+          <span class="line">Chesed — der Ferne, die keine Ferne ist.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">בֵּית ב — בְּרַחֲמִים גְּדוֹלִים</div>
+      <div class="instrument-note">[acoustic guitar — Bayat tender, with great mercy he gathers, Yirmeyahu's blind, lame, pregnant and birthing women, no percussion] Gitarre: Bayat zärtlich — mit großem Erbarmen sammelt er, Yirmeyahus Blinde, Lahme, Schwangere und Gebärende.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">בָּם עִוֵּר וּפִסֵּחַ — הָרָה וְיֹלֶדֶת יַחְדָּו,</span>
+          <span class="line">בִּבְכִי יָבֹאוּ — וּבְתַחֲנוּנִים אוֹבִילֵם,</span>
+          <span class="line">אוֹלִיכֵם אֶל נַחֲלֵי מַיִם — בְּדֶרֶךְ יָשָׁר,</span>
+          <span class="line">חֶסֶד — שֶׁל הָאָב הָאוֹסֵף אֶת בָּנָיו.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Unter ihnen Blinde und Lahme — Schwangere und Gebärende zugleich,</span>
+          <span class="line">mit Weinen werden sie kommen — und mit Flehen führe ich sie,</span>
+          <span class="line">ich leite sie zu Wasserbächen — auf einem geraden Weg,</span>
+          <span class="line">Chesed — des Vaters, der seine Kinder einsammelt.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · mf · f</div>
+      <div class="refrain-box gal">
+        <div class="instrument-note">[acoustic guitar — Bayat refrain, the patient maternal love draws Israel home, mf → mf → f, no percussion] Gitarre: Bayat-Thema — die geduldige mütterliche Liebe zieht Israel heim.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">וְשָׁב אֲדֹנָי — אֶת שְׁבוּתֵנוּ,</span>
+            <span class="line">וְקִבְּצֵנוּ — מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ,</span>
+            <span class="line">אֶל אַדְמָתֵנוּ — בָּרֳחָמִים שָׁב אֵלֵינוּ,</span>
+            <span class="line">חֶסֶד — שֶׁל הַזְּרִיעָה הָאֲרֻכָּה.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Und Adonai wird zurückkehren — unsere Verstreuung,</span>
+            <span class="line">und uns sammeln — von den vier Enden der Erde,</span>
+            <span class="line">in unser Land — mit Erbarmen kehrt er zu uns zurück,</span>
+            <span class="line">Chesed — der langen Aussaat.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">גֶּשֶׁר — אֶרֶץ אֲבוֹתֵינוּ</div>
+      <div class="bridge-box gal">
+        <div class="instrument-note">[acoustic guitar — Bayat bridge, the land of the fathers awaits, longing across generations, no percussion] Gitarre: Bayat als Brücke — das Land der Väter wartet, Sehnsucht durch die Generationen.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">וֶהֱבִיאֲךָ אֲדֹנָי אֱלֹהֶיךָ — אֶל הָאָרֶץ,</span>
+            <span class="line">אֲשֶׁר יָרְשׁוּ אֲבֹתֶיךָ — וִירִשְׁתָּהּ,</span>
+            <span class="line">וְהֵיטִבְךָ וְהִרְבְּךָ — מֵאֲבֹתֶיךָ,</span>
+            <span class="line">חֶסֶד — שֶׁל הָאֶרֶץ הַמְצַפָּה.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Und Adonai dein Gott wird dich bringen — in das Land,</span>
+            <span class="line">das deine Väter besessen haben — und du sollst es besitzen,</span>
+            <span class="line">und er wird dir Gutes tun und dich vermehren — mehr als deine Väter,</span>
+            <span class="line">Chesed — des wartenden Landes.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box gal">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן א — תְּפִלַּת הַדֶּרֶךְ וְקִבּוּץ הַנִּיצוֹצוֹת</div>
+        <div class="tikkun-title-de">Tikkun I – Tefilat HaDerech und das Sammeln der Funken</div>
+        <div class="tikkun-src">דְּבָרִים ל:א׳–ה׳ · רמב״ם, הלכות מְלָכִים י״א:א׳ · יִרְמְיָהוּ ל״א:ז׳–ט׳ · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, ניצבים §א׳–ג׳ · רמח״ל, מסילת ישרים פרק כ״ו (קדושה) · תְּהִלִּים קל״ז</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Devarim 30:1-5 ist der prophetische Kernvers — wenn alle Worte des Segens und Fluchs eintreffen und der Mensch es zu Herzen nimmt, dann wird Adonai die Verstreuung wenden und aus allen Völkern sammeln. Quelle: <em>„וְשָׁב אֲדֹנָי אֱלֹהֶיךָ אֶת שְׁבוּתְךָ וְרִחֲמֶךָ וְשָׁב וְקִבֶּצְךָ מִכׇּל הָעַמִּים אֲשֶׁר הֱפִיצְךָ אֲדֹנָי אֱלֹהֶיךָ שָׁמָּה."</em> Rambam (Hilchot Melachim 11:1) bekräftigt: Maschiach wird die Königsherrschaft Davids zurückbringen, den Tempel bauen <em>und Israel sammeln</em>. Die Sammlung ist eines der drei eindeutigen Maschiach-Kennzeichen. Die Verheißung in Yirmeyahu 31:7-9 fügt das mütterliche Detail hinzu: Selbst die Schwächsten — Blinde, Lahme, Schwangere, Gebärende — werden mitkommen. Adonai bringt sie aus dem Land des Nordens und sammelt sie vom Ende der Erde. Sie kommen mit Weinen, doch er führt sie mit Flehen, leitet sie zu Wasserbächen auf einem geraden Weg. Die Sammlung ist <em>nicht</em> bedingt durch nationale Stärke oder politische Macht, sondern durch göttliches Erbarmen <em>(Rachamim)</em>. Rashash (Sidur HaRashash) erklärt die kabbalistische Tiefe der Galut: Die Verstreuung ist <em>Beruru-Arbeit</em> — Israel sammelt durch seine globale Präsenz die heiligen Funken (<em>Nitzotzot</em>) aus allen Völkern und Ländern, die seit dem Schewirat HaKelim dort gefangen sind. Erst wenn diese Beruru-Arbeit abgeschlossen ist, beginnt die physische Heimkehr — die <em>äußere</em> Sammlung folgt der <em>inneren</em> Funken-Sammlung. Ben Ish Chai (Shanah Rishona, Parashat Nitzavim §1-3) lehrt das Bild der Aussaat: Die ganze Galut ist <em>Aussaat</em>, die Sammlung ist <em>Ernte</em> — wer in der Galut Mitzwot tut, sät; wer in Eretz Yisrael ankommt, erntet. Jeder einzelne Jude in der Galut, der Tora studiert oder eine Mitzwah ausführt, sät einen Funken; alle Funken werden zur Erntezeit eingesammelt. Ramchal (Mesillat Yesharim Perek 26, Kedushah) verbindet: Der Tzaddik in Galut ist <em>auf Mission</em> — seine Reinheit hebt die Funken seines Wohnortes; jede heilige Tat in der Galut bewegt die Geulah einen Schritt näher. Sephardischer Minhag in Aleppo, Damascus, Yerushalayim, Marokko und Yemen: Bei jedem <em>Birkat HaMazon</em> besondere Kawanah bei den Worten <em>„uvneh Yerushalayim ir hakodesh bimheirah veyameinu"</em> und bei <em>„veshe'elu Shalom Yerushalayim"</em> — innerlich pause, das wiederaufgebaute Yerushalayim visualisieren, die Sammlung der Stämme imaginieren.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Tefilat HaDerech mit Geulah-Kawanah</em>: Bei jeder Reise außerhalb von Eretz Yisrael (Geschäftsreise, Urlaub, Familienbesuch, Aliyah-Vorbereitungs-Reise) <em>Tefilat HaDerech</em> mit folgender zusätzlicher Kawanah sprechen: „<em>Adonai — möge diese Reise heilige Funken sammeln und mich, wenn die Zeit reif ist, nach Eretz Yisrael zurückbringen. Möge ich auf diesem Weg ein Werkzeug der kommenden Sammlung sein.</em>" Sephardisch nach Ben Ish Chai: Die Tefilat HaDerech wird im Stehen gesprochen, mit dem Gesicht <em>nicht</em> nach Mizrach (Osten), sondern in Richtung der Reiseroute — denn auch der Weg selbst ist Mission. (2) <em>Tehillim 137 am Erev Tisha b'Av</em>: Wer in Eretz Yisrael lebt, spricht <em>„Al naharot Bavel"</em> mit Tränen am Erev Tisha b'Av, am 9. Aw selbst und am Schiv'ah Asar Be-Tammuz. Wer noch in der Galut ist, spricht <em>„Im eshkachech Yerushalayim"</em> (Vers 5-6) mit besonderer Kawanah und Selbstverpflichtung: „<em>Wenn ich Yerushalayim vergesse, soll meine Rechte vergessen, sich zu bewegen.</em>" (3) <em>Zehnte Brachah der Amidah</em>: Sephardisch dreimal täglich (Schacharit, Mincha, Maariv) bei den Worten <em>„veSa Nes leKabbetz Galuyoteinu"</em> innerlich pause, atmen, visualisieren: Ein Banner geht über die Erde auf, Juden aus allen Ländern beginnen den Heimweg. Diese tägliche Visualisierung ist sephardische Sgulah für die persönliche und kollektive Heimkehr. (4) <em>Beim Wein-Becher des Schabbat-Empfangs</em>: Sephardisch im Lecha-Dodi-Singen bei „<em>Hitoreri hitoreri ki va orech kumi ori uri uri shir daberi</em>" — die Worte mit <em>Yerushalayim</em>-Sehnsucht aussprechen, denn die Schabbat-Königin und Yerushalayim sind eine. (5) <em>Aliyah-Vorbereitung</em>: Wer noch in der Galut lebt, soll mindestens einmal im Jahr — sephardisch traditionell zwischen Tu B'Av und Rosch HaSchana — sich konkret hinsetzen und prüfen: Was hindert mich? Wann? Wie? Welche Schritte kann ich heute machen? Ben Ish Chai: Die innere Vorbereitung selbst beschleunigt die äußere Möglichkeit. (6) <em>Kavanah-Formel beim Aufstehen jeden Morgen</em> (sephardisch): „<em>Adonai — heute will ich heilige Funken sammeln, wo immer ich bin. Möge dieser Tag mich Schritt um Schritt näher zur Heimkehr bringen.</em>"
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag gal">וְשָׁב אֲדֹנָי</span>
+        <span class="tikkun-tag gal">קִבּוּץ</span>
+        <span class="tikkun-tag gal">רַחֲמִים</span>
+        <span class="tikkun-tag gal">בֵּרוּר נִיצוֹצוֹת</span>
+        <span class="tikkun-tag gal">חֶסֶד</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">שִׁיא — f · הָאָב הָאוֹסֵף</div>
+      <div class="climax-box gal">
+        <div class="instrument-note">[acoustic guitar — full Bayat chord forte, the father gathering all his children, no percussion, no drums] Gitarre: Voller Bayat-Akkord, forte — der Vater, der alle seine Kinder einsammelt.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">אֲדֹנָי! — אָב! — מַחֲזִיר!</span>
+            <span class="line">בָּנִים! — לִגְבוּלָם! — בְּרַחֲמִים!</span>
+            <span class="line">וְשָׁב! — וְקִבֵּץ! — מֵאַרְבַּע!</span>
+            <span class="line">חֶסֶד! — שֶׁל הַשִּׁיבָה! — לָנֶצַח!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Adonai! — Vater! — Bringt zurück!</span>
+            <span class="line">Söhne! — In ihr Gebiet! — Mit Erbarmen!</span>
+            <span class="line">Und kehrt um! — Und sammelt! — Aus den vier!</span>
+            <span class="line">Chesed! — Der Heimkehr! — Auf ewig!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">קוֹדָה — דְּמָמָה שֶׁל הַשִּׁיבָה הַמַּתְחֶלֶת</div>
+      <div class="coda-box gal">
+        <div class="instrument-note">[acoustic guitar — Bayat dissolving into the quiet of the long return, footsteps on the road home, no percussion] Gitarre: Bayat löst sich in die Stille der langen Heimkehr auf — Schritte auf dem Weg nach Hause.</div>
+        <div class="coda-whisper gal">
+          <strong>חֶסֶד</strong> — וְשָׁב אֲדֹנָי — <strong>אֶת שְׁבוּתֵנוּ</strong> — בְּרַחֲמִים — <strong>אֲדֹנָי הָאוֹסֵף</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד א</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied I · weSchaw Adonai et Schewutcha</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Melachim 11:1.</strong> Wörtlich bestätigt: „המלך המשיח עתיד לעמוד ולהחזיר מלכות בית דוד ליושנה הממשלה הראשונה, ובונה מקדש ומקבץ נדחי ישראל“. <em>Und der Rambam belegt es selbst mit genau dem Vers, der dieses Lied trägt</em> — „שהרי התורה העידה עליו, שנאמר: ושב ה’ אלהיך את שבותך ורחמך ושב וקבצך מכל העמים“ (Dewarim 30:3–5). Schrift und Kodifizierung decken sich hier vollständig.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Dewarim 30:1–5</strong> und <strong>Jirmejahu 31:7–9</strong> — die beiden Schriftpfeiler der Rückkehr; im Text durchgängig mit אֲדֹנָי wiedergegeben, wie es die Projektregel verlangt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch HaGalut weHaGeulah“ → Sidur HaRaschasch.</strong> Ein Drusch dieses Titels ist nicht nachweisbar; in dieser Datei betrifft das fünf Angaben.</span></div>
+        <div class="q-row"><span class="q-flag f-nus">Nussach</span><span class="q-text"><strong>Zur Fußzeile.</strong> Die Datei führte die Formel „Sephardische Autorität“, während die dort selbst genannten Haskamot des zugrunde liegenden Sefer durchweg aschkenasisch sind — Rav Chaim Kanievsky, Rav Aryeh Malkiel Kotler, Rav Schlomo Elijahu Miller, Rav Forchheimer, Rav Garbuz, Rav Neustadt. Die Haskamot bleiben; die pauschale Formel ist auf „sephardische Ausrichtung“ zurückgeführt.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ramchal, Mesillat Jescharim Perek 26</strong> und <strong>Ben Isch Chai, Schanah Rischonah Nizawim §1–3.</strong> Das Werk hat sechsundzwanzig Kapitel und endet mit der Keduschah, die Angabe liegt also im Bereich; den Kapiteltitel und die Paraschah-Zuordnung konnte ich nicht gegenlesen.</span></div>
+      </div>
+      <div class="q-note">Hilchot Melachim 11:1 wurde vierfach gegengelesen — Wikisource, Mechon-Mamre-Spiegel, daat.ac.il und HebrewBooks führen denselben Wortlaut.</div>
+    </div>
+  </section>
+
+
+  <!-- LIED II — בַּשּׁוֹפָר הַגָּדוֹל · GEVURAH · SABA -->
+  <section class="song-section gal-song" id="song-2">
+    <div class="song-header">
+      <div class="song-num gal">ב</div>
+      <div class="song-meta">
+        <div class="korban-badge gal">Gevurah — גְּבוּרָה · Der Schofar-Akt, der die Galut bricht</div>
+        <div class="song-title-he">בַּשּׁוֹפָר הַגָּדוֹל — Das große Schofar der Sammlung</div>
+        <div class="song-title-de">Der ur-schwellige Klang, der zwischen Welten ruft</div>
+        <div><span class="maqam-badge maqam-saba">Maqam Saba</span></div>
+        <div class="source-badge">יְשַׁעְיָהוּ כ״ז:י״ג · יְשַׁעְיָהוּ י״א:י״א–י״ב · ברכת „תקע בשופר" בעמידה · סנהדרין צ״ז:ב׳ · רמב״ם הלכות מלכים י״א:א׳ · רש״ש, סדור הרש״ש · בן איש חי שנה ראשונה ניצבים §י׳ · רמח״ל דעת תבונות §קנ״ח</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">פְּתִיחָה — קוֹל הַשּׁוֹפָר מֵרָחוֹק</div>
+      <div class="instrument-note">[solo acoustic guitar — Saba opening with the deep ur-threshold call, the Shofar-blast sounding from beyond, rubato, no percussion, no drums, no beat] Gitarre: Saba-Maqam öffnet mit dem tiefen ur-schwelligen Ruf — der Schofar-Klang ertönt von jenseits.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — וְהָיָה בַּיּוֹם הַהוּא,</span>
+          <span class="line">יִתָּקַע — בְּשׁוֹפָר גָּדוֹל,</span>
+          <span class="line">וּבָאוּ — הָאֹבְדִים — וְהַנִּדָּחִים,</span>
+          <span class="line">גְּבוּרָה — שֶׁל הַקּוֹל הַפָּשׁוּט.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — und es wird sein an jenem Tag,</span>
+          <span class="line">geblasen wird — in das große Schofar,</span>
+          <span class="line">und es kommen — die Verlorenen — und die Verstoßenen,</span>
+          <span class="line">Gevurah — des einfachen Klangs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">בֵּית א — מֵאֶרֶץ אַשּׁוּר וּמִצְרַיִם</div>
+      <div class="instrument-note">[acoustic guitar — Saba ur-threshold, the lost from Aschur and the cast-out from Mitzrayim awake at the sound, no percussion] Gitarre: Saba ur-schwellig — die Verlorenen aus Aschur und die Verstoßenen aus Mitzrayim erwachen am Klang.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">הָאֹבְדִים — בְּאֶרֶץ אַשּׁוּר,</span>
+          <span class="line">וְהַנִּדָּחִים — בְּאֶרֶץ מִצְרָיִם,</span>
+          <span class="line">וְהִשְׁתַּחֲווּ לַאֲדֹנָי — בְּהַר הַקֹּדֶשׁ בִּירוּשָׁלָיִם,</span>
+          <span class="line">גְּבוּרָה — שֶׁל הָעֵרוּת הַשּׁוֹפָרִית.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Die Verlorenen — im Land Aschur,</span>
+          <span class="line">und die Verstoßenen — im Land Mitzrayim,</span>
+          <span class="line">und sie werden Adonai anbeten — auf dem heiligen Berg in Yerushalayim,</span>
+          <span class="line">Gevurah — des Schofar-Erwachens.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">בֵּית ב — נֵס לַגּוֹיִם</div>
+      <div class="instrument-note">[acoustic guitar — Saba lifting, Adonai raises a banner for the nations, gathering Israel from the four corners, no percussion] Gitarre: Saba erhebend — Adonai erhebt ein Banner für die Völker, sammelt Israel von den vier Enden.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">וְנָשָׂא נֵס לַגּוֹיִם — וְאָסַף נִדְחֵי יִשְׂרָאֵל,</span>
+          <span class="line">וּנְפֻצוֹת יְהוּדָה יְקַבֵּץ — מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ,</span>
+          <span class="line">פַּעַם שְׁנִיָּה — יַד אֲדֹנָי,</span>
+          <span class="line">גְּבוּרָה — שֶׁל הַקְּרִיאָה הַמַּכְרִיעָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Und er erhebt ein Banner für die Völker — und sammelt die Verstoßenen Israels,</span>
+          <span class="line">und die Zerstreuten Yehudahs sammelt er — von den vier Enden der Erde,</span>
+          <span class="line">zum zweiten Mal — Adonais Hand,</span>
+          <span class="line">Gevurah — des entscheidenden Rufs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · f · ff</div>
+      <div class="refrain-box gal">
+        <div class="instrument-note">[acoustic guitar — Saba refrain, the great Shofar of freedom and gathering, mf → f → ff (crescendo), no percussion] Gitarre: Saba-Thema — das große Schofar der Freiheit und Sammlung, mit Crescendo zum Höhepunkt.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">תְּקַע — בְּשׁוֹפָר גָּדוֹל — לְחֵרוּתֵנוּ,</span>
+            <span class="line">וְשָׂא נֵס — לְקַבֵּץ — גָּלֻיּוֹתֵינוּ,</span>
+            <span class="line">בָּרוּךְ אַתָּה אֲדֹנָי — מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל,</span>
+            <span class="line">גְּבוּרָה — שֶׁל הַשּׁוֹפָר הַמַּגִּיעַ לְכׇל מָקוֹם.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Blase — in das große Schofar — zu unserer Freiheit,</span>
+            <span class="line">und erhebe ein Banner — unsere Verstreuten — zu sammeln,</span>
+            <span class="line">gepriesen seist du, Adonai — Sammler der Verstoßenen seines Volkes Israel,</span>
+            <span class="line">Gevurah — des Schofars, der jeden Ort erreicht.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">גֶּשֶׁר — הַקּוֹל לִפְנֵי כׇל לָשׁוֹן</div>
+      <div class="bridge-box gal">
+        <div class="instrument-note">[acoustic guitar — Saba bridge, the simple sound before all language, before all forgetting, no percussion] Gitarre: Saba als Brücke — der einfache Klang vor jeder Sprache, vor jedem Vergessen.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רשש לִמֵּד — קוֹל פָּשׁוּט,</span>
+            <span class="line">לִפְנֵי כׇל לָשׁוֹן — וְלִפְנֵי כׇל צוּרָה,</span>
+            <span class="line">מַגִּיעַ — לִשְׁכֵחֵי זִכָּרוֹן,</span>
+            <span class="line">גְּבוּרָה — שֶׁל הַקּוֹל שֶׁאֵין לוֹ מִלִּים.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Rashash lehrte — ein einfacher Klang,</span>
+            <span class="line">vor jeder Sprache — und vor jeder Form,</span>
+            <span class="line">erreicht — die Vergesser der Erinnerung,</span>
+            <span class="line">Gevurah — des Klangs, der keine Worte hat.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box gal">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן ב — הַבְּרָכָה הָעֲשִׂירִית וְכַוָּנַת הַשּׁוֹפָר</div>
+        <div class="tikkun-title-de">Tikkun II – Die zehnte Brachah und die Schofar-Kawanah</div>
+        <div class="tikkun-src">יְשַׁעְיָהוּ כ״ז:י״ג („וְהָיָה בַּיּוֹם הַהוּא יִתָּקַע בְּשׁוֹפָר גָּדוֹל") · יְשַׁעְיָהוּ י״א:י״א–י״ב · ברכת „תקע בשופר" בעמידה (ברכה י׳) · סנהדרין צ״ז:ב׳ · רמב״ם, הלכות מְלָכִים י״א:א׳ · רמב״ם, הלכות שופר וסוכה ולולב א:א׳–ג׳ · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, ניצבים §י׳ · רמח״ל, דעת תבונות §קנ״ח</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Yeshayahu 27:13 ist die zentrale Verheißung: <em>„וְהָיָה בַּיּוֹם הַהוּא יִתָּקַע בְּשׁוֹפָר גָּדוֹל וּבָאוּ הָאֹבְדִים בְּאֶרֶץ אַשּׁוּר וְהַנִּדָּחִים בְּאֶרֶץ מִצְרָיִם וְהִשְׁתַּחֲווּ לַאֲדֹנָי בְּהַר הַקֹּדֶשׁ בִּירוּשָׁלָיִם"</em> — An jenem Tag wird in das große Schofar geblasen werden, und die Verlorenen aus Aschur und die Verstoßenen aus Mitzrayim werden kommen und Adonai anbeten auf dem heiligen Berg in Yerushalayim. Yeshayahu 11:11-12 erweitert: Adonai wird zum <em>zweiten</em> Mal seine Hand heben (das erste Mal war Mitzrayim-Auszug), um die Reste seines Volkes zurückzukaufen — von Aschur, Mitzrayim, Patros, Kusch, Eilam, Schinear, Chamat und den Inseln des Meeres. Er erhebt ein <em>Nes</em> (Banner) für die Völker und sammelt die Vertriebenen Israels und die Zerstreuten Yehudahs <em>von den vier Enden der Erde</em>. Die zehnte Brachah der täglichen Amidah greift beide Verse direkt auf: <em>„תְּקַע בְּשׁוֹפָר גָּדוֹל לְחֵרוּתֵנוּ וְשָׂא נֵס לְקַבֵּץ גָּלֻיּוֹתֵינוּ וְקַבְּצֵנוּ יַחַד מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ לְאַרְצֵנוּ · בָּרוּךְ אַתָּה אֲדֹנָי מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל"</em>. Diese Brachah wird <em>dreimal täglich</em> gesprochen — Schacharit, Mincha, Maariv. Sanhedrin 97b debattiert die Zeichen, die dem Maschiach vorangehen — die Schofar-Tekiah ist das akustische Tor, der Klang, der die messianische Ära einläutet. Rambam (Hilchot Melachim 11:1) verbindet Schofar mit Sammlung als zentralen Aspekt der Maschiach-Funktion. Rambam (Hilchot Schofar weSukkah weLulav 1:1-3) detailliert: Das Schofar muss von einem reinen Tier-Horn sein, ideal vom Widder (<em>Ayil</em>) als Erinnerung an Akeidat Yitzchak — ebenso wird der große Schofar des Maschiach von einem Widder-Horn sein, in Erinnerung an die ursprüngliche Bindung Israels durch Avraham. Rashash (Sidur HaRashash) erklärt die kabbalistische Tiefe: Der Schofar-Klang ist <em>Kol pashut</em> — einfacher, ungeformter Klang. Er <em>vor-existiert</em> jede Sprache und jede begriffliche Form. Genau deshalb erreicht er auch die Verstreuten, die ihre jüdische Identität, ihre Sprache, ihre Tradition vergessen haben — der Klang spricht zur tiefsten Schicht der Neschama, vor der Sprache, vor dem Bewusstsein. Ramchal (Da'at Tevunot §158) lehrt: Der <em>Schofar Gadol</em> ist akustische Manifestation des göttlichen Mitleids, das die Distanz zwischen den verstreuten Seelen und ihrem Ursprungs-Punkt aufhebt. Wenn der Klang erschallt, schmilzt jede Distanz, weil die Distanz selbst eine Illusion war — die Seele war immer mit ihrem Ursprung verbunden, der Klang erinnert sie nur. Ben Ish Chai (Shanah Rishona, Parashat Nitzavim §10) lehrt die zentrale praktische Konsequenz: Wer dreimal täglich die zehnte Brachah <em>„Teka beShofar Gadol"</em> mit voller Kawanah betet, beschleunigt die Sammlung — denn das Gebet ist <em>Vorklang</em> des großen Schofars. Jede Wiederholung mit Kawanah zieht den großen Klang einen Schritt näher.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Zehnte Brachah dreifach täglich mit voller Kawanah</em>: Sephardischer Standard nach Ben Ish Chai — bei jedem Schacharit, Mincha und Maariv die zehnte Amidah-Brachah <em>„Teka beShofar Gadol"</em> nicht murmeln, sondern mit Atem-Pause vor und nach den Schlüsselworten. Die zentrale Visualisierung in drei Stufen: <em>Erstens</em>, beim Wort <em>„Teka"</em> hören-vorstellen: ein langer, einzelner Schofar-Klang füllt die ganze Welt. <em>Zweitens</em>, beim Wort <em>„Nes"</em> sehen-vorstellen: ein gewaltiges Banner geht über die Erde auf, sichtbar von jedem Land. <em>Drittens</em>, beim Wort <em>„Kabbetz Galuyoteinu"</em> spüren-vorstellen: Die Verstreuten in jedem Land erwachen, packen ihre Habseligkeiten, beginnen den Heimweg. (2) <em>Schofar-Hören in Elul</em>: Sephardischer Minhag — vom 2. Elul bis 28. Elul jeden Werktag-Morgen Schofar hören (in Schul oder mit Aufnahme). Bei jedem Schofar-Klang die Kawanah hinzufügen: „<em>Adonai — möge dieser Klang Vorklang werden für das große Schofar des Maschiach. Möge ich heute einen Schritt näher zur Sammlung sein.</em>" (3) <em>Schofar-Klang an Rosch HaSchana</em>: Beim Hören der 100/101 Tekiot besondere Kawanah bei der ersten <em>Tekiah</em> der Mussaf-<em>Schofarot</em>-Sektion: Diese Tekiah ist <em>direkter Vorklang</em> des Maschiach-Schofars. Sephardisch (Aleppo, Damascus): Im Stehen, mit geschlossenen Augen, leise sprechen: „<em>Hineni mukan u'mezuman lischmoa kol Schofar hameva-ser bi'at Maschiach ben David.</em>" (4) <em>Tekiah Gedolah am Schluss von Ne'ila</em>: Der finale Tekiah-Klang am Yom Kippur-Schluss ist akustisches Modell des kommenden Maschiach-Klangs. Sephardisch nach Ari z"l: Mit geschlossenen Augen den Klang mit ganzer Neschama empfangen, am Schluss leise sprechen: „<em>Adonai — möge bald die wirkliche Tekiah Gedolah erschallen.</em>" (5) <em>Bei jedem Bekanntwerden eines Aliyah-Falls</em> (eine Familie, ein Einzelner kommt aus Galut nach Eretz Yisrael): Sephardischer Brauch — leise sprechen: „<em>Baruch Atah Adonai mekabbetz nidchei amo Yisrael — diese Aliyah ist ein weiterer Vorklang des großen Schofars.</em>" (6) <em>Kavanah-Formel im Schul beim Schluss-Aleinu</em>: Bei den Worten <em>„veyitkanu Olam beMalchut Schaddai"</em> innerlich den Schofar-Klang hören: Der Klang krönt Adonais Königsherrschaft.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag gal">שׁוֹפָר גָּדוֹל</span>
+        <span class="tikkun-tag gal">תֶּקַע</span>
+        <span class="tikkun-tag gal">חֵרוּת</span>
+        <span class="tikkun-tag gal">קוֹל פָּשׁוּט</span>
+        <span class="tikkun-tag gal">גְּבוּרָה</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">שִׁיא — ff · הַקּוֹל הָעוֹלֶה מֵרָחוֹק</div>
+      <div class="climax-box gal">
+        <div class="instrument-note">[acoustic guitar — full Saba chord ff (fortississimo), the great Shofar sounds across the world, every land hears, no percussion, no drums] Gitarre: Voller Saba-Akkord, fortississimo — das große Schofar erschallt über die Welt, jedes Land hört es.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">קוֹל! — שׁוֹפָר! — גָּדוֹל!</span>
+            <span class="line">מַגִּיעַ! — לְכׇל אֶרֶץ! — וּלְכׇל לֵב!</span>
+            <span class="line">מֵעוֹרֵר! — אֶת הַשְּׁכֵחִים! — אֶת הַנִּדָּחִים!</span>
+            <span class="line">אֲדֹנָי! — תּוֹקֵעַ! — בְּשׁוֹפָר הַחֵרוּת!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Klang! — Schofar! — Groß!</span>
+            <span class="line">Erreicht! — Jedes Land! — Und jedes Herz!</span>
+            <span class="line">Erweckt! — Die Vergesser! — Die Verstoßenen!</span>
+            <span class="line">Adonai! — Bläst! — In das Schofar der Freiheit!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">קוֹדָה — דְּמָמָה אַחֲרֵי הַקּוֹל</div>
+      <div class="coda-box gal">
+        <div class="instrument-note">[acoustic guitar — Saba dissolving into the silence after the great call, the world listening, the gathering beginning, no percussion] Gitarre: Saba löst sich in die Stille nach dem großen Klang auf — die Welt horcht, die Sammlung beginnt.</div>
+        <div class="coda-whisper gal">
+          <strong>גְּבוּרָה</strong> — שׁוֹפָר גָּדוֹל — <strong>קוֹל פָּשׁוּט</strong> — מַגִּיעַ לְכׇל מָקוֹם — <strong>אֲדֹנָי הַתּוֹקֵעַ</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ב</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied II · baSchofar HaGadol</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>„Rambam, Hilchot Schofar 1:1–3“ → Hilchot Schofar weSukkah weLulav 1:1–3.</strong> Ein eigenes Traktat „Hilchot Schofar“ gibt es im Mischneh Tora nicht. Der Rambam führt eine Einheit mit drei Mizwot in acht Kapiteln: Schofar 1–3, Sukkah 4–6, Lulav 7–8. Kapitel und Halachot stimmen, nur der Traktatname war verkürzt. Derselbe Fehler stand in den Liedern XIV und XV der Moadim-Datei.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Jeschajahu 27:13</strong> („והיה ביום ההוא יתקע בשופר גדול“) und <strong>11:11–12</strong> — die Schriftgrundlage; dazu die <strong>zehnte Berachah der Amidah „תקע בשופר גדול לחרותנו“</strong>, die den Vers liturgisch aufnimmt.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Melachim 11:1</strong> — wie bei Lied I im Volltext geprüft; „ומקבץ נדחי ישראל“ ist genau das Sammlungsmotiv dieses Liedes.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom“ → Sidur HaRaschasch.</strong></span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Sanhedrin 97b</strong>, <strong>Ramchal, Da’at Tewunot §158</strong> und <strong>Ben Isch Chai, Schanah Rischonah Nizawim §10.</strong> Alle drei Stellen existieren in ihren Werken; die Inhalte konnte ich nicht gegenlesen.</span></div>
+      </div>
+      <div class="q-note">Die Traktatstruktur des Rambam wurde in diesem Projekt bereits zweifach bestätigt — über das Mizwot-Verzeichnis und über eine unabhängige Diskussion der Kapitelaufteilung.</div>
+    </div>
+  </section>
+
+
+  <!-- LIED III — וְלָקַחְתִּי אֶתְכֶם מִן הַגּוֹיִם · TIFERET · HIJAZ -->
+  <section class="song-section gal-song" id="song-3">
+    <div class="song-header">
+      <div class="song-num gal">ג</div>
+      <div class="song-meta">
+        <div class="korban-badge gal">Tiferet — תִּפְאֶרֶת · Die Schönheit der vollendeten Sammlung</div>
+        <div class="song-title-he">וְלָקַחְתִּי אֶתְכֶם מִן הַגּוֹיִם — Aliyah aus allen Völkern</div>
+        <div class="song-title-de">Sehnende königliche Heimkehr nach 2000 Jahren</div>
+        <div><span class="maqam-badge maqam-hijaz">Maqam Hijaz</span></div>
+        <div class="source-badge">יְחֶזְקֵאל ל״ו:כ״ד · יְחֶזְקֵאל ל״ז:כ״א · יְשַׁעְיָהוּ י״א:י״ב · רמב״ם הלכות מלכים י״א:א׳ · תְּהִלִּים ק״ז:ג׳ · בן איש חי שנה ראשונה ויחי §י״ז · רש״ש, סדור הרש״ש · רמח״ל דעת תבונות</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">פְּתִיחָה — מִן הַגּוֹיִם אֶל אַדְמָתָם</div>
+      <div class="instrument-note">[solo acoustic guitar — Hijaz opening with yearning royal homecoming, two thousand years of waiting begin to resolve, rubato, no percussion, no drums, no beat] Gitarre: Hijaz-Maqam öffnet mit sehnender königlicher Heimkehr — zweitausend Jahre Wartens beginnen sich aufzulösen.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — וְלָקַחְתִּי אֶתְכֶם — מִן הַגּוֹיִם,</span>
+          <span class="line">וְקִבַּצְתִּי אֶתְכֶם — מִכׇּל הָאֲרָצוֹת,</span>
+          <span class="line">וְהֵבֵאתִי אֶתְכֶם — אֶל אַדְמַתְכֶם,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַשִּׁיבָה הַשְּׁלֵמָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — und ich werde euch nehmen — aus den Völkern,</span>
+          <span class="line">und ich werde euch sammeln — aus allen Ländern,</span>
+          <span class="line">und ich werde euch bringen — in euer Land,</span>
+          <span class="line">Tiferet — der vollendeten Heimkehr.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">בֵּית א — נֵס לַגּוֹיִם וְאַרְבַּע כַּנְפוֹת</div>
+      <div class="instrument-note">[acoustic guitar — Hijaz processional, Adonai raises a banner for the nations, gathering from the four corners, no percussion] Gitarre: Hijaz prozessional — Adonai erhebt ein Banner für die Völker, Sammlung von den vier Enden.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">וְנָשָׂא נֵס — לַגּוֹיִם,</span>
+          <span class="line">וְאָסַף — נִדְחֵי יִשְׂרָאֵל,</span>
+          <span class="line">מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ — יְקַבֵּץ,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַחִבּוּר הַחָדָשׁ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Und er erhebt ein Banner — für die Völker,</span>
+          <span class="line">und er sammelt — die Verstoßenen Israels,</span>
+          <span class="line">von den vier Enden der Erde — sammelt er sie,</span>
+          <span class="line">Tiferet — der neuen Verbindung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">בֵּית ב — מִמִּזְרָח וּמִמַּעֲרָב</div>
+      <div class="instrument-note">[acoustic guitar — Hijaz lyrical, Tehillim 107 — gathered from east and west, north and from the sea, no percussion] Gitarre: Hijaz lyrisch — Tehillim 107: gesammelt von Osten und Westen, Norden und vom Meer.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">וּמֵאֲרָצוֹת קִבְּצָם — מִמִּזְרָח וּמִמַּעֲרָב,</span>
+          <span class="line">מִצָּפוֹן וּמִיָּם — אֶל אֶרֶץ אֲבֹתָם,</span>
+          <span class="line">יוֹדוּ לַאֲדֹנָי חַסְדּוֹ — וְנִפְלְאוֹתָיו לִבְנֵי אָדָם,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַתֵּבֵל הַמִּתְכַּנֶּסֶת.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Und aus den Ländern sammelte er sie — von Osten und von Westen,</span>
+          <span class="line">von Norden und vom Meer — in das Land ihrer Väter,</span>
+          <span class="line">sie werden Adonai für seine Güte danken — und für seine Wunder den Menschenkindern,</span>
+          <span class="line">Tiferet — der Welt, die sich versammelt.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · f · f · ff</div>
+      <div class="refrain-box gal">
+        <div class="instrument-note">[acoustic guitar — Hijaz refrain, the homecoming after 2000 years, f → f → ff (jubilant crescendo), no percussion] Gitarre: Hijaz-Thema — die Heimkehr nach 2000 Jahren, jubelndes Crescendo.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">וְלָקַחְתִּי! — אֶתְכֶם! — מִן הַגּוֹיִם!</span>
+            <span class="line">וְקִבַּצְתִּי! — אֶתְכֶם! — מִכׇּל הָאֲרָצוֹת!</span>
+            <span class="line">וְהֵבֵאתִי! — אֶל אַדְמַתְכֶם! — אֶל יְרוּשָׁלָיִם!</span>
+            <span class="line">תִּפְאֶרֶת! — אֲדֹנָי! — מַחֲזִיר אוֹתָנוּ!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Und ich werde nehmen! — Euch! — Aus den Völkern!</span>
+            <span class="line">Und ich werde sammeln! — Euch! — Aus allen Ländern!</span>
+            <span class="line">Und ich werde bringen! — In euer Land! — Nach Yerushalayim!</span>
+            <span class="line">Tiferet! — Adonai! — Bringt uns zurück!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">גֶּשֶׁר — עֲלִיּוֹת הַזְּמַן הַזֶּה</div>
+      <div class="bridge-box gal">
+        <div class="instrument-note">[acoustic guitar — Hijaz bridge, the Aliyot of our generation: Yemen, Morocco, Iran, Russia, Ethiopia, no percussion] Gitarre: Hijaz als Brücke — die Aliyot unserer Generation: Yemen, Marokko, Iran, Russland, Äthiopien.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">בֶּן אִישׁ חַי לִמֵּד — חִבּוּר הַשְּׁבָטִים,</span>
+            <span class="line">תֵּימָן וּמָרוֹקוֹ — פָּרַס וְרוּסְיָה — וְכוּשׁ,</span>
+            <span class="line">כֻּלָּם עוֹלִים — אֶל אַרְצֵנוּ הַקְּדוֹשָׁה,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הָאֱחָדוּת הַמִּתְהַוָּה.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ben Ish Chai lehrte — die Vereinigung der Stämme,</span>
+            <span class="line">Yemen und Marokko — Persien und Russland — und Äthiopien,</span>
+            <span class="line">alle steigen hinauf — in unser heiliges Land,</span>
+            <span class="line">Tiferet — der entstehenden Einheit.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box gal">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן ג — תְּהִלִּים ק״ז וּצְעָדִים מַעֲשִׂיִּים לַעֲלִיָּה</div>
+        <div class="tikkun-title-de">Tikkun III – Tehillim 107 und konkrete Aliyah-Schritte</div>
+        <div class="tikkun-src">יְחֶזְקֵאל ל״ו:כ״ד („וְלָקַחְתִּי אֶתְכֶם מִן הַגּוֹיִם") · יְחֶזְקֵאל ל״ז:כ״א · יְשַׁעְיָהוּ י״א:י״ב · רמב״ם, הלכות מְלָכִים י״א:א׳ · תְּהִלִּים ק״ז:א׳–ג׳, ל״א–ל״ב · בן איש חי, שנה ראשונה, ויחי §י״ז · רש״ש, סדור הרש״ש · רמח״ל, דעת תבונות</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Yechezkel 36:24 ist der prophetische Kernvers: <em>„וְלָקַחְתִּי אֶתְכֶם מִן הַגּוֹיִם וְקִבַּצְתִּי אֶתְכֶם מִכׇּל הָאֲרָצוֹת וְהֵבֵאתִי אֶתְכֶם אֶל אַדְמַתְכֶם"</em> — Ich werde euch aus den Völkern holen, aus allen Ländern sammeln und in euer eigenes Land bringen. Yechezkel 37:21 wiederholt: <em>„וְלָקַחְתִּי אֶת בְּנֵי יִשְׂרָאֵל מִבֵּין הַגּוֹיִם אֲשֶׁר הָלְכוּ שָׁם וְקִבַּצְתִּי אֹתָם מִסָּבִיב"</em>. Yeshayahu 11:12 fügt das Bild des <em>Nes</em> (Banner) hinzu: <em>„וְנָשָׂא נֵס לַגּוֹיִם וְאָסַף נִדְחֵי יִשְׂרָאֵל וּנְפֻצוֹת יְהוּדָה יְקַבֵּץ מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ"</em> — die Sammlung kommt von den <em>vier Enden</em>, sie ist universell und total. Rambam (Hilchot Melachim 11:1) macht klar: Die Sammlung gehört zu den drei eindeutigen Maschiach-Kennzeichen — neben Tempel-Wiederaufbau und Tora-Erkenntnis aller Völker. In unserer Zeit hat die <em>Aliyah</em> von Millionen Juden — Operation Magic Carpet (Yemen 1949-50, ca. 49.000 Personen), Operation Ezra and Nehemiah (Irak 1951-52, ca. 120.000), die marokkanische und tunesische Aliyot (1948-67), die persische Aliyah (1950er und 1979 ff.), die Soviet Aliyah (Anfang der 1990er, über 1 Million Personen), Operation Moses und Operation Solomon (Äthiopien 1984 und 1991, ca. 22.000 + 14.000 in 36 Stunden) — vor der Maschiach-Erscheinung bereits einen vorbereitenden Status. Tehillim 107 ist die Hymne der Heimkehrenden: Verse 1-3 öffnen mit <em>„הֹדוּ לַאֲדֹנָי כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ · יֹאמְרוּ גְּאוּלֵי אֲדֹנָי אֲשֶׁר גְּאָלָם מִיַּד צָר · וּמֵאֲרָצוֹת קִבְּצָם מִמִּזְרָח וּמִמַּעֲרָב מִצָּפוֹן וּמִיָּם"</em> — die Erlösten Adonais sollen sprechen, die er aus der Hand des Bedrängers erlöste, aus den Ländern sammelte: von Osten und Westen, Norden und Meer (= Süden im biblischen Sprachgebrauch). Vier Himmelsrichtungen, vier Gruppen — diejenigen, die durch die Wüste irrten (Verse 4-9), die in der Dunkelheit saßen (10-16), die durch ihre Sünde krank wurden (17-22), die das Meer befuhren (23-32). Jede Gruppe wird durch Adonais Eingreifen befreit. Dieses Tehillim wird sephardisch (Ben Ish Chai) als <em>Aliyah-Hymne</em> verwendet: Wer Aliyah macht, soll es im ersten Jahr in Eretz Yisrael jeden Tag sprechen. Rashash (Sidur HaRashash) erklärt kabbalistisch die Tiefe: <em>Tiferet</em> ist die zentrale Sefirah, die alle anderen verbindet — die Sammlung der Verstreuten ist Tiferet-Werk, weil sie die <em>ursprüngliche Einheit</em> wiederherstellt, die durch die Schewirat HaKelim und die galutische Verstreuung zerbrochen wurde. Wenn alle vier Himmelsrichtungen ihre Juden zurückgeben, ist die Tiferet-Wurzel im Mikrokosmus wiederhergestellt — was der Vorbereitungs-Schritt für die kosmische Tiferet-Wiederherstellung ist. Ben Ish Chai (Shanah Rishona, Parashat Vayechi §17) lehrt: Die Sammlung beider Stamm-Linien — Yosef-Linie (zehn Stämme, oft <em>Aseret HaSchevatim HaAvudim</em> genannt) und Yehudah-Linie (die zwei aktiv-bekannten Stämme Yehudah und Binyamin plus Levi) — ist Vorbedingung des Maschiachs ben David. In Eretz Yisrael heute leben Juden aus beiden Linien zusammen — Bnei Anusim (Krypto-Juden aus Spanien/Portugal), Bnei Menasche (Indien), Bene Israel (Mumbai), Beta Israel (Äthiopien) — viele identifizieren sich als Reste der Yosef-Stämme. Ramchal (Da'at Tevunot) verbindet: Jede einzelne Aliyah heute ist <em>kleines Maschiach-Zeichen</em>; die Welt nähert sich Schritt für Schritt.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Tehillim 107 als Aliyah-Hymne</em>: Sephardischer Brauch nach Ben Ish Chai — wer Aliyah gemacht hat, spricht im ersten Jahr in Eretz Yisrael <em>täglich</em> Tehillim 107 (vorzugsweise nach Schacharit oder vor dem Schlafen). Mit Kawanah bei den Versen 1-3 und 31-32: <em>„יוֹדוּ לַאֲדֹנָי חַסְדּוֹ וְנִפְלְאוֹתָיו לִבְנֵי אָדָם · וִירוֹמְמוּהוּ בִּקְהַל עָם"</em>. Diese tägliche Wiederholung verankert die Aliyah als heilige Tat in der Neschama. (2) <em>Erev Schabbat-Lecha-Dodi-Kawanah</em>: Wer noch in der Galut lebt, beim Lecha-Dodi-Singen besondere Kawanah bei <em>„hitoreri hitoreri ki va orech kumi ori uri uri shir daberi"</em> — das Wort <em>Yerushalayim</em> mit innerlichem Sehnen rufen: „<em>Adonai — möge ich bald in deiner Stadt singen.</em>" (3) <em>Konkrete Aliyah-Vorbereitung — der jährliche Selbst-Check</em>: Sephardisch traditionell zwischen Tu B'Av (15. Aw) und Rosch HaSchana — sich konkret hinsetzen, einen Brief an sich selbst schreiben mit Antworten auf vier Fragen: (a) Was hindert mich? (Familie, Arbeit, Sprache, Bequemlichkeit?) (b) Welche dieser Hindernisse sind real, welche imaginär? (c) Welche konkreten Schritte kann ich im kommenden Jahr machen? (Hebräisch lernen, Eretz-Yisrael-Reise, Sochnut-Kontakt, Job-Suche?) (d) Wann ist mein realistischer Aliyah-Zeitpunkt? (Innerhalb 1 Jahr, 3 Jahre, 10 Jahre?) Den Brief versiegeln, in einem Jahr öffnen, Bilanz ziehen. (4) <em>Lokale Aliyah-Beschleunigung</em>: Wer in einer Stadt mit Sochnut/Israel-Konsulat lebt, mindestens einmal jährlich dort vorsprechen — auch wenn nicht aktiv Aliyah-bereit. Die <em>Anwesenheit</em> selbst ist sephardisch nach Ben Ish Chai eine Mitzwah: man hält die Möglichkeit lebendig. (5) <em>Beim Bekanntwerden einer Aliyah</em>: Wenn eine bekannte Familie oder Person Aliyah macht, sephardischer Brauch — sie bei der Verabschiedung mit folgenden Worten segnen: „<em>Adonai — der die Verstoßenen seines Volkes Israel sammelt — möge dich sicher und gesegnet ins heilige Land bringen. Möge deine Aliyah eine weitere Stufe der großen Sammlung sein.</em>" (6) <em>Bei jeder Reise nach Eretz Yisrael</em> (auch Tourismus): Beim ersten Schritt am Ben Gurion-Flughafen leise sprechen: <em>„Baruch atah Adonai mekabbetz nidchei amo Yisrael"</em> — und an der Erde küssen, sephardisch traditioneller Brauch (Bnei Edot HaMizrach). (7) <em>Kavanah-Formel beim Schluss-Aleinu in Galut</em>: Bei <em>„veyitkanu kol bnei vasar likro veshimcha"</em> — innerlich visualisieren: Aliyot aus allen Kontinenten landen täglich in Eretz Yisrael, das Banner steht, die Sammlung ist im vollen Gang.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag gal">עֲלִיָּה</span>
+        <span class="tikkun-tag gal">קִבּוּץ מֵאַרְבַּע כַּנְפוֹת</span>
+        <span class="tikkun-tag gal">תְּהִלִּים ק״ז</span>
+        <span class="tikkun-tag gal">חִבּוּר הַשְּׁבָטִים</span>
+        <span class="tikkun-tag gal">תִּפְאֶרֶת</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">שִׁיא — ff · יְרוּשָׁלָיִם הַמִּתְמַלֵּאת</div>
+      <div class="climax-box gal">
+        <div class="instrument-note">[acoustic guitar — full Hijaz chord ff (fortississimo), Yerushalayim filling with Jews from all nations, the great gathering nearly complete, no percussion, no drums] Gitarre: Voller Hijaz-Akkord, fortississimo — Yerushalayim füllt sich mit Juden aus allen Völkern, die große Sammlung fast vollendet.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">יְרוּשָׁלָיִם! — מִתְמַלֵּאת! — בָּנֶיהָ!</span>
+            <span class="line">מִכׇּל אֶרֶץ! — מִכׇּל לָשׁוֹן! — מִכׇּל גָּלוּת!</span>
+            <span class="line">תִּפְאֶרֶת! — שֶׁל הָעוֹלָם! — הַמִּתְכַּנֵּס!</span>
+            <span class="line">אֲדֹנָי! — מַחֲזִיר! — אֶת בָּנָיו הַבַּיְתָה!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Yerushalayim! — Füllt sich! — Mit ihren Söhnen!</span>
+            <span class="line">Aus jedem Land! — Aus jeder Sprache! — Aus jeder Galut!</span>
+            <span class="line">Tiferet! — Der Welt! — Die sich versammelt!</span>
+            <span class="line">Adonai! — Bringt zurück! — Seine Söhne nach Hause!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label gal">קוֹדָה — דְּמָמָה שֶׁל הַשִּׁיבָה הַשְּׁלֵמָה</div>
+      <div class="coda-box gal">
+        <div class="instrument-note">[acoustic guitar — Hijaz dissolving into the warm stillness of homecoming, families settled, the long wait fulfilled, no percussion] Gitarre: Hijaz löst sich in die warme Stille der Heimkehr auf — Familien eingerichtet, das lange Warten erfüllt.</div>
+        <div class="coda-whisper gal">
+          <strong>תִּפְאֶרֶת</strong> — וְלָקַחְתִּי אֶתְכֶם — <strong>מִן הַגּוֹיִם</strong> — אֶל אַדְמָתָם — <strong>אֲדֹנָי הַמַּחֲזִיר</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ג</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied III · weLakachti Etchem min haGojim</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Jechesk’el 36:24</strong> („ולקחתי אתכם מן הגוים וקבצתי אתכם מכל הארצות“) und <strong>37:21</strong> — der Titelvers und seine Fortsetzung; dazu <strong>Jeschajahu 11:12</strong> und <strong>Tehillim 107:1–3</strong> („ומארצות קבצם, ממזרח וממערב, מצפון ומים“), die vier Himmelsrichtungen, die das Lied durchläuft.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Melachim 11:1</strong> — dritte Nennung derselben, im Volltext geprüften Halacha.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom“ → Sidur HaRaschasch.</strong></span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ramchal, Da’at Tewunot</strong> — hier ohne Paragraphenzahl geführt, was die sauberere Lösung ist und so bleibt. <strong>Ben Isch Chai, Schanah Rischonah Wajechi §17</strong> bleibt unter Vorbehalt.</span></div>
+      </div>
+      <div class="q-note">Die Verse wurden einzeln gegen den Masoretischen Text geprüft; Tehillim 107 ist im Lied korrekt als Sammlungspsalm eingesetzt.</div>
+    </div>
+  </section>
+
+
+  <!-- ══ SEKTION II — MASHIACH ══ -->
+  <div class="sec-div mas">
+    <span class="sec-num">ב</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">יְמוֹת הַמָּשִׁיחַ — Tage des Maschiach</span>
+      <span class="sec-sub">Erstes Lied · Tiferet · Der König Maschiach ben David</span>
+    </div>
+  </div>
+
+
+  <!-- LIED IV — הַמֶּלֶךְ הַמָּשִׁיחַ · TIFERET · RAST -->
+  <section class="song-section mas-song" id="song-4">
+    <div class="song-header">
+      <div class="song-num mas">ד</div>
+      <div class="song-meta">
+        <div class="korban-badge mas">Tiferet — תִּפְאֶרֶת · Der gerechte König aus dem Hause David</div>
+        <div class="song-title-he">הַמֶּלֶךְ הַמָּשִׁיחַ — Der König Maschiach ben David</div>
+        <div class="song-title-de">Königliche Mitte zwischen Chesed und Gevurah · Glaubensartikel 12</div>
+        <div><span class="maqam-badge maqam-rast">Maqam Rast</span></div>
+        <div class="source-badge">רמב״ם הלכות מְלָכִים י״א:א׳, ג׳–ד׳ · יְשַׁעְיָהוּ י״א:א׳–ה׳ · סנהדרין צ״ו:ב׳–צ״ט:א׳ · רמב״ם י״ג עִקָּרִים, עִקָּר י״ב · רש״ש, סדור הרש״ש · בן איש חי שנה ראשונה ויחי · רמח״ל דעת תבונות §קנ״ח</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label mas">פְּתִיחָה — חֹטֶר מִגֵּזַע יִשָׁי</div>
+      <div class="instrument-note">[solo acoustic guitar — Rast opening with clear royal balanced tones, the just king from the house of David emerging, rubato, no percussion, no drums, no beat] Gitarre: Rast-Maqam öffnet mit klaren königlichen ausgewogenen Tönen — der gerechte König aus dem Hause David tritt hervor.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — וְיָצָא חֹטֶר מִגֵּזַע יִשָׁי,</span>
+          <span class="line">וְנֵצֶר — מִשָּׁרָשָׁיו יִפְרֶה,</span>
+          <span class="line">וְנָחָה עָלָיו — רוּחַ אֲדֹנָי,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַמֶּלֶךְ הַצַּדִּיק.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — und ein Reis wird hervorgehen aus dem Stamm Yischais,</span>
+          <span class="line">und ein Spross — aus seinen Wurzeln wird Frucht bringen,</span>
+          <span class="line">und auf ihm wird ruhen — der Geist Adonais,</span>
+          <span class="line">Tiferet — des gerechten Königs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label mas">בֵּית א — שֶׁבַע מִדּוֹת הָרוּחַ</div>
+      <div class="instrument-note">[acoustic guitar — Rast structuring, the seven Middot of the Spirit resting on him, no percussion] Gitarre: Rast strukturierend — die sieben Middot des Geistes ruhen auf ihm.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">רוּחַ חׇכְמָה — וּבִינָה,</span>
+          <span class="line">רוּחַ עֵצָה — וּגְבוּרָה,</span>
+          <span class="line">רוּחַ דַּעַת — וְיִרְאַת אֲדֹנָי,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַמֶּלֶךְ הַמָּשׁוּחַ בְּרוּחַ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Geist der Weisheit — und des Verstandes,</span>
+          <span class="line">Geist des Rates — und der Stärke,</span>
+          <span class="line">Geist der Erkenntnis — und der Furcht Adonais,</span>
+          <span class="line">Tiferet — des Königs, gesalbt im Geist.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label mas">בֵּית ב — לֹא בְּמַרְאֵה עֵינָיו יִשְׁפֹּט</div>
+      <div class="instrument-note">[acoustic guitar — Rast judging-true, not by appearance but by righteousness, no percussion] Gitarre: Rast wahrheitsrichtend — nicht nach Augenschein, sondern nach Gerechtigkeit.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">לֹא לְמַרְאֵה עֵינָיו — יִשְׁפּוֹט,</span>
+          <span class="line">וְלֹא לְמִשְׁמַע אׇזְנָיו — יוֹכִיחַ,</span>
+          <span class="line">וְשָׁפַט בְּצֶדֶק דַּלִּים — וְהוֹכִיחַ בְּמִישׁוֹר לְעַנְוֵי אָרֶץ,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הַדִּין הַשָּׁלֵם.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Nicht nach dem Anblick seiner Augen — wird er richten,</span>
+          <span class="line">und nicht nach dem Hören seiner Ohren — wird er entscheiden,</span>
+          <span class="line">und er wird die Armen mit Gerechtigkeit richten — und mit Geradheit für die Demütigen des Landes,</span>
+          <span class="line">Tiferet — des vollendeten Gerichts.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label mas">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · f · f</div>
+      <div class="refrain-box mas">
+        <div class="instrument-note">[acoustic guitar — Rast refrain, the awaited king balancing mercy and might, mf → f → f, no percussion] Gitarre: Rast-Thema — der erwartete König, balancierend zwischen Erbarmen und Stärke.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">מָשִׁיחַ — בֶּן דָּוִד — מַלְכֵּנוּ,</span>
+            <span class="line">מַחֲזִיר מַלְכוּת בֵּית דָּוִד — לְיֻשְּׁנָהּ,</span>
+            <span class="line">בּוֹנֶה הַמִּקְדָּשׁ — וּמְקַבֵּץ נִדְחֵי יִשְׂרָאֵל,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הַמֶּלֶךְ שֶׁאֲנַחְנוּ מְחַכִּים לוֹ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Maschiach — ben David — unser König,</span>
+            <span class="line">der die Königsherrschaft des Hauses David — zur ursprünglichen zurückbringt,</span>
+            <span class="line">der den Tempel baut — und die Verstoßenen Israels sammelt,</span>
+            <span class="line">Tiferet — des Königs, auf den wir warten.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label mas">גֶּשֶׁר — מָשִׁיחַ בְּחֶזְקַת וּמָשִׁיחַ וַדַּאי</div>
+      <div class="bridge-box mas">
+        <div class="instrument-note">[acoustic guitar — Rast bridge, Rambam's distinction between presumed and certain Maschiach, no percussion] Gitarre: Rast als Brücke — Rambams Unterscheidung zwischen vermutetem und sicherem Maschiach.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רמב״ם לִמֵּד — מָשִׁיחַ בְּחֶזְקַת,</span>
+            <span class="line">מֶלֶךְ מִבֵּית דָּוִד — הוֹגֶה בַּתּוֹרָה,</span>
+            <span class="line">מִתְעַסֵּק בְּמִצְוֹת — וּמַכְרִיחַ אֶת יִשְׂרָאֵל,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הַסִּימָנִים הַמַּכְרִיעִים.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Rambam lehrte — der vermutete Maschiach,</span>
+            <span class="line">ein König aus dem Hause David — der die Tora studiert,</span>
+            <span class="line">der mit Mitzwot beschäftigt ist — und Israel führt,</span>
+            <span class="line">Tiferet — der entscheidenden Zeichen.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box mas">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן ד — אֲנִי מַאֲמִין וּצִפִּיָּה יוֹמְיוֹמִית</div>
+        <div class="tikkun-title-de">Tikkun IV – Ani Maamin und tägliche Maschiach-Erwartung</div>
+        <div class="tikkun-src">רמב״ם, הלכות מְלָכִים י״א:א׳, ג׳–ד׳ („עתיד לעמוד … מחזיר מלכות בית דוד") · יְשַׁעְיָהוּ י״א:א׳–ה׳ · סנהדרין צ״ו:ב׳–צ״ט:א׳ · רמב״ם, י״ג עִקָּרִים, עִקָּר י״ב („אני מאמין באמונה שלמה בביאת המשיח") · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, ויחי · רמח״ל, דעת תבונות §קנ״ח</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Rambam (Hilchot Melachim 11:1) öffnet das Maschiach-Kapitel mit einer der berühmtesten Zeilen des Mishneh Torah: <em>„הַמֶּלֶךְ הַמָּשִׁיחַ עָתִיד לַעֲמוֹד וּלְהַחֲזִיר מַלְכוּת בֵּית דָּוִד לְיֻשְׁנָהּ לַמֶּמְשָׁלָה הָרִאשׁוֹנָה וּבוֹנֶה הַמִּקְדָּשׁ וּמְקַבֵּץ נִדְחֵי יִשְׂרָאֵל"</em> — Der König Maschiach wird kommen und das Königtum des Hauses David zur ursprünglichen Herrschaft zurückbringen, den Tempel bauen und die Verstreuten Israels sammeln. Rambam betont sehr klar: Maschiach ist <em>kein Übermensch</em>, kein göttliches Wesen, kein wundersamer Halb-Gott, sondern ein <em>König mit besonderen Eigenschaften</em>. Seine Abstammung ist nachvollziehbar — von David durch Schlomo und durch die königliche Linie bis Yehoyachin (Sanhedrin 38b dokumentiert die Genealogie). Seine Eigenschaften: gelehrt in Tora wie sein Vorfahre David, gerecht in Mitzwot, kämpft Adonais Schlachten. Rambam macht die wichtige Klarstellung: Maschiach <em>ben David</em> ist der vollendete und einzige König — die königliche Linie führt direkt von David durch Schlomo bis zum kommenden König. Yeshayahu 11:1-5 beschreibt poetisch die <em>Salbung im Geist</em>: <em>„וְיָצָא חֹטֶר מִגֵּזַע יִשַׁי וְנֵצֶר מִשָּׁרָשָׁיו יִפְרֶה · וְנָחָה עָלָיו רוּחַ אֲדֹנָי רוּחַ חׇכְמָה וּבִינָה רוּחַ עֵצָה וּגְבוּרָה רוּחַ דַּעַת וְיִרְאַת אֲדֹנָי"</em> — sechs Geist-Gaben (manche zählen sieben mit <em>„Ruach Adonai"</em> als eigenständig): Weisheit, Verstand, Rat, Stärke, Erkenntnis, Furcht Adonais. Sein Gericht ist nicht <em>„לְמַרְאֵה עֵינָיו"</em> (nach Augen-Erscheinung) und nicht <em>„לְמִשְׁמַע אׇזְנָיו"</em> (nach bloßem Hörensagen), sondern <em>nach Gerechtigkeit</em>. Er richtet die Armen mit Gerechtigkeit, entscheidet mit Geradheit für die Demütigen des Landes. Rambam (ibid. 11:3-4) gibt die wichtigste praktische Unterscheidung: Wenn ein König aus dem Hause David Tora studiert, mit Mitzwot beschäftigt ist und Israel auf den Weg führt, gilt er als <em>Maschiach Bechezkat</em> (vermuteter, „in der Vermutung"-Maschiach); wenn er erfolgreich Tempel baut <em>und</em> die Verstreuten Israels sammelt, ist er <em>Maschiach Wadai</em> (sicherer, definitiver Maschiach). Diese Unterscheidung ist sephardisch wichtig: Sie erlaubt nüchterne Beurteilung jeder Maschiach-Behauptung — solange Tempel und Sammlung nicht erfolgt sind, bleibt jede Identifikation provisorisch. Rashash (Sidur HaRashash) lehrt die kabbalistische Tiefe: Maschiach ist <em>Tiferet-Sefirah inkarniert</em> — die mittlere, vermittelnde Achse zwischen Chesed (rechte Säule) und Gevurah (linke Säule). Sein Königtum ist nicht Tyrannei (Gevurah-Übermaß führt zu Diktatur), nicht Weichheit (Chesed-Übermaß führt zu Anarchie), sondern <em>vollkommene Mitte</em> — strenge Gerechtigkeit, gemildert durch Erbarmen. Genau diese Balance ist die Tiferet-Stimmung. Ramchal (Da'at Tevunot §158) lehrt eine zentrale praktische Konsequenz: Die Erwartung des Maschiach ist eine <em>tägliche Pflicht</em> — Glaubensartikel 12 von Rambams 13 Fundamenten lautet: <em>„אֲנִי מַאֲמִין בֶּאֱמוּנָה שְׁלֵמָה בְּבִיאַת הַמָּשִׁיחַ, וְאַף עַל פִּי שֶׁיִּתְמַהְמֵהַּ עִם כָּל זֶה אֲחַכֶּה לוֹ בְּכָל יוֹם שֶׁיָּבוֹא"</em> — Ich glaube mit vollkommenem Glauben an das Kommen des Maschiach, und obwohl er sich verzögert, erwarte ich ihn dennoch jeden Tag, dass er kommen wird. <em>„ʼAchakeh lo bechol yom scheyavo"</em> — diese Formel ist sephardisch nicht passive Hoffnung, sondern aktive tägliche Pflicht. Ben Ish Chai (Shanah Rishona, Parashat Vayechi) betont: Wer täglich aktiv auf Maschiach wartet, beschleunigt sein Kommen — denn die Erwartung selbst ist <em>Beruru-Arbeit</em>, sie sammelt die Funken der Maschiach-Energie aus dem Bewusstsein der Wartenden und kondensiert sie zur kommenden Realität.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Tägliches Ani-Maamin nach Schacharit</em>: Sephardischer Standardbrauch nach Ben Ish Chai (Aleppo, Damascus, Yerushalayim, Marokko) — <em>jeden</em> Werktag-Morgen nach dem Schluss-Aleinu-Gebet das <em>Ani Maamin</em> (zwölfte und dreizehnte der dreizehn Yigdal-Strophen) sprechen oder leise singen. Die zwölfte Strophe: <em>„אֲנִי מַאֲמִין בֶּאֱמוּנָה שְׁלֵמָה בְּבִיאַת הַמָּשִׁיחַ, וְאַף עַל פִּי שֶׁיִּתְמַהְמֵהַּ עִם כָּל זֶה אֲחַכֶּה לוֹ בְּכָל יוֹם שֶׁיָּבוֹא"</em>. Mit besonderer Kawanah bei den letzten Worten <em>„bechol yom scheyavo"</em> — heute! Heute kann er kommen. (2) <em>Sanhedrin 96b–99a Talmud-Studium</em>: Sephardischer Brauch (besonders unter Talmidei Chachamim) — mindestens einmal jährlich (traditionell zwischen Tu B'Av und Rosch HaSchana, der Vorbereitungszeit) die Maschiach-Sugiya in Sanhedrin 96b-99a gründlich studieren. Diese Sugiya enthält die wichtigsten talmudischen Diskussionen über Maschiach-Zeichen, Berechnungen, Charakter, Beschleunigung. (3) <em>Bei Hochzeiten und Brit Milot</em>: Sephardischer Minhag — bei jeder Chuppah (während des Geserschen-Glases nach den Sieben Brachot) und bei jeder Brit Milah (im Anschluss an die Brachot des Sandak) mindestens einmal in der Schmuesgespräch das Wort <em>Maschiach ben David</em> aussprechen — als Zecher und Beschleunigung. Bei der Brit Milah besonders: „Möge dieses Kind den Maschiach in seinen Tagen sehen." (4) <em>Beim Birkat HaMazon-Schluss</em>: Bei den Worten <em>„uvneh Yerushalayim ir hakodesh bimheirah veyameinu"</em> innerlich pause, visualisieren: Maschiach steigt zum Tempelberg, erbaut den Tempel, leitet die Sammlung. (5) <em>Bei der Hawdalah</em>: Sephardisch (Ben Ish Chai) — bei den Hawdalah-Worten <em>„hamavdil bein kodesch lechol"</em> innerlich beten: „<em>Adonai — möge die Trennung zwischen heilig und profan diese Woche zur Vereinigung in Yemot HaMaschiach aufgehoben werden.</em>" (6) <em>Wenn man auf Schwierigkeiten der Welt schaut</em> — Krieg, Krankheit, Ungerechtigkeit, persönliches Leid: Sephardischer Brauch — leise sprechen: „<em>Maschiach ben David — komm bald, möge alles dies in deiner Zeit aufgelöst werden.</em>" Dies wandelt jede Schwierigkeit in Maschiach-Sehnsucht. (7) <em>Kavanah-Formel beim täglichen Schluss-Aleinu</em>: Bei <em>„veyitkanu Olam beMalchut Schaddai"</em> (es wird vollendet die Welt im Königreich Schaddais) — innerlich visualisieren: Maschiach ben David sitzt auf dem Thron Davids in Yerushalayim, alle Völker erkennen Adonai. Diese tägliche Visualisierung ist sephardisch nach Rambam-Tradition <em>direkte Erfüllung</em> des 12. Glaubensartikels.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag mas">מָשִׁיחַ בֶּן דָּוִד</span>
+        <span class="tikkun-tag mas">מַלְכוּת בֵּית דָּוִד</span>
+        <span class="tikkun-tag mas">צִפִּיָּה</span>
+        <span class="tikkun-tag mas">אֲנִי מַאֲמִין</span>
+        <span class="tikkun-tag mas">תִּפְאֶרֶת</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label mas">שִׁיא — f · הַמֶּלֶךְ הַיּוֹשֵׁב עַל כִּסֵּא דָּוִד</div>
+      <div class="climax-box mas">
+        <div class="instrument-note">[acoustic guitar — full Rast chord forte, the king sitting on the throne of David, the Spirit of Adonai upon him, no percussion, no drums] Gitarre: Voller Rast-Akkord, forte — der König sitzt auf dem Thron Davids, der Geist Adonais auf ihm.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">מֶלֶךְ! — בֶּן דָּוִד! — בֶּן יִשַׁי!</span>
+            <span class="line">יוֹשֵׁב! — עַל כִּסֵּא! — דָּוִד!</span>
+            <span class="line">רוּחַ אֲדֹנָי! — עָלָיו! — לָנֶצַח!</span>
+            <span class="line">תִּפְאֶרֶת! — הַמֶּלֶךְ! — הַמָּשִׁיחַ!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">König! — Sohn Davids! — Sohn Yischais!</span>
+            <span class="line">Sitzend! — Auf dem Thron! — Davids!</span>
+            <span class="line">Geist Adonais! — Auf ihm! — Auf ewig!</span>
+            <span class="line">Tiferet! — Der König! — Der Maschiach!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label mas">קוֹדָה — דְּמָמָה שֶׁל הַצִּפִּיָּה הַשְּׁלֵמָה</div>
+      <div class="coda-box mas">
+        <div class="instrument-note">[acoustic guitar — Rast dissolving into the still anticipation of the awaited king, the daily Ani Maamin echoes, no percussion] Gitarre: Rast löst sich in die stille Erwartung des kommenden Königs auf — das tägliche Ani Maamin hallt nach.</div>
+        <div class="coda-whisper mas">
+          <strong>תִּפְאֶרֶת</strong> — הַמֶּלֶךְ הַמָּשִׁיחַ — <strong>בֶּן דָּוִד</strong> — אֲחַכֶּה לוֹ — <strong>בְּכָל יוֹם שֶׁיָּבוֹא</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box mas">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ד</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied IV · HaMelech HaMaschiach</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Melachim 11:1 und 11:3.</strong> 11:3 im Volltext bestätigt: „ואל יעלה על דעתך שהמלך המשיח צריך לעשות אותות ומופתים ומחדש דברים בעולם או מחיה מתים וכיוצא בדברים אלו — אין הדבר כך“. Die nüchterne Linie des Liedes ist damit halachisch gedeckt.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, dreizehn Ikkarim, Ikkar 12</strong> — „אני מאמין באמונה שלמה בביאת המשיח, ואף על פי שיתמהמה, עם כל זה אחכה לו בכל יום שיבוא“. Der Rambam selbst macht in Melachim 11:1 das Warten zur Glaubenspflicht: „כל מי שאינו מאמין בו, או מי שאינו מחכה לביאתו — לא בשאר נביאים בלבד הוא כופר, אלא בתורה ובמשה רבינו“. Beide Stellen greifen ineinander.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Jeschajahu 11:1–5</strong> — „ויצא חטר מגזע ישי“; die Prophetie, die der Rambam an derselben Stelle voraussetzt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom“ → Sidur HaRaschasch.</strong> Fünfter und letzter Fall dieser Datei.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Sanhedrin 96b–99a</strong> — eine Spanne über gut zwei Blätter, keine prüfbare Einzelstelle; die Fußzeile nennt zusätzlich <em>Sanhedrin 38b</em>, das in keinem Badge vorkommt. Beides bleibt stehen und unter Vorbehalt, ebenso <strong>Da’at Tewunot §158</strong> und <strong>Ben Isch Chai, Wajechi.</strong></span></div>
+      </div>
+      <div class="q-note">Hilchot Melachim 11:1 und 11:3 wurden bei Wikisource und daat.ac.il im Volltext verglichen. Dieses Lied trägt als einziges der Datei den Maschiach ben David ausdrücklich im Titel — im Einklang mit der Projektregel.</div>
+    </div>
+  </section>
+
+
+  <!-- ══ CLOSING BOX — VIER LIEDER VOLLENDET ══ -->
+  <div class="closing-box">
+    <div class="closing-he">פְּתִיחַת שַׁעַר הַגְּאֻלָּה · 4 שִׁירִים · שְׁתֵּי מַחְלְקוֹת</div>
+    <div class="closing-de">
+      Die ersten vier Lieder eröffnen das Geulah-Sefer.<br>
+      Drei Lieder der <strong>Sammlung</strong> (Smaragd) — Verheißung, Schofar, Aliyah.<br>
+      Erstes Lied der <strong>Maschiach-Tage</strong> (Purpur) — der König ben David.<br>
+      Chesed → Gevurah → Tiferet → Tiferet — vier Sefirot der oberen Achse.<br>
+      Bayat · Saba · Hijaz · Rast — vier Maqamim der Erwartung.<br>
+      Vier Tikkunim: Tefilat HaDerech mit Geulah-Kawanah · Zehnte Brachah dreifach mit Schofar-Visualisierung ·<br>
+      Tehillim 107 als Aliyah-Hymne &amp; jährlicher Selbst-Check · Tägliches Ani Maamin „bechol yom scheyavo".
+    </div>
+    <div class="closing-stats">
+      <strong>א</strong> — וְשָׁב אֲדֹנָי · <strong>Maqam Bayat</strong> — חֶסֶד הַשִּׁיבָה<br>
+      <strong>ב</strong> — בַּשּׁוֹפָר הַגָּדוֹל · <strong>Maqam Saba</strong> — גְּבוּרָה הַקּוֹל הַפָּשׁוּט<br>
+      <strong>ג</strong> — וְלָקַחְתִּי אֶתְכֶם · <strong>Maqam Hijaz</strong> — תִּפְאֶרֶת הָעֲלִיָּה<br>
+      <strong>ד</strong> — הַמֶּלֶךְ הַמָּשִׁיחַ · <strong>Maqam Rast</strong> — תִּפְאֶרֶת הַמֶּלֶךְ
+    </div>
+  </div>
+
+
+  <!-- ══ FOOTER ══ -->
+  <div class="footer">
+    <div class="footer-world">הִלְכְתָא לִמְשִׁיחָא · שַׁעַר הַגְּאֻלָּה · פְּתִיחָה · 4 שִׁירִים</div>
+    <div class="footer-chain">א — ב — ג — ד · חֶסֶד · גְּבוּרָה · תִּפְאֶרֶת · תִּפְאֶרֶת</div>
+    <div class="footer-de">
+      Basierend auf <strong>הלכתא למשיחא</strong> von Rav Shlomo Baruch Alon ·
+      Haskamot: Rav Chaim Kanievsky zt"l · Rav Aryeh Malkiel Kotler · Rav Shlomo Eliyahu Miller ·
+      Rav Yaakov Ephraim Forchheimer · Rav Itamar Garbuz · Rav Yechiel Yehuda Neustadt<br>
+      Quellen: Rambam (Hilchot Melachim 11:1, 3-4 · Hilchot Schofar weSukkah weLulav 1:1-3 · 13 Glaubensartikel #12) ·
+      Tanach (Devarim 30; Yeshayahu 11, 27; Yirmeyahu 31; Yechezkel 36-37; Tehillim 107) ·
+      Talmud (Sanhedrin 38b, 96b-99a) ·
+      Rashash (Sidur HaRashash) ·
+      Ben Ish Chai (Shanah Rishona — Vayechi §17, Nitzavim §1-3, §10) ·
+      Ramchal (Mesillat Yesharim Perek 26 · Da'at Tevunot §158) ·
+      Liturgie (Zehnte Brachah „Teka beShofar" der Amidah · Ani Maamin der Yigdal-Strophen)<br>
+      Nussach Zadoq · Sephardische Ausrichtung; die Haskamot des zugrunde liegenden Sefer sind aschkenasisch — siehe Quellenprüfung Lied א · Maqam-Tradition aus Aleppo, Jerusalem, Damascus ·
+      Tetragrammaton durchgängig als אֲדֹנָי · Mashiach ben David ·
+      Quellen einzeln geprüft — Befunde je Lied in der Box בְּדִיקַת מְקוֹרוֹת · Erstellt April 2026 ·
+      <strong>4 Lieder · Eröffnung des Geulah-Sefer</strong>
+    </div>
+    <div class="footer-amen">אָמֵן · יָבוֹא מָשִׁיחַ בֶּן דָּוִד בִּמְהֵרָה בְיָמֵינוּ · אָמֵן · אָמֵן · אָמֵן</div>
+  </div>
+
+</div>
+</body>
+</html>

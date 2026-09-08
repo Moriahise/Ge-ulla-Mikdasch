@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="he-IL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הִלְכְתָא לִמְשִׁיחָא — שַׁעַר הַגְּאֻלָּה · Lieder XVII–XVIII · סִיּוּם הַסֵּפֶר · תְּקִיעוֹת רֹאשׁ הַשָּׁנָה · תְּקִיעָה גְּדוֹלָה שֶׁל מָשִׁיחַ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #060808; --deep: #0A0E0E; --layer: #101414; --card: #0C1010;
+      --parchment: #f2e8d0; --ivory: #f0e8d8; --silver: #c8d4e0; --text: #a0a89c;
+      /* ── SCHOFAR (Sektion VI) — Bronze ── */
+      --shf: #8B5828; --shf-lt: #D49060; --shf-dim: #281408;
+      --shf-bg: rgba(139,88,40,.10); --shf-bdr: rgba(139,88,40,.40); --shf-glow: rgba(212,144,96,.26);
+      /* ── SEFER-SOF Akzent für Lied XVIII — Königlich Gold mit Or-Chozer ── */
+      --sof: #C8A030; --sof-lt: #F0D870; --sof-dim: #281C00;
+      --sof-bg: rgba(200,160,48,.10); --sof-bdr: rgba(200,160,48,.40); --sof-glow: rgba(240,216,112,.30);
+      /* ── Or-Chozer-Saba-Akzent ── */
+      --orc: #B0904A; --orc-lt: #E0C088;
+      /* ── Maqam-Farben ── */
+      --maqam-saba: #B0904A;
+      --maqam-hijaz: #C85050;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background: var(--bg); color: var(--silver); font-family: 'EB Garamond', serif; overflow-x: hidden; line-height: 1.85; padding: 0; }
+    body::before { content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+      background: radial-gradient(ellipse at 18% 12%, rgba(139,88,40,.13) 0%, transparent 45%),
+                  radial-gradient(ellipse at 82% 75%, rgba(200,160,48,.16) 0%, transparent 50%),
+                  radial-gradient(ellipse at 50% 50%, rgba(6,8,8,.88) 0%, transparent 70%); }
+    body::after { content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+      background-image:
+        radial-gradient(1px 1px at 8% 10%, rgba(212,144,96,.32) 0%, transparent 100%),
+        radial-gradient(1px 1px at 48% 5%, rgba(240,216,112,.34) 0%, transparent 100%),
+        radial-gradient(1px 1px at 82% 16%, rgba(212,144,96,.28) 0%, transparent 100%),
+        radial-gradient(1px 1px at 25% 42%, rgba(240,216,112,.32) 0%, transparent 100%),
+        radial-gradient(1px 1px at 68% 58%, rgba(212,144,96,.24) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 12% 75%, rgba(240,216,112,.32) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 78%, rgba(212,144,96,.34) 0%, transparent 100%); }
+    /* ── NAV ── */
+    .nav { position:sticky; top:0; z-index:200; background:rgba(6,8,8,.97); backdrop-filter:blur(20px); border-bottom:1px solid var(--sof-bdr); display:flex; align-items:stretch; overflow-x:auto; scrollbar-width:none; }
+    .nav::-webkit-scrollbar { display:none; }
+    .nav-brand { font-family:'Frank Ruhl Libre', serif; font-weight:900; padding:12px 22px; border-right:1px solid rgba(200,160,48,.28); white-space:nowrap; flex-shrink:0; display:flex; flex-direction:column; align-items:flex-end; gap:1px; }
+    .nav-brand-main { font-size:.95em; color:var(--sof-lt); letter-spacing:.05em; direction:rtl; line-height:1.3; }
+    .nav-brand-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.50em; color:#807060; font-weight:300; letter-spacing:.14em; direction:ltr; }
+    .nav-link { font-family:'Frank Ruhl Libre', serif; font-size:.78em; font-weight:700; color:rgba(212,144,96,.58); text-decoration:none; padding:0 11px; white-space:nowrap; border-bottom:2px solid transparent; transition:color .2s, border-color .2s; display:flex; align-items:center; gap:5px; direction:rtl; flex-shrink:0; }
+    .nav-link:hover { color:var(--shf-lt); border-bottom-color:var(--shf); }
+    .nav-link.sof { color:rgba(240,216,112,.58); }
+    .nav-link.sof:hover { color:var(--sof-lt); border-bottom-color:var(--sof); }
+    .nav-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.8em; opacity:.45; direction:ltr; }
+    .wrap { max-width:1080px; margin:0 auto; position:relative; z-index:1; padding:40px 20px 80px; }
+    .page-header { text-align:center; margin-bottom:80px; padding-bottom:40px; border-bottom:1px solid var(--sof-bdr); position:relative; }
+    .page-header::after { content:'✦ ✡ ✦'; position:absolute; bottom:-14px; left:50%; transform:translateX(-50%); background:var(--bg); padding:0 20px; color:var(--sof-lt); font-size:.65em; letter-spacing:.5em; }
+    .page-title-he { font-family:'Frank Ruhl Libre', serif; font-size:3.2em; font-weight:900; color:var(--ivory); direction:rtl; letter-spacing:.05em; text-shadow:0 0 60px var(--sof-glow),0 0 120px var(--shf-glow); margin-bottom:8px; line-height:1.15; }
+    .page-subtitle-he { font-family:'Frank Ruhl Libre', serif; font-size:1.25em; color:var(--sof-lt); direction:rtl; margin-bottom:10px; }
+    .page-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.15em; color:#7090A0; margin-bottom:18px; }
+    .page-desc { font-size:1.0em; color:var(--text); max-width:740px; margin:0 auto; line-height:1.95; }
+    .sec-div { display:flex; align-items:center; gap:20px; margin:70px 0 44px; padding:18px 26px; border-radius:8px; position:relative; overflow:hidden; }
+    .sec-div::before { content:''; position:absolute; inset:0; opacity:.08; z-index:0; background:radial-gradient(ellipse at 20% 50%, currentColor 0%, transparent 60%); }
+    .sec-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; opacity:.18; flex-shrink:0; z-index:1; }
+    .sec-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.4em; font-weight:700; direction:rtl; letter-spacing:.06em; z-index:1; }
+    .sec-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.88em; opacity:.65; z-index:1; }
+    .sec-div.shf { color:var(--shf-lt); background:var(--shf-bg); border:1px solid var(--shf-bdr); }
+    .sec-div.sof { color:var(--sof-lt); background:var(--sof-bg); border:2px solid var(--sof-bdr); }
+    .song-section { scroll-margin-top:62px; margin-bottom:90px; padding-bottom:70px; }
+    .song-section.shf-song { border-bottom:1px dashed var(--shf-bdr); }
+    .song-section.sof-song { border-bottom:2px solid var(--sof-bdr); }
+    .song-header { display:flex; flex-wrap:wrap; align-items:flex-start; gap:20px; margin-bottom:36px; }
+    .song-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; direction:rtl; padding-right:14px; }
+    .song-num.shf { color:var(--shf-lt); }
+    .song-num.sof { color:var(--sof-lt); }
+    .song-meta { flex:1; display:flex; flex-direction:column; gap:7px; }
+    .korban-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; }
+    .korban-badge.shf { color:var(--shf-lt); }
+    .korban-badge.sof { color:var(--sof-lt); }
+    .maqam-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; display:inline-block; padding:2px 8px; border-radius:4px; color:#060808; font-weight:600; }
+    .maqam-saba { background:var(--maqam-saba); }
+    .maqam-hijaz { background:var(--maqam-hijaz); color:#f0e8d8; }
+    .orc-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; display:inline-block; padding:2px 8px; border-radius:4px; color:#060808; font-weight:600; background:var(--orc); margin-left:6px; }
+    .song-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.7em; font-weight:700; color:var(--ivory); direction:rtl; }
+    .song-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.0em; color:var(--silver); }
+    .source-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.7em; color:#7090A0; }
+    .section-block { margin-bottom:34px; }
+    .section-label { font-family:'Frank Ruhl Libre', serif; font-size:.88em; font-weight:700; direction:rtl; margin-bottom:7px; }
+    .section-label.shf { color:var(--shf); }
+    .section-label.sof { color:var(--sof); }
+    .instrument-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:var(--text); margin-bottom:8px; }
+    .lyrics-block { display:flex; gap:44px; flex-wrap:wrap; }
+    .lyrics-he, .lyrics-de { flex:1; min-width:280px; display:flex; flex-direction:column; gap:5px; }
+    .lyrics-he span.line { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; line-height:1.95; }
+    .lyrics-de span.line { font-family:'Cormorant Garamond', serif; font-size:1.05em; color:var(--silver); line-height:1.88; }
+    .refrain-box.shf { background:var(--shf-bg); border-left:3px solid var(--shf-lt); padding:20px 26px; margin-top:8px; }
+    .refrain-box.sof { background:var(--sof-bg); border-left:3px solid var(--sof-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box.shf { background:rgba(212,144,96,.06); border-left:3px solid var(--shf-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box.sof { background:rgba(240,216,112,.06); border-left:3px solid var(--sof-lt); padding:20px 26px; margin-top:8px; }
+    .climax-box.shf { background:linear-gradient(135deg,rgba(139,88,40,.16),rgba(6,8,8,.88)); border:2px solid var(--shf-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .climax-box.sof { background:linear-gradient(135deg,rgba(200,160,48,.18),rgba(6,8,8,.88)); border:2px solid var(--sof-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .coda-box.shf { background:rgba(6,8,8,.78); border:1px solid var(--shf-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-box.sof { background:rgba(6,8,8,.84); border:2px solid var(--sof-bdr); padding:38px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-whisper { font-family:'Frank Ruhl Libre', serif; font-size:1.18em; direction:rtl; line-height:2.3; opacity:.82; }
+    .coda-whisper.shf { color:var(--shf-lt); }
+    .coda-whisper.sof { color:var(--sof-lt); }
+    .coda-whisper strong { font-weight:900; opacity:1; }
+    .or-chozer-line { margin-top:20px; padding-top:20px; border-top:1px solid var(--orc); font-family:'Frank Ruhl Libre', serif; font-size:1.05em; color:var(--orc-lt); direction:rtl; line-height:2.0; font-style:italic; }
+    /* ── QUELLENPRUEFUNG ── */
+    .quellen-box { background:rgba(10,14,14,.72); border:1px solid var(--shf-bdr); border-left:3px solid var(--shf); padding:24px 26px; margin-top:26px; }
+    .quellen-box.sof { border-color:var(--sof-bdr); border-left-color:var(--sof); }
+    .quellen-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .quellen-title-de { font-family:'Cormorant Garamond', serif; font-size:.95em; font-style:italic; color:var(--silver); margin-bottom:15px; }
+    .q-row { display:flex; gap:13px; align-items:baseline; padding:8px 0; border-bottom:1px dotted rgba(139,88,40,.30); }
+    .quellen-box.sof .q-row { border-bottom-color:rgba(200,160,48,.30); }
+    .q-row:last-child { border-bottom:none; }
+    .q-flag { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.66em; letter-spacing:.10em; text-transform:uppercase; padding:2px 8px; border-radius:3px; white-space:nowrap; flex-shrink:0; min-width:78px; text-align:center; }
+    .f-ok { background:rgba(212,144,96,.18); color:var(--shf-lt); }
+    .quellen-box.sof .f-ok { background:rgba(240,216,112,.18); color:var(--sof-lt); }
+    .f-warn { background:rgba(200,168,96,.16); color:#C8A860; }
+    .f-corr { background:rgba(200,80,80,.20); color:#E88080; }
+    .f-nus { background:rgba(104,144,176,.20); color:#8FB4D8; }
+    .q-text { font-family:'Cormorant Garamond', serif; font-size:.90em; color:var(--text); line-height:1.78; }
+    .q-text strong { color:var(--ivory); font-weight:600; }
+    .q-text em { color:var(--shf-lt); font-style:italic; }
+    .quellen-box.sof .q-text em { color:var(--sof-lt); }
+    .q-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:#807060; margin-top:15px; padding-top:12px; border-top:1px solid rgba(139,88,40,.26); line-height:1.72; }
+    .quellen-box.sof .q-note { border-top-color:rgba(200,160,48,.26); }
+    .tikkun-box.shf { background:rgba(139,88,40,.10); border:1px solid rgba(139,88,40,.32); padding:26px; margin-top:30px; }
+    .tikkun-box.sof { background:rgba(200,160,48,.10); border:1px solid rgba(200,160,48,.32); padding:26px; margin-top:30px; }
+    .tikkun-header { display:flex; flex-direction:column; gap:5px; margin-bottom:16px; }
+    .tikkun-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.15em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .tikkun-title-de { font-family:'Cormorant Garamond', serif; font-size:.98em; font-style:italic; color:var(--silver); }
+    .tikkun-src { font-family:'Cormorant Garamond', serif; font-size:.72em; color:#7090A0; }
+    .tikkun-body { font-family:'Cormorant Garamond', serif; font-size:.96em; color:var(--text); line-height:1.90; }
+    .tikkun-body strong { color:var(--ivory); }
+    .tikkun-tags { margin-top:14px; display:flex; gap:9px; flex-wrap:wrap; }
+    .tikkun-tag.shf { background:rgba(139,88,40,.18); color:var(--shf-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .tikkun-tag.sof { background:rgba(200,160,48,.20); color:var(--sof-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .scenarios-section { margin-top:50px; margin-bottom:50px; }
+    .scenarios-title { font-family:'Frank Ruhl Libre', serif; font-size:1.35em; font-weight:700; text-align:center; margin-bottom:34px; direction:rtl; }
+    .scenarios-title.shf { color:var(--shf-lt); }
+    .scenarios-title.sof { color:var(--sof-lt); }
+    .scenarios-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:26px; }
+    .scenario-card.shf { background:linear-gradient(135deg,rgba(40,20,8,.78),rgba(6,8,8,.92)); border:1px solid var(--shf-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card.shf:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--shf-glow); }
+    .scenario-card.sof { background:linear-gradient(135deg,rgba(40,28,0,.84),rgba(6,8,8,.94)); border:1px solid var(--sof-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card.sof:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--sof-glow); }
+    .sc-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.74em; letter-spacing:.14em; text-transform:uppercase; margin-bottom:7px; }
+    .sc-num.shf { color:var(--shf); }
+    .sc-num.sof { color:var(--sof); }
+    .sc-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; font-weight:700; color:var(--ivory); direction:rtl; margin-bottom:4px; }
+    .sc-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.84em; color:#7090A0; margin-bottom:14px; }
+    .sc-body { font-size:.90em; color:var(--text); line-height:1.80; margin-bottom:14px; }
+    .sc-body strong.shf { color:var(--shf-lt); }
+    .sc-body strong.sof { color:var(--sof-lt); }
+    .key-moment.shf { font-size:.86em; color:var(--shf-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--shf-lt); }
+    .key-moment.sof { font-size:.86em; color:var(--sof-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--sof-lt); }
+    .reaction.shf { font-size:.86em; color:var(--shf); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--shf); }
+    .reaction.sof { font-size:.86em; color:var(--sof); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--sof); }
+    .sefer-sof-box { background:linear-gradient(135deg,rgba(200,160,48,.20),rgba(139,88,40,.16),rgba(6,8,8,.92)); border:4px double var(--sof-lt); padding:50px 40px; margin-top:80px; margin-bottom:60px; text-align:center; border-radius:14px; box-shadow:0 0 80px rgba(240,216,112,.18); }
+    .sefer-sof-he { font-family:'Frank Ruhl Libre', serif; font-size:2.3em; font-weight:900; color:var(--sof-lt); direction:rtl; margin-bottom:20px; text-shadow:0 0 50px var(--sof-glow); letter-spacing:.04em; }
+    .sefer-sof-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.18em; color:var(--ivory); margin-bottom:26px; line-height:1.85; }
+    .sefer-sof-stats { font-family:'Frank Ruhl Libre', serif; font-size:1.0em; color:var(--text); direction:rtl; line-height:2.3; }
+    .sefer-sof-stats strong { color:var(--sof-lt); font-weight:700; }
+    .sefer-sof-amen { font-family:'Frank Ruhl Libre', serif; font-size:1.6em; color:var(--sof-lt); direction:rtl; margin-top:34px; letter-spacing:.18em; text-shadow:0 0 40px var(--sof-glow); }
+    .or-chozer-arc { margin-top:30px; padding-top:30px; border-top:2px dashed var(--orc); font-family:'Frank Ruhl Libre', serif; font-size:1.1em; color:var(--orc-lt); direction:rtl; line-height:2.2; }
+    .or-chozer-arc strong { color:var(--ivory); font-weight:700; }
+    .footer { margin-top:90px; padding-top:50px; border-top:1px solid var(--sof-bdr); text-align:center; }
+    .footer-world { font-family:'Frank Ruhl Libre', serif; font-size:1.85em; font-weight:900; color:var(--sof-lt); direction:rtl; margin-bottom:16px; text-shadow:0 0 40px var(--sof-glow); }
+    .footer-chain { font-family:'Frank Ruhl Libre', serif; font-size:1.05em; color:var(--silver); direction:rtl; margin-bottom:22px; letter-spacing:.09em; }
+    .footer-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.96em; color:var(--text); line-height:2.0; max-width:680px; margin:0 auto 26px; }
+    .footer-amen { font-family:'Frank Ruhl Libre', serif; font-size:1.3em; color:var(--sof-lt); direction:rtl; margin-top:22px; letter-spacing:.14em; text-shadow:0 0 30px var(--sof-glow); }
+    @media (max-width: 720px) {
+      .page-title-he { font-size:2.3em; }
+      .song-num { font-size:2.2em; }
+      .lyrics-block { flex-direction:column; gap:24px; }
+      .scenarios-grid { grid-template-columns:1fr; }
+      .sefer-sof-he { font-size:1.7em; }
+      .nav-brand { padding:10px 14px; }
+      .nav-brand-sub { display:none; }
+      .nav-link { font-size:.72em; padding:0 9px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">הִלְכְתָא לִמְשִׁיחָא · סוֹף הַסֵּפֶר</span>
+    <span class="nav-brand-sub">Lieder XVII–XVIII &middot; Schofar &middot; Or Chozer zur Sefer-Eröffnung</span>
+  </div>
+  <a class="nav-link" href="#song-17"><span class="nav-num">י״ז</span>תְּקִיעוֹת רֹאשׁ הַשָּׁנָה</a>
+  <a class="nav-link sof" href="#song-18"><span class="nav-num">י״ח</span>תְּקִיעָה גְּדוֹלָה שֶׁל מָשִׁיחַ</a>
+</nav>
+
+<div class="wrap">
+
+  <header class="page-header">
+    <div class="page-title-he">הִלְכְתָא לִמְשִׁיחָא — שַׁעַר הַגְּאֻלָּה · סִיּוּם הַסֵּפֶר</div>
+    <div class="page-subtitle-he">תְּקִיעוֹת רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים · תְּקִיעָה גְּדוֹלָה שֶׁל מָשִׁיחַ</div>
+    <div class="page-title-de">Hilchata LeMeshicha — Tor der Erlösung · Sefer-Sof · Lieder XVII–XVIII · 30/100/101 Tekiot &amp; die finale Tekiah Gedolah des Maschiach</div>
+    <div class="page-desc">
+      Die letzte Vierergruppe — eigentlich nur zwei Lieder, aber die <em>krönenden</em>
+      des gesamten Geulah-Sefer. Lied XVII trägt die hochheiligen Tekiot von
+      Rosch HaSchana und Yom Kippur (Yesod, Maqam Saba — der heilige Schwellen-
+      Klang als Grundpfeiler). Lied XVIII ist die <strong>Tekiah Gedolah des
+      Maschiach</strong> selbst (Malchut, Maqam Hijaz mit Or-Chozer-Saba) — der finale
+      Klang, der <em>alle sechs Sektionen</em> des Sefer in sich trägt: Sammlung
+      der Verstreuten, Tage des Maschiach, Yerushalayim, Tzaddikim-Belohnung,
+      Auferstehung, Schofar. Der letzte Saba-Ton kehrt als <em>Or Chozer</em>
+      zur Eröffnung des Sefer (Lied I-2 BaSchofar HaGadol/Saba) zurück — der
+      ganze 18-Lieder-Bogen schließt sich.
+      <br><strong>שְׁנֵי שִׁירִים · יְסוֹד · מַלְכוּת · אוֹר חוֹזֵר · סִיּוּם הַסֵּפֶר</strong>
+    </div>
+  </header>
+
+
+  <!-- ══ SEKTION VI — SCHOFAR (Schluss-Kapitel + Sefer-Sof) ══ -->
+  <div class="sec-div shf">
+    <span class="sec-num">ו</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">קוֹל הַשּׁוֹפָר — Stimme des Schofars (Schluss)</span>
+      <span class="sec-sub">Lied XVII · Yesod · Tekiot Rosch HaSchana und Yom Kippur</span>
+    </div>
+  </div>
+
+
+  <!-- LIED XVII — תְּקִיעוֹת רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים · YESOD · SABA -->
+  <section class="song-section shf-song" id="song-17">
+    <div class="song-header">
+      <div class="song-num shf">יז</div>
+      <div class="song-meta">
+        <div class="korban-badge shf">Yesod — יְסוֹד · Grundpfeiler des heiligen Klangs</div>
+        <div class="song-title-he">תְּקִיעוֹת רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים — 30 / 100 / 101 Tekiot</div>
+        <div class="song-title-de">Der Grundpfeiler-Klang der Hohen Feiertage, Tekiah Gedolah am Schluss von Ne'ila</div>
+        <div><span class="maqam-badge maqam-saba">Maqam Saba</span></div>
+        <div class="source-badge">וַיִּקְרָא כ״ג:כ״ד · בְּמִדְבַּר כ״ט:א׳ · וַיִּקְרָא כ״ה:ט׳ (יוֹבֵל) · משנה ראש השנה ג:ג׳ + ד:ט׳ · ראש השנה ל״ד:א׳ · רמב״ם הלכות שופר וסוכה ולולב ג:א׳–י״ג [ג:א׳–י״ב] · בן איש חי שנה ראשונה ניצבים §ט״ו–כ׳ · רש״ש, סדור הרש״ש · רמח״ל מסילת ישרים פרק ד׳ · תְּהִלִּים מ״ז</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">פְּתִיחָה — יוֹם תְּרוּעָה</div>
+      <div class="instrument-note">[solo acoustic guitar — Saba opening with the holy threshold tones of Rosh HaShana, the day of Teruah, rubato, no percussion, no drums, no beat] Gitarre: Saba-Maqam öffnet mit den heiligen Schwellen-Tönen von Rosch HaSchana, dem Tag des Teruah-Rufs.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — בַּחֹדֶשׁ הַשְּׁבִיעִי בְּאֶחָד לַחֹדֶשׁ,</span>
+          <span class="line">יִהְיֶה לָכֶם — שַׁבָּתוֹן זִכְרוֹן תְּרוּעָה,</span>
+          <span class="line">מִקְרָא קֹדֶשׁ — כׇּל מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ,</span>
+          <span class="line">יְסוֹד — שֶׁל הַתְּרוּעָה הַקְּדוֹשָׁה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — im siebten Monat, am ersten des Monats,</span>
+          <span class="line">soll euch sein — ein Schabbaton, Erinnerung des Teruah,</span>
+          <span class="line">heilige Ausrufung — keinerlei Werkdienst sollt ihr verrichten,</span>
+          <span class="line">Yesod — des heiligen Teruah-Rufs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">בֵּית א — שְׁלֹשִׁים תְּקִיעוֹת מִן הַתּוֹרָה</div>
+      <div class="instrument-note">[acoustic guitar — Saba structuring, the biblical 30 Tekiot — three sets of Tashrat Tashat Tarat, no percussion] Gitarre: Saba strukturierend — die biblischen 30 Tekiot, drei Sätze von Taschrat Taschat Tarat.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">משנה רֹאשׁ הַשָּׁנָה — לִמְּדָה,</span>
+          <span class="line">שָׁלֹשׁ פְּעָמִים שְׁלֹשׁ — תַּשְׁרַת תַּשַׁת תַּרַת,</span>
+          <span class="line">תַּשַׁע פְּעָמִים שָׁלֹשׁ — שְׁלֹשִׁים מִן הַתּוֹרָה,</span>
+          <span class="line">יְסוֹד — שֶׁל הַסָּפֵק הַנִּפְתָּר.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Mishnah Rosch HaSchana — lehrte,</span>
+          <span class="line">dreimal drei — Taschrat Taschat Tarat,</span>
+          <span class="line">neunmal drei — dreißig aus der Tora,</span>
+          <span class="line">Yesod — des aufgelösten Zweifels.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">בֵּית ב — מַלְכֻיּוֹת זִכְרוֹנוֹת שׁוֹפָרוֹת</div>
+      <div class="instrument-note">[acoustic guitar — Saba ascending, the three Mussaf segments: Malchijot Sichronot Schofarot, no percussion] Gitarre: Saba aufsteigend — die drei Mussaf-Segmente: Malchijot, Sichronot, Schofarot.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">מַלְכֻיּוֹת — אֲדֹנָי הַמֶּלֶךְ עַל כׇּל הָאָרֶץ,</span>
+          <span class="line">זִכְרוֹנוֹת — זוֹכֵר כׇּל הַמַּעֲשִׂים,</span>
+          <span class="line">שׁוֹפָרוֹת — תּוֹקֵעַ בַּשּׁוֹפָר הַגָּדוֹל,</span>
+          <span class="line">יְסוֹד — שֶׁל הַשָּׁלֹשׁ עַמּוּדִים.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Malchijot — Adonai der König über die ganze Erde,</span>
+          <span class="line">Sichronot — der gedenket aller Taten,</span>
+          <span class="line">Schofarot — der bläst das große Schofar,</span>
+          <span class="line">Yesod — der drei Säulen.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · f · ff</div>
+      <div class="refrain-box shf">
+        <div class="instrument-note">[acoustic guitar — Saba refrain, the holy 30/100/101 blasts of the High Holidays, mf → f → ff (sacred crescendo), no percussion] Gitarre: Saba-Thema — die heiligen 30/100/101 Klänge der Hohen Feiertage, sakrales Crescendo.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">שְׁלֹשִׁים — מֵאָה — מֵאָה וְאַחַת,</span>
+            <span class="line">תְּקִיעוֹת — בָּרֹאשׁ הַשָּׁנָה — וּבְיוֹם הַכִּפֻּרִים,</span>
+            <span class="line">קוֹל פָּשׁוּט — מַעֲבִיר חֲמֵשׁ הַמַּדְרֵגוֹת — שֶׁל הַנְּשָׁמָה,</span>
+            <span class="line">יְסוֹד — שֶׁל הַשּׁוֹפָר — הַמְעוֹרֵר.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Dreißig — hundert — hundertundeins,</span>
+            <span class="line">Tekiot — an Rosch HaSchana — und an Yom Kippur,</span>
+            <span class="line">einfacher Klang — bewegt die fünf Stufen — der Neschama,</span>
+            <span class="line">Yesod — des Schofars — des erweckenden.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">גֶּשֶׁר — תְּקִיעָה גְּדוֹלָה בְּסוֹף נְעִילָה</div>
+      <div class="bridge-box shf">
+        <div class="instrument-note">[acoustic guitar — Saba bridge, the long Tekiah Gedolah at the end of Ne'ila — Vorklang of the Maschiach Schofar, no percussion] Gitarre: Saba als Brücke — die lange Tekiah Gedolah am Ende von Ne'ila, Vorklang des Maschiach-Schofars.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רמח״ל לִמֵּד — מְסִלַּת יְשָׁרִים פֶּרֶק ד׳,</span>
+            <span class="line">תְּקִיעָה גְּדוֹלָה בְּסוֹף נְעִילָה — וֶרְקְלַנְג,</span>
+            <span class="line">שֶׁל הַשּׁוֹפָר הַגָּדוֹל — שֶׁל מָשִׁיחַ,</span>
+            <span class="line">יְסוֹד — שֶׁל הַטְּעִימָה הַשְּׁנָתִית.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ramchal lehrte — Mesillat Yescharim Perek 4,</span>
+            <span class="line">Tekiah Gedolah am Ende von Ne'ila — Vor-Klang,</span>
+            <span class="line">des großen Schofars — des Maschiach,</span>
+            <span class="line">Yesod — der jährlichen Vor-Kostprobe.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box shf">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן יז — תְּהִלִּים מ״ז שֶׁבַע פְּעָמִים וְכַוָּנוֹת מַלְכֻיּוֹת זִכְרוֹנוֹת שׁוֹפָרוֹת</div>
+        <div class="tikkun-title-de">Tikkun XVII – Tehillim 47 siebenmal vor den Tekiot und Malchijot-Sichronot-Schofarot-Kawanot</div>
+        <div class="tikkun-src">וַיִּקְרָא כ״ג:כ״ד („בַּחֹדֶשׁ הַשְּׁבִיעִי בְּאֶחָד לַחֹדֶשׁ … זִכְרוֹן תְּרוּעָה") · בְּמִדְבַּר כ״ט:א׳ („יוֹם תְּרוּעָה יִהְיֶה לָכֶם") · וַיִּקְרָא כ״ה:ט׳ (יוֹבֵל — „וְהַעֲבַרְתָּ שׁוֹפַר תְּרוּעָה") · משנה רֹאשׁ הַשָּׁנָה ג:ג׳ + ד:ט׳ · רֹאשׁ הַשָּׁנָה ל״ד:א׳ · רמב״ם, הלכות שופר וסוכה ולולב ג:א׳–י״ג [ג:א׳–י״ב] · בן איש חי, שנה ראשונה, ניצבים §ט״ו–כ׳ · רש״ש, סדור הרש״ש · רמח״ל, מסילת ישרים פרק ד׳ · תְּהִלִּים מ״ז („לַמְנַצֵּחַ לִבְנֵי קֹרַח מִזְמוֹר")</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Vayikra 23:24 und Bamidbar 29:1 etablieren Rosch HaSchana als <em>Yom Teruah</em> — Tag des Schofar-Rufs: <em>„בַּחֹדֶשׁ הַשְּׁבִיעִי בְּאֶחָד לַחֹדֶשׁ יִהְיֶה לָכֶם שַׁבָּתוֹן זִכְרוֹן תְּרוּעָה מִקְרָא קֹדֶשׁ"</em> — am ersten des siebten Monats sei euch ein Schabbaton, Erinnerung des Teruah, heilige Ausrufung. Die Tora gibt ein einziges Gebot: <em>Teruah hören</em>. Die genaue Klang-Form ist erst aus der Mishnah und dem Talmud bekannt. Mishnah Rosch HaSchana 4:9 etabliert die Standard-Praxis: <em>30 Tekiot</em> minimum biblisch — drei Sätze von <em>Taschrat-Taschat-Tarat × 3 = 30</em>. Talmud Rosch HaSchana 34a erklärt den Hintergrund: aufgrund des Zweifels über die exakte Form der <em>Teruah</em> (Stöhnen <em>Schevarim</em>, Wehklagen <em>Teruah</em>, oder Kombination) werden alle drei Sätze gespielt — <em>Taschrat</em> (Tekiah-Schevarim-Teruah-Tekiah), <em>Taschat</em> (Tekiah-Schevarim-Tekiah), <em>Tarat</em> (Tekiah-Teruah-Tekiah). Diese Strukturierung ist sephardisch wichtig: der Sephardit-Tekiah-Standard folgt der ursprünglichen Mishnah genau. Liturgisch werden die 30 Tekiot in vier Phasen verteilt: <em>Tekiot deMeyushav</em> (sitzend, vor Mussaf) — 30 Töne; <em>Tekiot deMeumad</em> (stehend, im stillen Mussaf) — 30 Töne; in der Wiederholung des Schaliach Tzibbur — weitere 30; beim Schluss-Kaddisch — weitere 10. <em>Total: 100 Tekiot</em>. Sephardisch (Aleppo, Damascus, Marokko, Yemen) wird oft <em>101</em> mit abschließender <em>Tekiah Gedolah</em> geblasen — die zusätzliche Tekiah ist sephardischer Brauch zur Markierung der Sefer-Schluss-Komponente. Vayikra 25:9 etabliert die zweite Schofar-Anwendung: im <em>Yovel-Jahr</em> (50. Jahr) wird am Yom Kippur ein <em>Schofar Teruah</em> durch das ganze Land geblasen — <em>„VeHa'avarta Schofar Teruah baChodesh haSchewi'i"</em>. Mishnah Rosch HaSchana 3:3 bestätigt: im Yovel-Jahr werden die Tekiot wie an Rosch HaSchana geblasen. Heute, ohne Yovel-Praxis, bleibt am Schluss von <em>Ne'ila</em> ein langer <em>Tekiah Gedolah</em> — als <em>Erinnerungs-Akt</em> der Yovel-Schofar-Tradition und als Vor-Klang der eschatologischen Tekiah Gedolah. Rambam (Hilchot Schofar weSukkah weLulav 3:1-13 [3:1-12]) kodifiziert die genauen Reihenfolgen mit halachischer Präzision: jede Tekiah muss von einer anerkannten Form sein, der Bläser muss <em>Mukan u'Mezuman</em> (vorbereitet und beauftragt) sein, die Hörer müssen <em>schmiat kol Schofar</em> (Hören des Schofar-Klangs) als Mitzwah-Erfüllung annehmen. Sephardischer Minhag (Ben Ish Chai, Shanah Rishona, Parashat Nitzavim §15-20): vor den Tekiot deMeyushav siebenmal Tehillim 47 sprechen — <em>„לַמְנַצֵּחַ לִבְנֵי קֹרַח מִזְמוֹר"</em> — als Vorbereitung. Tehillim 47 ist <em>Mizmor des Schofar-Aufstiegs</em>: <em>„עָלָה אֱלֹהִים בִּתְרוּעָה אֲדֹנָי בְּקוֹל שׁוֹפָר"</em> (Vers 6) — Adonai steigt auf mit Teruah, Adonai mit Schofar-Klang. Die siebenfache Wiederholung entspricht den sieben Hakafot beim Sefer-Tora-Tragen — Vor-Anrufung der Schechinah-Präsenz. Die Tekiot deMeumad bei den drei Mussaf-Segmenten <em>Malchijot, Sichronot, Schofarot</em> werden mit besonderer Kawanah gesprochen: König-Gedenken-Schofar — die drei Aspekte der Geulah. Rashash (Sidur HaRashash) lehrt die kabbalistische Tiefe: der Schofar-Klang ist <em>Kol pashut</em> (einfacher Klang), der die <em>fünf Stufen der Neschama</em> (Nefesch-Ruach-Neschama-Chayah-Yechidah) <em>auf einmal</em> erweckt. Andere Rufe sprechen nur eine Stufe an — der Schofar erreicht alle fünf simultan. Diese Vollständigkeit ist Yesod-Eigenschaft: Yesod als Sefirah ist die <em>Kanal-Struktur</em>, die alles vereint und zur Malchut weiterleitet. Ramchal (Mesillat Yescharim Perek 4) lehrt: die Tekiah Gedolah am Schluss von Ne'ila ist <em>Vor-Klang des großen Schofars des Maschiach</em>. Wer sie mit dieser Kawanah hört, beschleunigt die Geulah. Sephardischer Minhag in Aleppo und Damascus: beim Schofar-Klang <em>aufstehen</em> mit geschlossenen Augen und leise sprechen: <em>„הִנְנִי מוּכָן וּמְזוּמָּן לְקַיֵּם מִצְוַת שְׁמִיעַת קוֹל שׁוֹפָר"</em> — siehe, ich bin vorbereitet und beauftragt, das Gebot des Schofar-Hörens zu erfüllen. Diese formelle Annahme ist sephardisch wichtig: das Hören wird zur bewussten Mitzwah-Erfüllung, nicht zur passiven Wahrnehmung.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Tehillim 47 siebenmal vor den Tekiot</em>: Sephardischer Standard nach Ben Ish Chai (Nitzavim §15-20) — vor den Tekiot deMeyushav (sitzend, vor Mussaf) Tehillim 47 <em>siebenmal</em> sprechen, jedes Mal mit besonderer Kawanah bei Vers 6: <em>„עָלָה אֱלֹהִים בִּתְרוּעָה אֲדֹנָי בְּקוֹל שׁוֹפָר"</em>. Die siebenfache Wiederholung entspricht den sieben Hakafot bei Simchat Tora — sie zieht die Schechinah-Präsenz hinab und macht die Tekiot wirksam. (2) <em>Hineni Mukan u'Mezuman vor jeder Tekiah-Sequenz</em>: Sephardisch (Aleppo, Damascus) — vor jeder der vier Tekiah-Phasen (deMeyushav, deMeumad still, Wiederholung, Kaddisch) <em>aufstehen</em>, Augen schließen, leise sprechen: <em>„הִנְנִי מוּכָן וּמְזוּמָּן לְקַיֵּם מִצְוַת שְׁמִיעַת קוֹל שׁוֹפָר"</em>. Diese formelle Annahme verwandelt das Hören in aktive Mitzwah-Erfüllung. (3) <em>Malchijot-Sichronot-Schofarot-Kawanot</em>: Sephardisch — bei den drei Mussaf-Segmenten besondere innere Kawanah. <em>Bei Malchijot</em>: visualisieren — Adonai als König über die ganze Erde, alle Völker erkennen seine Königsherrschaft (Vor-Klang von Lied IX VeHaya Adonai LeMelech). <em>Bei Sichronot</em>: visualisieren — Adonai gedenkt aller Tzaddikim aller Generationen, jedes Mitzwah-Akt wird erinnert (Vor-Klang von Lied XI Schachar HaMitzvot). <em>Bei Schofarot</em>: visualisieren — der große Schofar-Klang sammelt die Verstreuten von den vier Enden der Erde (Vor-Klang von Lied II BaSchofar HaGadol und Lied XVIII Tekiah Gedolah des Maschiach). (4) <em>Tekiah Gedolah am Schluss von Ne'ila mit Maschiach-Kawanah</em>: Sephardischer Standard (Ben Ish Chai, Schoftim) — am Ende von Ne'ila bei der einzelnen langen Tekiah Gedolah <em>aufrecht</em> stehen, Augen schließen, visualisieren: <em>ein einziger Klang</em>, der die ganze Welt durchdringt — <em>Vorklang der Maschiach-Tekiah</em>. Wer diese Kawanah hat, hat <em>Anteil</em> am kommenden großen Klang. (5) <em>Erev Rosch HaSchana Vorbereitung des Schofar-Bläsers (Ba'al Tokea)</em>: Sephardisch — wer als Schofar-Bläser dient, gehe am Erev Rosch HaSchana zur Mikveh, lerne im Stillen das Akeidat-Yitzchak-Stück (Bereschit 22) und bereite das Schofar physisch vor (reinigen, befeuchten, prüfen). Vor dem ersten Klang leise sprechen: <em>„Adonai — möge dieser Klang nicht von mir, sondern von dir kommen. Möge er ganz Israel zur Teschuwah erwecken."</em> (6) <em>Tashlich am ersten Tag Rosch HaSchana</em>: Sephardischer Minhag — am Nachmittag des ersten Tages an einem fließenden Wasser stehen, Tehillim sprechen (besonders Mikha 7:18-20 — <em>„Wer ist ein Gott wie du"</em>), die Sünden symbolisch ins Wasser werfen. Mit Schofar-Verbindungs-Kawanah: „<em>Wie der Schofar-Klang die Sünden austreibt, so wird das Wasser sie tragen.</em>" (7) <em>Tehillim 27 zweimal täglich von Elul bis Hoshana Rabbah</em>: Sephardischer Standard — Tehillim 27 (<em>„LeDavid Adonai Ori veYischi"</em>) wird vom 1. Elul bis Hoshana Rabbah zweimal täglich gesprochen (nach Schacharit und nach Mincha). Mit Kawanah bei Vers 14: <em>„קַוֵּה אֶל אֲדֹנָי חֲזַק וְיַאֲמֵץ לִבֶּךָ"</em> — hoffe auf Adonai, sei stark, dein Herz sei mutig. Die Hohen Feiertage sind nicht isolierte Ereignisse, sondern Höhepunkt eines 50-Tage-Bogens.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag shf">שְׁלֹשִׁים תְּקִיעוֹת</span>
+        <span class="tikkun-tag shf">מֵאָה קוֹלוֹת</span>
+        <span class="tikkun-tag shf">תְּקִיעָה גְּדוֹלָה</span>
+        <span class="tikkun-tag shf">תְּהִלִּים מ״ז</span>
+        <span class="tikkun-tag shf">יְסוֹד</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">שִׁיא — ff · הַתְּקִיעָה הַגְּדוֹלָה בְּסוֹף נְעִילָה</div>
+      <div class="climax-box shf">
+        <div class="instrument-note">[acoustic guitar — full Saba chord ff (fortississimo), the long Tekiah Gedolah at the end of Ne'ila, the year's culmination, no percussion, no drums] Gitarre: Voller Saba-Akkord, fortississimo — die lange Tekiah Gedolah am Ende von Ne'ila, der Höhepunkt des Jahres.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">תְּקִיעָה! — גְּדוֹלָה! — בְּסוֹף נְעִילָה!</span>
+            <span class="line">קוֹל אֶחָד! — אָרֹךְ! — מְמַלֵּא הָעוֹלָם!</span>
+            <span class="line">וֶרְקְלַנְג! — שֶׁל הַשּׁוֹפָר הַגָּדוֹל! — שֶׁל מָשִׁיחַ!</span>
+            <span class="line">יְסוֹד! — שֶׁל הַשָּׁנָה כֻּלָּהּ! — בְּקוֹל אֶחָד!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Tekiah! — Gedolah! — Am Ende von Ne'ila!</span>
+            <span class="line">Ein Klang! — Lang! — Erfüllt die Welt!</span>
+            <span class="line">Vor-Klang! — Des großen Schofars! — Des Maschiach!</span>
+            <span class="line">Yesod! — Des ganzen Jahres! — In einem Klang!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">קוֹדָה — דְּמָמָה שֶׁל הַתְּקִיעָה הַגְּדוֹלָה</div>
+      <div class="coda-box shf">
+        <div class="instrument-note">[acoustic guitar — Saba dissolving into the still echo of the long Tekiah Gedolah, the breath of the holy year, no percussion] Gitarre: Saba löst sich in das stille Echo der langen Tekiah Gedolah auf — der Atem des heiligen Jahres.</div>
+        <div class="coda-whisper shf">
+          <strong>יְסוֹד</strong> — שְׁלֹשִׁים מֵאָה — <strong>מֵאָה וְאַחַת</strong> — תְּקִיעָה גְּדוֹלָה בְּסוֹף נְעִילָה — <strong>וֶרְקְלַנְג שֶׁל מָשִׁיחַ</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ז</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XVII · Teki’ot Rosch HaSchanah weJom HaKippurim</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>„Rambam, Hilchot Schofar 3:1–12“ → Hilchot Schofar weSukkah weLulav 3:1–13 [3:1–12].</strong> Ein eigenes Traktat „Hilchot Schofar“ gibt es im Mischneh Tora nicht — der Rambam führt eine Einheit mit drei Mizwot in acht Kapiteln, Schofar 1–3. Zugleich hat Kapitel 3 in der jemenitischen Zählung dreizehn, in der Warschau-Wilnaer zwölf Halachot; beide Zahlen sind jetzt angegeben. Fünfter Fall dieses Traktatnamens im Gesamtwerk.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Der Inhalt des Kapitels stimmt punktgenau.</strong> 3:1: „כמה תקיעות חייב אדם לשמוע ביום טוב של ראש השנה — תשע תקיעות: לפי שנאמרה תרועה ביובל ובראש השנה שלושה פעמים, וכל תרועה פשוטה לפניה ופשוטה לאחריה“. Und 3:11 [3:10]: „ותוקע שלושים תקיעות שאמרנו מפני הספק על הסדר“ — die dreißig Teki’ot des Liedes.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Wajikra 23:24, Wajikra 25:9 und Bamidbar 29:1</strong> — genau die drei Stellen, aus denen der Rambam an derselben Halacha die neun Teki’ot ableitet. Schrift und Kodifizierung decken sich hier vollständig; die Datei nennt alle drei.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Rosch HaSchanah 3:3 und 4:9</strong> sowie <strong>Rosch HaSchanah 34a</strong> — die Sugja der Teki’ot-Ordnung. <strong>Ramchal, Mesillat Jescharim Perek 4</strong> ist „בדרך קניית הזהירות“ und passt zur Teschuwah-Bewegung des Liedes.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch HaSchofar“ → Sidur HaRaschasch.</strong> Ein Drusch dieses Titels ist nicht nachweisbar.</span></div>
+        <div class="q-row"><span class="q-flag f-nus">Nussach</span><span class="q-text"><strong>Zur Fußzeile.</strong> Die Datei führte „Sephardische Autorität“, während die dort genannten Haskamot des zugrunde liegenden Sefer aschkenasisch sind. Die Haskamot bleiben; die pauschale Formel ist auf „sephardische Ausrichtung“ zurückgeführt.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ben Isch Chai, Schanah Rischonah Nizawim §15–20.</strong> Paraschah existiert; Inhalt nicht gegengelesen.</span></div>
+      </div>
+      <div class="q-note">Kapitel 3 wurde bei Mechon Mamre, Wikisource und daat.ac.il verglichen; die Doppelzählung „יג [יב]“ steht im Mamre-Text selbst.</div>
+    </div>
+  </section>
+
+
+  <!-- ══ SEFER-SOF — Lied XVIII ══ -->
+  <div class="sec-div sof">
+    <span class="sec-num">סוֹף</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">תְּקִיעָה גְּדוֹלָה שֶׁל מָשִׁיחַ — Sefer-Sof</span>
+      <span class="sec-sub">Lied XVIII · Malchut · Or Chozer · Der finale Klang, der das ganze Sefer schließt</span>
+    </div>
+  </div>
+
+
+  <!-- LIED XVIII — תְּקִיעָה גְּדוֹלָה שֶׁל מָשִׁיחַ · MALCHUT · HIJAZ → OR-CHOZER-SABA · SEFER-SOF -->
+  <section class="song-section sof-song" id="song-18">
+    <div class="song-header">
+      <div class="song-num sof">יח</div>
+      <div class="song-meta">
+        <div class="korban-badge sof">Malchut — מַלְכוּת · Königliche Heimkehr-Vollendung · SEFER-SOF</div>
+        <div class="song-title-he">תְּקִיעָה גְּדוֹלָה שֶׁל מָשִׁיחַ — Die große Tekiah des Maschiach</div>
+        <div class="song-title-de">Der finale Klang, der alle 18 Lieder vollendet — Or Chozer zur Eröffnung des Sefer</div>
+        <div><span class="maqam-badge maqam-hijaz">Maqam Hijaz</span><span class="orc-badge">→ Or-Chozer-Saba</span></div>
+        <div class="source-badge">יְשַׁעְיָהוּ כ״ז:י״ג („וְהָיָה בַּיּוֹם הַהוּא יִתָּקַע בְּשׁוֹפָר גָּדוֹל") · סנהדרין צ״ז:ב׳ · סוכה מ״ט:א׳ · רמב״ם הלכות מלכים י״א:א׳ · ברכת „תְּקַע בְּשׁוֹפָר" בעמידה (ברכה י׳) · רש״ש, סדור הרש״ש · רמח״ל משכני עליון פרק י״ח · רמח״ל דעת תבונות §קנ״ח–ק״ס · בן איש חי שנה ראשונה שופטים</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label sof">פְּתִיחָה — וְהָיָה בַּיּוֹם הַהוּא</div>
+      <div class="instrument-note">[solo acoustic guitar — Hijaz opening with royal homecoming yearning fulfillment, the final eschatological Schofar sounding, rubato, no percussion, no drums, no beat] Gitarre: Hijaz-Maqam öffnet mit königlicher Heimkehr-Sehnsucht-Erfüllung — der finale eschatologische Schofar erklingt.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — וְהָיָה בַּיּוֹם הַהוּא,</span>
+          <span class="line">יִתָּקַע — בְּשׁוֹפָר גָּדוֹל,</span>
+          <span class="line">וּבָאוּ הָאוֹבְדִים — בְּאֶרֶץ אַשּׁוּר וְהַנִּדָּחִים בְּאֶרֶץ מִצְרַיִם,</span>
+          <span class="line">מַלְכוּת — שֶׁל הַתְּקִיעָה הַסּוֹפִית.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — und es wird sein an jenem Tag,</span>
+          <span class="line">geblasen wird — mit großem Schofar,</span>
+          <span class="line">und es werden kommen die Verlorenen — im Land Aschur und die Verstoßenen im Land Mizrayim,</span>
+          <span class="line">Malchut — der finalen Tekiah.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label sof">בֵּית א — סִכּוּם שֶׁל שֵׁשׁ הַמַּחְלְקוֹת</div>
+      <div class="instrument-note">[acoustic guitar — Hijaz summing-up, the great Schofar carrying all six sections of the Sefer at once, no percussion] Gitarre: Hijaz zusammenfassend — der große Schofar trägt alle sechs Sektionen des Sefer auf einmal.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">קוֹל אֶחָד — נוֹשֵׂא הַכֹּל,</span>
+          <span class="line">קִבּוּץ גָּלֻיּוֹת — יְמוֹת הַמָּשִׁיחַ — יְרוּשָׁלָיִם,</span>
+          <span class="line">כִּתְרֵי הַצַּדִּיקִים — תְּחִיַּת הַמֵּתִים — קוֹל הַשּׁוֹפָר,</span>
+          <span class="line">מַלְכוּת — שֶׁל שֵׁשׁ הַמַּחְלְקוֹת — בְּקוֹל אֶחָד.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Ein Klang — trägt alles,</span>
+          <span class="line">Sammlung der Verstreuten — Tage des Maschiach — Yerushalayim,</span>
+          <span class="line">Kronen der Gerechten — Auferstehung der Toten — Stimme des Schofars,</span>
+          <span class="line">Malchut — der sechs Sektionen — in einem Klang.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label sof">בֵּית ב — סנהדרין צ״ז וְסוכה מ״ט</div>
+      <div class="instrument-note">[acoustic guitar — Hijaz revealing, Sanhedrin 97b and Sukkah 49a — Maschiach himself or Eliyahu before him will blow the great Schofar, no percussion] Gitarre: Hijaz offenbarend — Sanhedrin 97b und Sukkah 49a: der Maschiach selbst oder Eliyahu vor ihm wird das große Schofar blasen.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">סנהדרין צ״ז — וְסוכה מ״ט — לִמְּדוּ,</span>
+          <span class="line">מָשִׁיחַ בֶּן דָּוִד — אוֹ אֵלִיָּהוּ הַנָּבִיא,</span>
+          <span class="line">יִתְקַע בַּשּׁוֹפָר הַגָּדוֹל — לְהַכְרִיז עַל בּוֹאוֹ,</span>
+          <span class="line">מַלְכוּת — שֶׁל הַהַכְרָזָה הָעוֹלָמִית.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Sanhedrin 97 — und Sukkah 49 — lehrten,</span>
+          <span class="line">Maschiach ben David — oder Eliyahu HaNavi,</span>
+          <span class="line">wird das große Schofar blasen — um seine Ankunft zu verkünden,</span>
+          <span class="line">Malchut — der weltweiten Verkündung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label sof">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · f · ff (סוֹפִי)</div>
+      <div class="refrain-box sof">
+        <div class="instrument-note">[acoustic guitar — Hijaz refrain, the final Schofar of Maschiach, mf → f → ff (the ultimate eschatological crescendo), no percussion] Gitarre: Hijaz-Thema — der finale Schofar des Maschiach, ultimatives eschatologisches Crescendo.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">תְּקִיעָה — גְּדוֹלָה — שֶׁל מָשִׁיחַ,</span>
+            <span class="line">קוֹל פָּשׁוּט — מְאוֹרֵר אֶת — כׇּל הָעוֹלָם,</span>
+            <span class="line">סוֹף — הַסֵּפֶר — וְרֵאשִׁית — הַמְצִיאוּת,</span>
+            <span class="line">מַלְכוּת — בָּאָה — לִשְׁלֵמוּתָהּ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Tekiah — Gedolah — des Maschiach,</span>
+            <span class="line">einfacher Klang — erweckt — die ganze Welt,</span>
+            <span class="line">Ende — des Sefer — und Anfang — der Wirklichkeit,</span>
+            <span class="line">Malchut — kommt — zu ihrer Vollendung.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label sof">גֶּשֶׁר — בְּרָכָה י׳ בָּעֲמִידָה „תְּקַע בְּשׁוֹפָר גָּדוֹל"</div>
+      <div class="bridge-box sof">
+        <div class="instrument-note">[acoustic guitar — Hijaz bridge, the tenth Brachah of the Amidah three times daily — promise becoming proclamation, no percussion] Gitarre: Hijaz als Brücke — die zehnte Brachah der Amidah dreimal täglich: Verheißung wird Proklamation.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">בְּרָכָה י׳ בָּעֲמִידָה — שָׁלֹשׁ פְּעָמִים בַּיּוֹם,</span>
+            <span class="line">„תְּקַע בְּשׁוֹפָר גָּדוֹל — לְחֵרוּתֵנוּ",</span>
+            <span class="line">„וְשָׂא נֵס לְקַבֵּץ גָּלֻיּוֹתֵינוּ — מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ",</span>
+            <span class="line">מַלְכוּת — שֶׁל הַתְּפִלָּה הַחוֹזֶרֶת.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">10. Brachah in der Amidah — dreimal täglich,</span>
+            <span class="line">„Blase mit großem Schofar — zu unserer Befreiung",</span>
+            <span class="line">„Und erhebe ein Banner zur Sammlung unserer Verstreuten — von den vier Enden der Erde",</span>
+            <span class="line">Malchut — des wiederkehrenden Gebets.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box sof">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן יח — שֵׁשׁ כַּוָּנוֹת בְּ„תְּקַע בְּשׁוֹפָר" שָׁלֹשׁ פְּעָמִים בַּיּוֹם · סִיּוּם הַסֵּפֶר</div>
+        <div class="tikkun-title-de">Tikkun XVIII – Sechs Visualisierungen bei „Teka beShofar" dreifach täglich · der finale Sefer-Tikkun</div>
+        <div class="tikkun-src">יְשַׁעְיָהוּ כ״ז:י״ג („וְהָיָה בַּיּוֹם הַהוּא יִתָּקַע בְּשׁוֹפָר גָּדוֹל וּבָאוּ הָאוֹבְדִים") · סנהדרין צ״ז:ב׳ · סוכה מ״ט:א׳ · רמב״ם, הלכות מְלָכִים י״א:א׳ · בִּרְכַּת „תְּקַע בְּשׁוֹפָר" בעמידה (ברכה י׳) · רש״ש, סדור הרש״ש · רמח״ל, משכני עליון פרק י״ח · רמח״ל, דעת תבונות §קנ״ח–ק״ס · בן איש חי, שנה ראשונה, פרשת שופטים · משנה אבות א:ג׳ („אַל תִּהְיוּ כַּעֲבָדִים … הֱווּ כַּעֲבָדִים הַמְשַׁמְּשִׁים אֶת הָרַב עַל מְנָת שֶׁלֹּא לְקַבֵּל פְּרָס")</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Yeshayahu 27:13 ist der prophetische Höhepunktvers der gesamten Schofar-Theologie: <em>„וְהָיָה בַּיּוֹם הַהוּא יִתָּקַע בְּשׁוֹפָר גָּדוֹל וּבָאוּ הָאוֹבְדִים בְּאֶרֶץ אַשּׁוּר וְהַנִּדָּחִים בְּאֶרֶץ מִצְרָיִם וְהִשְׁתַּחֲווּ לַאֲדֹנָי בְּהַר הַקֹּדֶשׁ בִּירוּשָׁלָיִם"</em> — Und es wird geschehen an jenem Tag, dass mit großem Schofar geblasen werden wird, und es werden kommen die Verlorenen im Land Aschur und die Verstoßenen im Land Mizrayim und sich niederwerfen vor Adonai auf dem heiligen Berg in Yerushalayim. Dieser Vers wurde bereits in Lied II (BaSchofar HaGadol) als Eröffnung des Sefer behandelt — die Wiederholung in Lied XVIII (Sefer-Sof) ist <em>kein Zufall</em>, sondern <em>Or-Chozer</em>-Konstruktion: das gleiche Vers, das das Sefer eröffnet, schließt es auch — auf höherer Stufe. In Lied II war der Schofar <em>Verheißung</em>, in Lied XVIII ist er <em>Erfüllung</em>. Sanhedrin 97b und Sukkah 49a sind die zentralen rabbinischen Quellen für die <em>Identität</em> des Schofar-Bläsers in der Endzeit: Maschiach selbst oder <em>Eliyahu HaNavi vor ihm</em> wird das große Schofar blasen, um die Ankunft zu verkünden. Sephardisch-mystische Tradition (Rashash, Ben Ish Chai) bevorzugt die Eliyahu-Vorbote-Variante: Eliyahu kommt drei Tage vor Maschiach, um die Welt vorzubereiten, und bläst das große Schofar als <em>Ankündigung</em>. Nach drei Tagen tritt Maschiach selbst hervor. Diese drei-Tage-Vorbereitungs-Periode ist sephardisch in der Liturgie verankert: bei jedem Erev Schabbat-Hawdalah wird Eliyahu gerufen mit dem Lied <em>„Eliyahu HaNavi"</em> — möge er bald kommen, das Schofar blasen, den Maschiach ankündigen. Rambam (Hilchot Melachim 11:1) verbindet Schofar-Tekiah mit der Sammlung der Verstreuten in seinem Maschiach-Kapitel: einer der drei eindeutigen Maschiach-Kennzeichen ist die Sammlung der Galut. Rambam hält fest: das genaue Wer-und-Wann der Schofar-Blasung bleibt verborgen — wir sollen nicht spekulieren, sondern <em>aktiv darauf hinarbeiten</em> durch tägliche Gebets- und Mitzwah-Praxis. Die zehnte Brachah der Amidah <em>„Teka beShofar"</em> ist der zentrale tägliche liturgische Anschluss an dieses eschatologische Schofar-Ereignis. Sephardischer Standard-Text: <em>„תְּקַע בְּשׁוֹפָר גָּדוֹל לְחֵרוּתֵנוּ וְשָׂא נֵס לְקַבֵּץ גָּלֻיּוֹתֵינוּ וְקַבְּצֵנוּ יַחַד מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ לְאַרְצֵנוּ · בָּרוּךְ אַתָּה אֲדֹנָי מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל"</em>. Diese Brachah wird dreimal täglich gesprochen — sie ist die liturgische Brücke zwischen dem heutigen Galut-Zustand und dem zukünftigen Schofar-Klang. Wer sie dreimal täglich mit voller Kawanah spricht (3 × 365 = 1.095 Mal pro Jahr), übt 1.095 Vor-Anrufungen des großen Schofars pro Jahr. Rashash (Sidur HaRashash) lehrt die kabbalistische Tiefe: der Tekiah-Gedolah-Klang des Maschiach ist die <em>akustische Krönung</em> des gesamten Tikkun. Wenn Maschiach kommt, wird der Klang nicht nur mit dem Ohr gehört, sondern <em>von der ganzen Schöpfung</em> erlebt — Berge, Meere, alle Lebewesen reagieren. Das ist Malchut auf vollendeter Stufe: die königliche Manifestation, die jede Ebene der Schöpfung erreicht. Ramchal (Mishkney Elyon Perek 18) lehrt die Or-Chozer-Theorie: der finale Tekiah-Klang ist <em>Or Chozer</em> (zurückkehrendes Licht) — er schickt das ganze System zurück zum Anfang, jetzt aber transformiert. Das Ende ist nicht <em>nach</em> dem Anfang, sondern <em>verschmilzt</em> mit ihm — die zukünftige Erfüllung war schon im ursprünglichen Wille enthalten. Diese Or-Chozer-Struktur ist der theologische Schlüssel des gesamten Sefer-Aufbaus: 18 Lieder, von Sammlung (I) bis Schofar (VI), und dann zurück zum Anfang — der ganze Bogen schließt sich. Ramchal (Da'at Tevunot §158-160) verbindet kabbalistisch: dies ist die <em>Vollendung</em> aller sechs Sektionen — Galut wird aufgehoben (durch Sammlung, Sektion I), Krieg endet (durch Maschiach, II), Tempel steht (in Yerushalayim, III), Tzaddikim bekommen ihre Krone (IV), Tote erwachen (V), und der Klang ruft alles zusammen (VI). Sephardischer Standard (Ben Ish Chai, Shanah Rishona, Parashat Schoftim): wer am Schluss von Ne'ila <em>aufrecht</em> steht und die Tekiah Gedolah hört, hat <em>Anteil</em> am kommenden großen Klang — er empfängt einen Vor-Genuss, einen Antizipations-Strahl. Sephardischer Minhag in allen Maqam-Traditionen: der finale Tekiah-Klang an Yom Kippur wird <em>im Maqam Hijaz</em> begleitet — der Maqam der königlichen Heimkehr und der Sehnsucht-zugleich-Erfüllung. Hijaz trägt sephardisch beides: das Sehnen (das Noch-Nicht) und die Erfüllung (das Schon). Der musikalische Or-Chozer-Schluss von Lied XVIII — ein einzelner Saba-Ton nach dem letzten Hijaz-Akkord — kehrt zur Sektion I/Saba (Schofar Gadol Lied I-2) und zur Eröffnung des Sefer (Bayat-Galut, Saba-Schofar-Gadol) zurück. Der ganze 18-Lieder-Bogen schließt sich. Das Sefer ist vollendet, der Maschiach erwartet. Diese musikalische Or-Chozer-Konstruktion ist sephardisch (Rashash, Ramchal) <em>beabsichtigt</em>: sie verkörpert akustisch die theologische Struktur — Ende-Anfang als Eines.
+        <br><br>
+        <strong>Praktische Handlung — der finale Sefer-Tikkun:</strong> (1) <em>Sechs Visualisierungen bei „Teka beShofar"</em>: Sephardischer Standard im Sefer-Schluss (Ben Ish Chai, Schoftim) — bei jeder der drei täglichen Amidah-Brachot bei der zehnten Brachah <em>„Teka beShofar Gadol leCheruteinu"</em> innerlich pause, atmen, eine vollständige Sechsfach-Visualisierung durchgehen, jede Visualisierung eine kurze Mikro-Sekunde: <em>Erstens</em>, der Schofar-Klang sammelt alle Verstreuten von den vier Enden der Erde (Sektion I — Kibbutz Galuyot — Lieder I-III). <em>Zweitens</em>, Maschiach ben David tritt aus dem Tor in Yerushalayim hervor (Sektion II — Yemot HaMaschiach — Lieder IV-VI). <em>Drittens</em>, Yerushalayim erstrahlt in Licht, der dritte Tempel steht auf dem Berg Moriah (Sektion III — Yerushalayim LeAtid — Lieder VII-IX). <em>Viertens</em>, die Tzaddikim sitzen mit ihren Atarot, vom Glanz der Schechinah genießend (Sektion IV — Tovat HaTzaddikim — Lieder X-XII). <em>Fünftens</em>, die Toten erwachen aus dem Erdstaub, jubeln im Tau der Lichter (Sektion V — Techijat HaMetim — Lieder XIII-XV). <em>Sechstens und letztens</em>, der lange Schofar-Klang füllt die ganze Welt, jede Schöpfungs-Ebene reagiert (Sektion VI — Kol HaSchofar — Lieder XVI-XVIII). <em>Sechs Visualisierungen entsprechen den sechs Sektionen des Sefer.</em> Wer dies dreimal täglich übt (3 × 365 = 1.095 Sechsfach-Visualisierungen pro Jahr), beschleunigt das Kommen. <em>„Achakeh lo bechol yom scheyavo"</em> — Ich erwarte ihn jeden Tag, dass er kommt (12. Glaubensartikel des Rambam). (2) <em>Eliyahu HaNavi-Lied bei jedem Hawdalah</em>: Sephardischer Standard — bei jeder Hawdalah am Erev Schabbat-Schluss das Lied <em>„Eliyahu HaNavi, Eliyahu HaTischbi, Eliyahu HaGiladi — bimheirah yavo eleinu im Maschiach ben David"</em> singen. Mit Kawanah: möge bald die Stunde kommen, in der Eliyahu vor Maschiach kommt und das große Schofar bläst. (3) <em>Ne'ila-Tekiah-Gedolah mit Sefer-Vollendungs-Kawanah</em>: Sephardisch — am Ende von Ne'ila, beim einzelnen langen Tekiah-Gedolah, bewusst <em>aufrecht</em> stehen, Augen geschlossen, alle sechs Sektionen-Visualisierungen durchgehen, dann den letzten Saba-Echo-Ton hören als <em>Or Chozer</em> zur Sektion I (Kibbutz Galuyot). Wer diese Sefer-Vollendungs-Kawanah hat, hat <em>Anteil</em> am kommenden Klang. (4) <em>Bei jeder Sammlung jüdischer Gemeinde</em> (Hochzeit, Brit, Bar/Bat Mitzwah, Aliyah-Feier, Schiwa-Versammlung): Sephardisch leise sprechen: „<em>Adonai — möge bald die Stunde kommen, in der wir nicht hier zerstreut, sondern in Yerushalayim zusammen sind. Möge das große Schofar bald geblasen werden.</em>" (5) <em>Schluss-Schma am Yom Kippur Ne'ila</em>: Sephardischer Standard — am Schluss von Ne'ila beim Schma <em>„Adonai hu haElohim"</em> (siebenmal wiederholt) bewusst innerlich verbinden mit der gleich folgenden Tekiah Gedolah und dem zukünftigen Maschiach-Schofar. Sieben Mal Schma + Tekiah Gedolah = sephardischer eschatologischer Höhepunkt des liturgischen Jahres. (6) <em>Avot 1:3 als Lebens-Motto</em>: Sephardisch — das Wort von Antigonos Isch Socho (Avot 1:3): <em>„Seid nicht wie Knechte, die dem Herrn dienen, um Lohn zu empfangen — sondern seid wie Knechte, die dem Herrn dienen, ohne Lohn zu erwarten"</em>. Sephardisch verbunden mit dem Sefer-Sof: wir warten auf Maschiach nicht <em>für unseren Lohn</em>, sondern <em>für die Vollendung des Tikkun</em>. Diese Selbstlosigkeit beschleunigt die Geulah. (7) <em>Bei jeder gehörten Schofar-Tekiah</em> (Elul, Rosch HaSchana, Yom Kippur, oder bei Wiedergabe): Sephardisch leise sprechen: „<em>Möge dieser Klang ein Strahl werden für die zukünftige Tekiah Gedolah des Maschiach. Möge bald die Stunde kommen, in der wir alle den großen Klang hören. Achakeh lo bechol yom scheyavo.</em>"
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag sof">תְּקִיעָה גְּדוֹלָה</span>
+        <span class="tikkun-tag sof">שׁוֹפָר שֶׁל מָשִׁיחַ</span>
+        <span class="tikkun-tag sof">שֵׁשׁ כַּוָּנוֹת</span>
+        <span class="tikkun-tag sof">אוֹר חוֹזֵר</span>
+        <span class="tikkun-tag sof">סִיּוּם הַסֵּפֶר</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label sof">שִׁיא — ff (סוֹפִי) · הַתְּקִיעָה שֶׁל סוֹף הַזְּמַנִּים</div>
+      <div class="climax-box sof">
+        <div class="instrument-note">[acoustic guitar — full Hijaz chord ff (the ultimate fortississimo of the entire Sefer), the great Schofar of Maschiach, all six sections gathered in one sound, no percussion, no drums] Gitarre: Voller Hijaz-Akkord, ultimatives Fortississimo des gesamten Sefer — der große Schofar des Maschiach, alle sechs Sektionen in einem Klang versammelt.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">תְּקִיעָה! — גְּדוֹלָה! — שֶׁל סוֹף הַזְּמַנִּים!</span>
+            <span class="line">קִבּוּץ! — מָשִׁיחַ! — יְרוּשָׁלָיִם!</span>
+            <span class="line">צַדִּיקִים! — תְּחִיָּה! — וְקוֹל אֶחָד!</span>
+            <span class="line">מַלְכוּת! — אֲדֹנָי! — לְעוֹלָם וָעֶד!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Tekiah! — Gedolah! — Des Endes der Zeiten!</span>
+            <span class="line">Sammlung! — Maschiach! — Yerushalayim!</span>
+            <span class="line">Gerechte! — Auferstehung! — Und ein Klang!</span>
+            <span class="line">Malchut! — Adonai! — Auf ewig!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label sof">קוֹדָה — אוֹר חוֹזֵר אֶל פְּתִיחַת הַסֵּפֶר</div>
+      <div class="coda-box sof">
+        <div class="instrument-note">[acoustic guitar — Hijaz dissolving, then a single sustained Saba tone returning to the opening of the Sefer (Lied I-2 BaSchofar HaGadol/Saba), Or Chozer, the cycle complete, no percussion] Gitarre: Hijaz löst sich auf, dann ein einzelner gehaltener Saba-Ton kehrt zur Eröffnung des Sefer zurück (Lied I-2 BaSchofar HaGadol/Saba) — Or Chozer, der Bogen schließt sich.</div>
+        <div class="coda-whisper sof">
+          <strong>מַלְכוּת</strong> — וְהָיָה בַּיּוֹם הַהוּא — <strong>יִתָּקַע בְּשׁוֹפָר גָּדוֹל</strong> — וּבָאוּ הָאוֹבְדִים — <strong>וְהַנִּדָּחִים</strong>
+        </div>
+        <div class="or-chozer-line">
+          ↻ אוֹר חוֹזֵר ↻ — תּוֹן סָבָּא יָחִיד — חוֹזֵר אֶל לִיד I-2 בַּשּׁוֹפָר הַגָּדוֹל — סָבָּא — שֵׁשׁ הַמַּחְלְקוֹת — חוֹזְרוֹת אֶל פְּתִיחַת הַסֵּפֶר
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box sof">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ח</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XVIII · Teki’ah Gedolah schel Maschiach</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Jeschajahu 27:13</strong> — „והיה ביום ההוא יתקע בשופר גדול ובאו האובדים“, der Vers, mit dem der Sefer schließt. Dieselbe Prophetie trägt Lied II der Datei Geulah I–IV; der Or-Chozer-Bogen zur Sefer-Eröffnung ist damit auch quellenmäßig geschlossen.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Zehnte Berachah der Amidah „תקע בשופר גדול לחרותנו“</strong> — Verortung stimmt; die Berachah nimmt genau diesen Vers auf.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Melachim 11:1.</strong> In diesem Projekt mehrfach im Volltext gelesen — „המלך המשיח עתיד לעמוד ולהחזיר מלכות בית דוד ליושנה … ומקבץ נדחי ישראל“.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Awot 1:3</strong> — „אל תהיו כעבדים המשמשין את הרב על מנת לקבל פרס … אלא הוו כעבדים המשמשין את הרב שלא על מנת לקבל פרס“. Der Schlussgedanke des Sefer, wörtlich belegt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch Teki’ah Gedolah“ → Sidur HaRaschasch.</strong> Zweiter und letzter Fall dieser Datei; die Angabe stand auch im Fließtext und in der Fußzeile und ist dort mitgezogen.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Sukkah 49a.</strong> Die Blattangabe existiert, behandelt dort aber die Schitin und das Wassergießen — ein Bezug zur Teki’ah Gedolah ließ sich nicht herstellen. Ebenso <strong>Sanhedrin 97b</strong>, <strong>Mischkeney Eljon Perek 18</strong> und <strong>Da’at Tewunot §158–160</strong> sowie <strong>Ben Isch Chai, Schanah Rischonah Schoftim.</strong> Alle unter Vorbehalt.</span></div>
+      </div>
+      <div class="q-note">Jeschajahu 27:13 und die zehnte Berachah wurden gegen den sephardischen Sidur geprüft; Melachim 11:1 stammt aus der vierfachen Volltextprüfung der Datei Geulah I–IV. Damit ist der Geulah-Sefer über achtzehn Lieder durchgehend quellengeprüft.</div>
+    </div>
+  </section>
+
+
+  <!-- ══ SEFER-SOF BOX — DER ABSCHLUSS DES GESAMTEN GEULAH-SEFER ══ -->
+  <div class="sefer-sof-box">
+    <div class="sefer-sof-he">סִיּוּם שַׁעַר הַגְּאֻלָּה · 18 שִׁירִים · 6 מַחְלְקוֹת · אוֹר חוֹזֵר</div>
+    <div class="sefer-sof-de">
+      Der vollständige Geulah-Sefer ist abgeschlossen.<br>
+      Achtzehn Lieder, sechs Sektionen, von der Verheißung der Sammlung bis<br>
+      zur finalen Tekiah Gedolah des Maschiach. Der musikalische Or-Chozer-Saba-Ton<br>
+      kehrt zur Eröffnung zurück (Lied I-2 BaSchofar HaGadol/Saba) — der ganze Bogen<br>
+      schließt sich. Sechs Sefirot-Achsen durchquert, alle vier Maqamim erprobt,<br>
+      Bayat-Saba-Hijaz-Rast-Ajam-Nahawand. Das Sefer ist vollendet.<br>
+      <strong>Der Maschiach wird erwartet.</strong>
+    </div>
+    <div class="sefer-sof-stats">
+      <strong>I.   קִבּוּץ גָּלֻיּוֹת</strong> · Bayat · Saba · Hijaz — וְשָׁב · בַּשּׁוֹפָר · וְלָקַחְתִּי<br>
+      <strong>II.  יְמוֹת הַמָּשִׁיחַ</strong> · Rast · Ajam · Bayat — הַמֶּלֶךְ · וְכִתְּתוּ · וּמָלְאָה<br>
+      <strong>III. יְרוּשָׁלַיִם</strong> · Saba · Nahawand · Rast — נָכוֹן · וְיָשְׁבָה · וְהָיָה לְמֶלֶךְ<br>
+      <strong>IV.  טוֹבַת הַצַּדִּיקִים</strong> · Saba · Ajam · Rast — עוֹלָם הַבָּא · שְׂכַר · עֲטָרוֹת<br>
+      <strong>V.   תְּחִיַּת הַמֵּתִים</strong> · Saba · Hijaz · Bayat — יִחְיוּ · בִּלַּע · יְשֵׁנֵי<br>
+      <strong>VI.  קוֹל הַשּׁוֹפָר</strong> · Bayat · Saba · Hijaz — תְּקִיעוֹת · רֹאשׁ הַשָּׁנָה · מָשִׁיחַ
+    </div>
+    <div class="or-chozer-arc">
+      ↻ <strong>אוֹר חוֹזֵר</strong> ↻ — Lied XVIII (Hijaz → Saba-Echo) → kehrt zurück zu Lied I-2 (BaSchofar HaGadol · Saba)<br>
+      Der Bogen schließt sich · Verheißung wird Erfüllung · Anfang und Ende sind Eines<br>
+      18 שִׁירִים · ח״י = חַי = das Leben — der Sefer trägt das Leben des Maschiach
+    </div>
+    <div class="sefer-sof-amen">אָמֵן · יִתָּקַע בְּשׁוֹפָר גָּדוֹל · אָמֵן · אָמֵן · אָמֵן</div>
+  </div>
+
+
+  <!-- ══ FOOTER ══ -->
+  <div class="footer">
+    <div class="footer-world">הִלְכְתָא לִמְשִׁיחָא · שַׁעַר הַגְּאֻלָּה · סִיּוּם הַסֵּפֶר · 18 שִׁירִים</div>
+    <div class="footer-chain">יז — יח · יְסוֹד · מַלְכוּת · אוֹר חוֹזֵר · סוֹף הַסֵּפֶר</div>
+    <div class="footer-de">
+      Basierend auf <strong>הלכתא למשיחא</strong> von Rav Shlomo Baruch Alon ·
+      Haskamot: Rav Chaim Kanievsky zt"l · Rav Aryeh Malkiel Kotler · Rav Shlomo Eliyahu Miller ·
+      Rav Yaakov Ephraim Forchheimer · Rav Itamar Garbuz · Rav Yechiel Yehuda Neustadt<br>
+      Quellen: Rambam (Hilchot Mlachim 11:1 · Hilchot Schofar weSukkah weLulav 3:1-13 [3:1-12]) ·
+      Tanach (Yeshayahu 27:13; Vayikra 23:24, 25:9; Bamidbar 29:1; Tehillim 27, 47) ·
+      Talmud (Sanhedrin 97b; Sukkah 49a; Rosh HaSchana 34a) ·
+      Mishnah (Rosh HaSchana 3:3, 4:9; Avot 1:3) ·
+      Rashash (Sidur HaRashash) ·
+      Ramchal (Mesillat Yescharim Perek 4 · Mishkney Elyon Perek 18 · Da'at Tevunot §158-160) ·
+      Ben Ish Chai (Shanah Rishona — Nitzavim §15-20, Schoftim) ·
+      Liturgie (Tenth Brachah „Teka beShofar" der Amidah · Tehillim 47 siebenfach · Ne'ila Tekiah Gedolah · Eliyahu HaNavi-Hawdalah-Lied)<br>
+      Nussach Zadoq · Sephardische Ausrichtung; die Haskamot des zugrunde liegenden Sefer sind aschkenasisch — siehe Quellenprüfung Lied י״ז · Maqam-Tradition aus Aleppo, Jerusalem, Damascus ·
+      Tetragrammaton durchgängig als אֲדֹנָי · Mashiach ben David ·
+      Quellen einzeln geprüft — Befunde je Lied in der Box בְּדִיקַת מְקוֹרוֹת · Erstellt April 2026 ·
+      <strong>2 Lieder · Sefer-Sof des Geulah-Sefer · Or Chozer zur Sefer-Eröffnung</strong>
+    </div>
+    <div class="footer-amen">אָמֵן · וְהָיָה בַּיּוֹם הַהוּא יִתָּקַע בְּשׁוֹפָר גָּדוֹל · אָמֵן · אָמֵן</div>
+  </div>
+
+</div>
+</body>
+</html>

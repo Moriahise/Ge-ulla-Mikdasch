@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="he-IL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>קִינוֹת עַל הָרַבָּנִים · Klagelieder über die Rabbiner · Zweite Sammlung</title>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#060606; --deep:#0A0A0A; --layer:#101010; --card:#0C0C0C;
+      --parchment:#f2e8d0; --parch-dim:#c8b898;
+      --ivory:#f0e0c8; --ivory-dim:#a89060;
+      --silver:#c8b8a0; --silver-dim:#8a7050;
+      --text:#988868;
+      /* EICHAH — Tief-Asche-Rot der Trauer */
+      --eich:#8C3838; --eich-lt:#B86060; --eich-dim:#5C2018;
+      --eich-bg:rgba(140,56,56,.08); --eich-bdr:rgba(140,56,56,.36); --eich-glow:rgba(184,96,96,.22);
+      /* ASCHE-GOLD */
+      --ash:#806838; --ash-lt:#B89058; --ash-dim:#503818;
+      --ash-bg:rgba(128,104,56,.08); --ash-bdr:rgba(128,104,56,.36); --ash-glow:rgba(184,144,88,.20);
+    }
+    *,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--bg); color:var(--silver); font-family:'EB Garamond',serif; overflow-x:hidden; line-height:1.85; padding:0; }
+    body::before { content:''; position:fixed; inset:0; pointer-events:none; z-index:0;
+      background: radial-gradient(ellipse at 18% 12%, rgba(140,56,56,.14) 0%, transparent 48%),
+                  radial-gradient(ellipse at 82% 28%, rgba(128,104,56,.10) 0%, transparent 45%),
+                  radial-gradient(ellipse at 12% 68%, rgba(140,56,56,.10) 0%, transparent 45%),
+                  radial-gradient(ellipse at 88% 82%, rgba(184,96,96,.09) 0%, transparent 42%),
+                  radial-gradient(ellipse at 50% 50%, rgba(8,4,4,.86) 0%, transparent 70%); }
+    body::after { content:''; position:fixed; inset:0; pointer-events:none; z-index:0;
+      background-image:
+        radial-gradient(1px 1px at 8% 10%, rgba(184,144,88,.22) 0%, transparent 100%),
+        radial-gradient(1px 1px at 48% 5%, rgba(184,96,96,.20) 0%, transparent 100%),
+        radial-gradient(1px 1px at 82% 16%, rgba(168,128,80,.24) 0%, transparent 100%),
+        radial-gradient(1px 1px at 25% 42%, rgba(168,80,80,.18) 0%, transparent 100%),
+        radial-gradient(1px 1px at 68% 58%, rgba(184,96,96,.20) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 12% 75%, rgba(168,128,80,.24) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 78%, rgba(184,96,96,.18) 0%, transparent 100%),
+        radial-gradient(1px 1px at 35% 88%, rgba(184,144,88,.20) 0%, transparent 100%); }
+    /* ── NAV ── */
+    .nav { position:sticky; top:0; z-index:200; background:rgba(6,6,6,.92);
+      backdrop-filter:blur(20px); border-bottom:1px solid var(--ash-bdr);
+      display:flex; align-items:stretch; overflow-x:auto; scrollbar-width:none; }
+    .nav::-webkit-scrollbar { display:none; }
+    .nav-brand { font-family:'Frank Ruhl Libre', serif; font-weight:900;
+      padding:12px 22px; border-right:1px solid rgba(128,104,56,.24); white-space:nowrap;
+      flex-shrink:0; display:flex; flex-direction:column; align-items:flex-end; gap:1px; }
+    .nav-brand-main { font-size:.95em; color:var(--ash-lt); letter-spacing:.05em;
+      direction:rtl; line-height:1.3; }
+    .nav-brand-sub { font-family:'Cormorant Garamond', serif; font-style:italic;
+      font-size:.50em; color:#807060; font-weight:300; letter-spacing:.14em; direction:ltr; }
+    .nav-link { font-family:'Frank Ruhl Libre', serif; font-size:.78em; font-weight:700;
+      color:rgba(184,144,88,.58); text-decoration:none; padding:0 11px; white-space:nowrap;
+      border-bottom:2px solid transparent; transition:color .2s, border-color .2s;
+      display:flex; align-items:center; gap:5px; direction:rtl; flex-shrink:0; }
+    .nav-link:hover { color:var(--ash-lt); border-bottom-color:var(--ash); }
+    .nav-num { font-family:'Cormorant Garamond', serif; font-style:italic;
+      font-size:.8em; opacity:.45; direction:ltr; }
+
+    .wrap { max-width:1080px; margin:0 auto; position:relative; z-index:1; padding:40px 20px 80px; }
+
+    /* PAGE HEADER */
+    .page-header { text-align:center; margin-bottom:80px; padding-bottom:40px; border-bottom:1px solid var(--eich-bdr); position:relative; }
+    .page-header::after { content:'✦ ✡ ✦'; position:absolute; bottom:-14px; left:50%; transform:translateX(-50%); background:var(--bg); padding:0 20px; color:var(--eich); font-size:.62em; letter-spacing:.55em; }
+    .eyebrow { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.78em; color:var(--eich-lt); letter-spacing:.28em; text-transform:uppercase; margin-bottom:18px; opacity:.85; }
+    .sefer-letter { font-family:'Frank Ruhl Libre',serif; font-size:1.40em; color:var(--eich); font-weight:900; display:inline-block; margin-bottom:6px; text-shadow:0 0 30px var(--eich-glow); letter-spacing:.04em; }
+    .page-title-he { font-family:'Frank Ruhl Libre',serif; font-size:3.0em; font-weight:900; color:var(--ivory); direction:rtl; letter-spacing:.05em; text-shadow:0 0 80px var(--ash-glow), 0 0 140px var(--eich-glow); margin-bottom:8px; line-height:1.20; }
+    .page-subtitle-he { font-family:'Frank Ruhl Libre',serif; font-size:1.16em; color:var(--ash-lt); direction:rtl; margin-bottom:10px; letter-spacing:.06em; }
+    .page-title-de { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.14em; color:var(--silver-dim); margin-bottom:22px; }
+    .page-desc { font-size:1.0em; color:var(--text); max-width:780px; margin:0 auto; line-height:1.95; }
+    .page-desc strong { color:var(--ivory-dim); }
+    .page-desc em { color:var(--ash-lt); font-style:italic; }
+
+    /* LIED SECTION */
+    .lied-section { margin-bottom:90px; padding-bottom:70px; border-bottom:1px dashed var(--eich-bdr); scroll-margin-top:62px; }
+    .lied-header { display:flex; flex-wrap:wrap; align-items:flex-start; gap:20px; margin-bottom:40px; padding:28px 28px; background:var(--layer); border:1px solid var(--ash-bdr); border-radius:10px; }
+    .lied-num { font-family:'Frank Ruhl Libre',serif; font-size:2.6em; font-weight:900; direction:rtl; padding-right:14px; color:var(--ash-lt); }
+    .lied-meta { flex:1; display:flex; flex-direction:column; gap:8px; }
+    .mood-badge { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.82em; letter-spacing:.08em; color:var(--ash-lt); }
+    .maqam-badge { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.78em; letter-spacing:.08em; display:inline-block; padding:3px 12px; border-radius:4px; color:#1a0e0e; font-weight:600; }
+    .lied-5 .maqam-badge { background:#A04848; }
+    .lied-6 .maqam-badge { background:#A07050; }
+    .lied-7 .maqam-badge { background:#8C5050; }
+    .lied-8 .maqam-badge { background:#6C3030; color:#f0e0c8; }
+    .lied-title-he { font-family:'Frank Ruhl Libre',serif; font-size:1.85em; font-weight:700; color:var(--ivory); direction:rtl; letter-spacing:.04em; }
+    .lied-title-de { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.04em; color:var(--silver); }
+
+    /* INSTRUMENT NOTE */
+    .instrument-note { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.86em; color:var(--text); margin-bottom:30px; padding:14px 18px; background:rgba(128,104,56,.05); border-left:2px solid var(--ash-dim); }
+
+    /* VERSE BLOCK */
+    .verse-block { margin-bottom:36px; padding:24px 26px; background:rgba(10,8,8,.55); border-left:3px solid var(--eich-bdr); border-radius:0 6px 6px 0; transition:border-color .25s; }
+    .verse-block:hover { border-left-color:var(--ash-lt); }
+    .verse-num { font-family:'Frank Ruhl Libre',serif; font-size:1.05em; color:var(--eich-lt); direction:rtl; margin-bottom:14px; letter-spacing:.06em; opacity:.85; }
+    .verse-block-content { display:flex; gap:44px; flex-wrap:wrap; }
+    .verse-he, .verse-de { flex:1; min-width:280px; display:flex; flex-direction:column; gap:6px; }
+    .verse-he { font-family:'Frank Ruhl Libre',serif; font-size:1.18em; color:var(--ivory); direction:rtl; line-height:2.10; letter-spacing:.02em; }
+    .verse-de { font-family:'Cormorant Garamond',serif; font-size:1.0em; color:var(--silver); line-height:1.92; font-style:italic; }
+
+    /* TIKKUN BOX */
+    /* ── QUELLENPRUEFUNG ── */
+    .quellen-box { background:rgba(10,8,8,.55); border:1px solid var(--ash-bdr);
+      border-left:3px solid var(--ash); padding:24px 26px; margin-top:26px; }
+    .quellen-title-he { font-family:'Frank Ruhl Libre',serif; font-size:1.08em;
+      color:var(--ivory); direction:rtl; font-weight:700; }
+    .quellen-title-de { font-family:'Cormorant Garamond',serif; font-size:.95em;
+      font-style:italic; color:var(--silver); margin-bottom:15px; }
+    .q-row { display:flex; gap:13px; align-items:baseline; padding:8px 0;
+      border-bottom:1px dotted rgba(128,104,56,.20); }
+    .q-row:last-child { border-bottom:none; }
+    .q-flag { font-family:'Cormorant Garamond',serif; font-style:italic;
+      font-size:.66em; letter-spacing:.10em; text-transform:uppercase; padding:2px 8px;
+      border-radius:3px; white-space:nowrap; flex-shrink:0; min-width:72px; text-align:center; }
+    .f-ok   { background:rgba(128,104,56,.14); color:var(--ash-lt); }
+    .f-warn { background:rgba(200,168,96,.14); color:#C8A860; }
+    .f-corr { background:rgba(200,80,80,.16); color:#D07070; }
+    .q-text { font-family:'Cormorant Garamond',serif; font-size:.90em;
+      color:var(--text); line-height:1.78; }
+    .q-text strong { color:var(--ivory); font-weight:600; }
+    .q-text em { color:var(--ash-lt); font-style:italic; unicode-bidi:isolate; }
+    .q-note { font-family:'Cormorant Garamond',serif; font-style:italic;
+      font-size:.82em; color:var(--ivory-dim); margin-top:15px; padding-top:12px;
+      border-top:1px solid rgba(128,104,56,.18); line-height:1.72; }
+
+    .tikkun-box { background:rgba(128,104,56,.07); border:1px solid rgba(128,104,56,.32); padding:30px; margin-top:40px; border-radius:6px; }
+    .tikkun-header { display:flex; flex-direction:column; gap:6px; margin-bottom:20px; padding-bottom:14px; border-bottom:1px solid rgba(128,104,56,.22); }
+    .tikkun-title-he { font-family:'Frank Ruhl Libre',serif; font-size:1.30em; color:var(--ivory); direction:rtl; font-weight:700; letter-spacing:.04em; }
+    .tikkun-title-de { font-family:'Cormorant Garamond',serif; font-size:1.0em; font-style:italic; color:var(--silver); }
+    .tikkun-body { font-family:'Cormorant Garamond',serif; font-size:1.00em; color:var(--text); line-height:1.95; }
+    .tikkun-body strong { color:var(--ivory); }
+    .tikkun-body em { color:var(--ash-lt); font-style:italic; }
+    .tikkun-formula { display:block; margin:18px 0 6px 0; padding:14px 18px; background:rgba(10,8,8,.45); border-left:3px solid var(--ash); direction:rtl; font-family:'Frank Ruhl Libre',serif; font-size:1.15em; color:var(--ivory); line-height:1.95; }
+    .tikkun-formula-de { display:block; margin-top:8px; font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.94em; color:var(--silver-dim); direction:ltr; padding-left:14px; }
+
+    /* FOOTER */
+    .footer { margin-top:80px; padding-top:50px; border-top:1px solid var(--eich-bdr); text-align:center; }
+    .footer-he { font-family:'Frank Ruhl Libre',serif; font-size:1.40em; font-weight:700; color:var(--ash-lt); direction:rtl; margin-bottom:18px; text-shadow:0 0 30px var(--ash-glow); letter-spacing:.06em; }
+    .footer-chain { font-family:'Frank Ruhl Libre',serif; font-size:1.0em; color:var(--silver); direction:rtl; margin-bottom:22px; letter-spacing:.09em; }
+    .footer-de { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.92em; color:var(--text); line-height:2.0; max-width:780px; margin:0 auto 24px; }
+    .footer-de strong { color:var(--ivory-dim); font-style:normal; }
+    .footer-amen { font-family:'Frank Ruhl Libre',serif; font-size:1.30em; color:var(--ash-lt); direction:rtl; margin-top:24px; letter-spacing:.14em; text-shadow:0 0 30px var(--ash-glow); }
+
+    @media (max-width:720px) {
+      .nav-brand { padding:10px 14px; }
+      .nav-brand-sub { display:none; }
+      .nav-link { font-size:.72em; padding:0 9px; }
+      .page-title-he { font-size:2.1em; }
+      .lied-num { font-size:2.2em; }
+      .verse-block-content { flex-direction:column; gap:18px; }
+      .footer-he { font-size:1.10em; }
+    }
+  </style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">קִינוֹת עַל הָרַבָּנִים</span>
+    <span class="nav-brand-sub">Kovetz Scheni &middot; Vier Kinot &middot; Akustische Gitarre &middot; Sephardischer Ritus</span>
+  </div>
+  <a class="nav-link" href="#song-1"><span class="nav-num">ה</span>שִׁיר הָרוֹעִים הָרָעִים</a>
+  <a class="nav-link" href="#song-2"><span class="nav-num">ו</span>שִׁיר כְּבוֹד הַשָּׁוְא</a>
+  <a class="nav-link" href="#song-3"><span class="nav-num">ז</span>שִׁיר הַשּׁוֹמְרִים הַסּוֹמִים</a>
+  <a class="nav-link" href="#song-4"><span class="nav-num">ח</span>שִׁיר אֵיכָה עַל בָּתֵּי הַדִּין</a>
+</nav>
+<div class="wrap">
+
+  <header class="page-header">
+    <div class="eyebrow">Liturgische Klage-Tradition · Eichah-Stil · Bittgebete an HaBoré</div>
+    <div class="sefer-letter">ב</div>
+    <div class="page-title-he">קִינוֹת עַל הָרַבָּנִים</div>
+    <div class="page-subtitle-he">קֹבֶץ שֵׁנִי · אַרְבָּעָה קִינוֹת · מַעֲשֵׂי תִּקּוּן</div>
+    <div class="page-title-de">Klagelieder über die Rabbiner — Zweite Sammlung · Vier Kinot · Mit Tikkun-Handlungen</div>
+    <div class="page-desc">
+      Diese zweite Sammlung enthält <strong>vier Klagelieder</strong> im Geist der Kinot der
+      Tradition — der Tehillim Davids in seiner Verfolgung, der Klage des Yirmiyahu über die
+      schlechten Hirten, der Eichah über die gefallene Heiligkeit. Sie sind <em>an HaBoré
+      gerichtet</em>, in vollem Vertrauen darauf, dass Er allein der Richter über jeden Hirten
+      ist, der seine Herde verlassen hat. Die vier Kinot folgen vier Themen: die schlechten
+      Hirten, die Ehre des Scheins, die blinden Wächter, und die Eichah über die Gerichte. Jede
+      Kina umfasst acht Verse und schließt mit einer <em>Tikkun-Handlung</em>. Das Tetragramm
+      steht durchgängig als <em>אֲדֹנָי</em>. Genannt wird allein <em>Maschiach ben David</em>.
+      Die in den Versen aufgerufenen Schrift- und Talmudstellen sind je Kina in einer eigenen
+      <em>Quellenprüfungs-Box</em> am Ende der Sektion einzeln belegt.
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <!-- ⑤ שִׁיר הָרוֹעִים הָרָעִים — KINA 1: DIE BÖSEN HIRTEN -->
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <section class="lied-section lied-5" id="song-1">
+
+    <div class="lied-header">
+      <div class="lied-num">ה׳</div>
+      <div class="lied-meta">
+        <div class="mood-badge">Fünftes Lied · Erste Kina · Klage über die Hirten, die sich selbst weiden</div>
+        <div class="lied-title-he">שִׁיר הָרוֹעִים הָרָעִים</div>
+        <div class="lied-title-de">Klage über die bösen Hirten — die sich selbst weiden und die Herde im Stich lassen, wie Yechezkel über sie sprach</div>
+        <div><span class="maqam-badge">Maqam Hijaz · Kina · ~54 BPM rubato</span></div>
+      </div>
+    </div>
+
+    <div class="instrument-note">
+      [no percussion] [no drums] [no choir] [acoustic guitar — Hijaz dirge fingerpicking, deep sorrowful descents with augmented second, the wailing of a shepherd-less flock, no percussion]
+      Gitarre: Hijaz im Trauer-Fingerpicking — tief absteigende Linien mit übermäßiger Sekunde,
+      die Klage einer Herde ohne Hirten.
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק א׳ · Erster Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, הָרוֹעִים אֲשֶׁר רוֹעִים אֶת־עַצְמָם וְלֹא אֶת־הַצֹּאן, הִשְׁמִינוּ עַל־חֵלֶב הַטֶּלֶה, וְלֹא־הִשְׁקוּהוּ מָיִם.
+        </div>
+        <div class="verse-de">
+          Adonai, die Hirten, die sich selbst weiden und nicht die Schafe — sie haben sich mit dem Fett des Lammes gemästet, und gaben ihm nicht Wasser zu trinken.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ב׳ · Zweiter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֶת־הַנֶּחֱלָה לֹא חִבְּשׁוּ, וְאֶת־הַשְּׁבוּרָה לֹא רִפְּאוּ, וְאֶת־הָאֹבֶדֶת לֹא בִקְּשׁוּ. אֲדֹנָי, פְּקֹד עַל־הָרוֹעִים, וְהוֹצֵא אֶת־צֹאנְךָ מִיָּדָם.
+        </div>
+        <div class="verse-de">
+          Die Verwundete haben sie nicht verbunden, die Zerschlagene nicht geheilt, die Verlorene nicht gesucht. Adonai, suche heim die Hirten, und führe Deine Schafe heraus aus ihrer Hand.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ג׳ · Dritter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          לִמְּדוּ תּוֹרָה בִּמְחִיר, וְשָׁפְטוּ דִּין בְּשֹׁחַד, וְהֶעֱמִידוּ עַצְמָם עַל־כִּסְאוֹת אֲשֶׁר־לֹא־נָתַתָּ לָהֶם. אֲדֹנָי, הוֹצֵא אֶת־תּוֹרָתְךָ מִתַּחַת יָדָם.
+        </div>
+        <div class="verse-de">
+          Sie lehrten Tora um Lohn, und richteten Recht für Bestechung, und stellten sich auf Throne, die Du ihnen nicht gegeben hast. Adonai, hole Deine Tora heraus unter ihrer Hand.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ד׳ · Vierter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          לְבוּשׁ צֶמֶר עֲלֵיהֶם וּזְאֵב בְּקִרְבָּם, בָּלְעוּ אֶת־עַמְּךָ וְאֶת־דַּם הַתָּם לֹא חָמְלוּ. אֲדֹנָי, גַּלֵּה אֶת־פְּנֵיהֶם וְהָקֵם רוֹעִים אֲחֵרִים.
+        </div>
+        <div class="verse-de">
+          Wollkleid trugen sie und ein Wolf war in ihrer Mitte — sie verschlangen Dein Volk, und schonten das Blut der Reinen nicht. Adonai, decke ihr Angesicht auf, und richte andere Hirten auf.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ה׳ · Fünfter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אָמְרוּ שָׁלוֹם שָׁלוֹם וְאֵין שָׁלוֹם, וְהִשְׁתִּיקוּ אֶת־הַזּוֹעֲקִים. אֲדֹנָי, הָרֵם אֶת־מַסְוֵה הַשֶּׁקֶר, וְהָאֵר אֶת־הָאֱמֶת.
+        </div>
+        <div class="verse-de">
+          Sie sprachen »Frieden, Frieden« — und es war kein Frieden, und sie brachten die Schreienden zum Schweigen. Adonai, hebe den Schleier der Lüge, und erleuchte die Wahrheit.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ו׳ · Sechster Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          צַעֲקַת הַדַּל עָלְתָה לִפְנֵיהֶם וַיִּסְגְּרוּ אָזְנֵיהֶם, וְאַתָּה אֲדֹנָי שׁוֹמֵעַ. רְאֵה אֶת־הַדִּמְעָה, וּשְׁפֹט בֵּין רוֹעֶה לְצֹאנוֹ.
+        </div>
+        <div class="verse-de">
+          Das Schreien des Armen kam vor sie, und sie verschlossen ihre Ohren — Du aber, Adonai, hörst es. Sieh die Träne, und richte zwischen Hirten und seiner Herde.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ז׳ · Siebter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, יוֹם יָבוֹא אֲשֶׁר־בּוֹ יֵדְעוּ הָרוֹעִים מִי הוּא הָרוֹעֶה הַגָּדוֹל, וְאֶת־מִי הֵם נֶחְפְּרוּ. הַזְכִּירֵם, וְאַל־תַּזְכֵּר־לָנוּ עֲוֹן רִאשׁוֹנִים.
+        </div>
+        <div class="verse-de">
+          Adonai, ein Tag wird kommen, an dem die Hirten erkennen werden, wer der Große Hirte ist, und vor wem sie zuschanden geworden sind. Erinnere sie — und gedenke uns nicht die Schuld der Früheren.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ח׳ · Achter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, אַתָּה רוֹעֶה אֱמֶת — אַתָּה תְּחַבֵּשׁ אֶת־הַנִּשְׁבָּר, אַתָּה תְּקַבֵּץ אֶת־הַנִּדָּחִים. הָקֵם לָנוּ רוֹעֶה אֶחָד — מָשִׁיחַ בֶּן־דָּוִד.
+        </div>
+        <div class="verse-de">
+          Adonai, Du bist der wahre Hirte — Du verbindest den Zerbrochenen, Du sammelst die Verstoßenen. Richte uns einen Hirten auf — Maschiach ben David.
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">תִּקּוּן הַקִּינָה הָרִאשׁוֹנָה</div>
+        <div class="tikkun-title-de">Tikkun-Handlung zum Fünften Lied</div>
+      </div>
+      <div class="tikkun-body">
+        Nimm ein <strong>einfaches Glas Wasser</strong> und fülle es halb. Halte es einen Moment
+        in beiden Händen. Trinke langsam, in <em>drei Schlucken</em> — der erste für die
+        Verwundeten, der zweite für die Verlorenen, der dritte für die noch nicht Gerufenen.
+        Sprich nach dem letzten Schluck:
+        <span class="tikkun-formula">אֲדֹנָי רוֹעִי לֹא אֶחְסָר.
+          <span class="tikkun-formula-de">Adonai ist mein Hirte, mir wird nichts mangeln.</span>
+        </span>
+        Stelle das Glas leer auf den Tisch — als Zeichen, dass kein Hirte aus Fleisch Dich
+        wirklich trinken lässt; nur der Schöpfer ist die Quelle.
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ה׳</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied V · Schir HaRo'im HaRa'im</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Jechezkel 34:2–4, 10, 16, 23.</strong> Der Untertitel „wie Jechezkel über sie sprach" trifft zu und ist im Volltext nachgelesen: <em>הוֹי רֹעֵי יִשְׂרָאֵל אֲשֶׁר הָיוּ רֹעִים אוֹתָם, הֲלוֹא הַצֹּאן יִרְעוּ הָרֹעִים</em> (34:2); <em>אֶת־הַחֵלֶב תֹּאכֵלוּ</em> (34:3); <em>וְהִצַּלְתִּי צֹאנִי מִפִּיהֶם</em> (34:10); <em>אֶת־הָאֹבֶדֶת אֲבַקֵּשׁ … וְלַנִּשְׁבֶּרֶת אֶחֱבֹשׁ</em> (34:16). Vers 8 des Liedes steht auf 34:23: <em>וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד … אֵת עַבְדִּי דָוִיד</em>.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span>
+          <span class="q-text"><strong>Jechezkel 34:4 — Verb-Objekt-Zuordnung in Vers 2.</strong> Das Lied paart <em>נֶחֱלָה</em> mit <em>לֹא חִבְּשׁוּ</em> und <em>שְׁבוּרָה</em> mit <em>לֹא רִפְּאוּ</em>. Der Vers paart umgekehrt: <em>אֶת־הַנַּחְלוֹת לֹא חִזַּקְתֶּם וְאֶת־הַחוֹלָה לֹא־רִפֵּאתֶם וְלַנִּשְׁבֶּרֶת לֹא חֲבַשְׁתֶּם</em>. Dichterische Überkreuzung, kein Sachfehler — aber nicht der Wortlaut der Stelle.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span>
+          <span class="q-text"><strong>Jechezkel 34:17 · 34:20 · 34:22 — „richte zwischen Hirten und seiner Herde" (Vers 6).</strong> Der Prophet richtet <em>בֵּין שֶׂה לָשֶׂה</em> bzw. <em>בֵּין שֶׂה בְרִיָּה וּבֵין שֶׂה רָזָה</em> — zwischen Schaf und Schaf. Das Gericht über die Hirten steht in 34:10 (<em>וְדָרַשְׁתִּי אֶת־צֹאנִי מִיָּדָם</em>). Die belegte Stelle für die Zeile ist also 34:10, nicht 34:17.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Jirmejahu 6:14, Parallele 8:11.</strong> Vers 5 zitiert wörtlich: <em>לֵאמֹר שָׁלוֹם שָׁלוֹם וְאֵין שָׁלוֹם</em>. Deckt zugleich die Fußzeilen-Angabe „Jirmijahu über die schlechten Hirten"; deren eigentliche Stelle ist Jirmejahu 23:1: <em>הוֹי רֹעִים מְאַבְּדִים וּמְפִצִים אֶת־צֹאן מַרְעִיתִי</em> — geprüft und in die Fußzeile eingesetzt.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Micha 3:11.</strong> Vers 3 („Tora um Lohn, Recht für Bestechung") steht wörtlich auf <em>רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ</em>.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Tehillim 23:1.</strong> Die Tikkun-Formel ist der Vers, mit dem Tetragramm nach der Regel dieser Sammlung als <em>אֲדֹנָי</em> gesetzt: <em>… רֹעִי לֹא אֶחְסָר</em>.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span>
+          <span class="q-text"><strong>Fußzeile: „Tora-Text 1:1 unverändert, mit Tetragrammaton-Konvertierung" → „freie Piyut-Komposition … kein fortlaufender Tora-Text".</strong> Die Sammlung enthält keinen durchlaufenden Tora-Text, sondern Prophetenzitate, Anspielungen und freie Verse. Die Aussage über das Tetragramm bleibt und trifft zu.</span></div>
+      </div>
+      <div class="q-note">Geprüft gegen Mechon Mamre (Jechezkel 34 im Ktiv-Malé- und Masora-Text), gegen he.wikisource (Jirmejahu 6 und 23, Micha 3, Tehillim 23) und gegen Mikraot Gedolot HaKeter (Jechezkel 34:4 mit Raschi, Radak und Ibn Ganach). Die Fußzeilen-Korrektur zur Pauschalformel betrifft die ganze Sammlung, nicht nur diese Kina.</div>
+    </div>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <!-- ⑥ שִׁיר כְּבוֹד הַשָּׁוְא — KINA 2: DIE EHRE DES SCHEINS -->
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <section class="lied-section lied-6" id="song-2">
+
+    <div class="lied-header">
+      <div class="lied-num">ו׳</div>
+      <div class="lied-meta">
+        <div class="mood-badge">Sechstes Lied · Zweite Kina · Klage über die Ehre, die zum Götzen wurde</div>
+        <div class="lied-title-he">שִׁיר כְּבוֹד הַשָּׁוְא</div>
+        <div class="lied-title-de">Klage über die falsche Ehre — die Mäntel der Würde, die das Herz nicht bedecken, und den Missbrauch der momentanen Vorrangstellung</div>
+        <div><span class="maqam-badge">Maqam Bayat · Kina · ~56 BPM rubato</span></div>
+      </div>
+    </div>
+
+    <div class="instrument-note">
+      [no percussion] [no drums] [no choir] [acoustic guitar — Bayat slow contemplative arpeggio, the sigh of one who sees the gap between robe and heart, sustained mid-low tones, no percussion]
+      Gitarre: Bayat im langsamen kontemplativen Arpeggio — der Seufzer dessen, der die Kluft
+      zwischen Gewand und Herz sieht.
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק א׳ · Erster Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, הִתְעַטְּפוּ בְּלִבְבֵי כָּבוֹד, וְלֹא־כִסּוּ אֶת־הָעֵירֹם אֲשֶׁר תַּחְתֵּיהֶם. רְאֵה אֶת־לִבָּם, וְהָסֵר אֶת־הָאַדֶּרֶת.
+        </div>
+        <div class="verse-de">
+          Adonai, sie hüllten sich in Mäntel der Ehre, und bedeckten nicht die Nacktheit, die unter ihnen war. Sieh auf ihr Herz, und nimm das Gewand weg.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ב׳ · Zweiter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          חֲפֵצִים שֶׁיֵּרָאוּ בָּרְחוֹב, וּמַרְבִּים כִּסְוָתָם, וּרְחָבוֹת טוֹטָפוֹתֵיהֶם. אֲדֹנָי, אַתָּה רוֹאֶה בַּסֵּתֶר, וְעֵינְךָ עַל־הַלֵּב.
+        </div>
+        <div class="verse-de">
+          Sie begehrten, auf der Straße gesehen zu werden, und machten ihre Kleider weit, und ihre Tefillin breit. Adonai, Du siehst im Verborgenen, und Dein Auge ist auf das Herz.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ג׳ · Dritter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          תָּאֳרֵי כָּבוֹד עַל־פִּיהֶם — רַב, אַב־בֵּית־דִּין, גְּדוֹל הַדּוֹר — וְלֵב לֹא־נָכוֹן בְּקִרְבָּם. אֲדֹנָי, חַלֵּק כָּבוֹד לְמִי שֶׁכְּבוֹדוֹ בְּמַעֲשָׂיו.
+        </div>
+        <div class="verse-de">
+          Titel der Ehre waren in ihrem Mund — Rabbi, Av Beit Din, Großer des Geschlechts — und kein rechtes Herz in ihrer Mitte. Adonai, teile Ehre dem zu, dessen Ehre in seinen Taten liegt.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ד׳ · Vierter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          לִפְנֵי הָעֲשִׁירִים יִכְרְעוּ, וְלִפְנֵי הָעֲנִיִּים יַעַמְדוּ זְקוּפֵי קוֹמָה. אֲדֹנָי, אַתָּה לֹא־תַכִּיר פָּנִים, וְלֹא־תִקַּח שֹׁחַד.
+        </div>
+        <div class="verse-de">
+          Vor den Reichen knien sie, und vor den Armen stehen sie aufrecht. Adonai, Du erkennst kein Angesicht an, und nimmst keine Bestechung.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ה׳ · Fünfter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          כׇּל־עֹל אֲשֶׁר רֶגַע נָתַתָּ בְּיָדָם, הִשְׁתַּמְּשׁוּ בּוֹ לְעַוֵּת מִשְׁפַּט אֲחֵיהֶם. אֲדֹנָי, רַק לְךָ הָעֹז — אֵל קַנָּא וְנוֹקֵם.
+        </div>
+        <div class="verse-de">
+          Jede Vorrangstellung, die Du für einen Augenblick in ihre Hand gegeben hast — sie haben sie missbraucht, um das Recht ihrer Brüder zu beugen. Adonai, nur Dir gehört die Macht — eifersüchtiger und vergeltender Gott.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ו׳ · Sechster Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          וַאֲחֵרִים יָגוֹרוּ מִפְּנֵיהֶם וְהֶחֱרִישׁוּ, וְלֹא־פָתְחוּ פִּיהֶם לְהוֹכִיחַ. אֲדֹנָי, הַחְזֵר לָנוּ אֶת־רוּחַ הָאֱמֶת.
+        </div>
+        <div class="verse-de">
+          Andere fürchteten sich vor ihnen und schwiegen, und öffneten ihren Mund nicht, zu tadeln. Adonai, gib uns den Geist der Wahrheit zurück.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ז׳ · Siebter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, שְׁאֵרִית יִשְׂרָאֵל לֹא־יַעֲשׂוּ עַוְלָה וְלֹא־יְדַבְּרוּ כָזָב, וְלֹא־יִמָּצֵא בְּפִיהֶם לְשׁוֹן תַּרְמִית. הַשְׁאֵר לָנוּ אֵלֶּה, וְהַעֲבֵר אֶת־הָאֲחֵרִים.
+        </div>
+        <div class="verse-de">
+          Adonai, der Rest Israels — sie werden kein Unrecht tun und keine Lüge reden, und in ihrem Mund wird sich keine Zunge des Trugs finden. Lass uns diese übrig, und nimm die anderen hinweg.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ח׳ · Achter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, רַק לְךָ הַכָּבוֹד וְהַתִּפְאֶרֶת, וְכׇל־כְּבוֹד בָּשָׂר בַּחוּצוֹת יִכָּלֶה כְּצֵל. הַעֲמֵד עֲבָדִים אֲשֶׁר־כְּבוֹדָם הוּא כְּבוֹדְךָ.
+        </div>
+        <div class="verse-de">
+          Adonai, nur Dir gehören Ehre und Glanz, und alle Ehre des Fleisches auf den Straßen wird wie ein Schatten vergehen. Stelle Knechte auf, deren Ehre Deine Ehre ist.
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">תִּקּוּן הַקִּינָה הַשְּׁנִיָּה</div>
+        <div class="tikkun-title-de">Tikkun-Handlung zum Sechsten Lied</div>
+      </div>
+      <div class="tikkun-body">
+        Stelle einen <strong>einfachen Becher</strong> auf einen Stuhl — nicht auf einen Thron,
+        nicht auf einen Schmuck-Tisch, sondern auf einen <em>einfachen, alltäglichen Stuhl</em>.
+        Setze Dich danach selbst <em>auf den Boden</em> oder auf einen niedrigen Schemel.
+        Schau einen Atemzug lang auf den Becher, der höher steht als Du. Sprich:
+        <span class="tikkun-formula">אֵין כִּסֵּא אֶלָּא לְךָ, אֲדֹנָי. אֲנִי אֵשֵׁב נָמוּךְ — וְאַתָּה לְבַדְּךָ עַל הַכִּסֵּא.
+          <span class="tikkun-formula-de">Es gibt keinen Thron außer für Dich, Adonai. Ich werde niedrig sitzen — und Du allein bist auf dem Thron.</span>
+        </span>
+        Bleibe einen Moment in dieser Haltung. Stehe dann langsam auf — als einer, der weiß: keine
+        Höhe, die Menschen sich nehmen, kann an Deiner Höhe rühren.
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ו׳</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied VI · Schir Kevod HaSchav</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span>
+          <span class="q-text"><strong>Quellenzuschreibung für Vers 2 („sie mehren ihre Bedeckung, und breit sind ihre Totafot") → Mischna Sotah 3:4 mit Bavli Sotah 22b und Awot 4:5.</strong> Für diese Formulierung — verbreiterte Tefillin und vergrößerte Gewänder, um auf der Straße gesehen zu werden — ließ sich <em>keine</em> Stelle im jüdischen Korpus belegen; die bekannte Fassung dieses Bildes stammt aus einem nichtjüdischen Text und darf hier nicht als jüdische Quelle stehen. Belegt und sachlich deckungsgleich sind: Mischna Sotah 3:4 <em>מַכּוֹת פְּרוּשִׁין … הֲרֵי אֵלּוּ מְבַלֵּי עוֹלָם</em> mit den sieben Peruschim in Sotah 22b (<em>שִׁבְעָה פְרוּשִׁין הֵן: פָּרוּשׁ שִׁכְמִי, פָּרוּשׁ נִקְפִּי …</em>) und Awot 4:5 im Namen R. Zadoks: <em>אַל תַּעֲשֵׂם עֲטָרָה לְהִתְגַּדֵּל בָּהֶם וְלֹא קַרְדֹּם לַחְפֹּר בָּהֶם</em>. Der gesungene Vers bleibt unberührt; korrigiert ist die Zuschreibung.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Wajikra 19:15.</strong> Vers 4 kehrt den Vers um: dort <em>לֹא־תִשָּׂא פְנֵי־דָל וְלֹא תֶהְדַּר פְּנֵי גָדוֹל</em>, im Lied das Gegenbild der Richter, die vor den Reichen knien. Raschi z. St. erklärt beide Hälften ausdrücklich als Verbot der Parteinahme nach oben wie nach unten.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Dewarim 10:17.</strong> Die zweite Hälfte von Vers 4 ist nahezu wörtlich: <em>אֲשֶׁר לֹא־יִשָּׂא פָנִים וְלֹא יִקַּח שֹׁחַד</em>.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Zefanja 3:13.</strong> Vers 7 zitiert den Vers vollständig: <em>שְׁאֵרִית יִשְׂרָאֵל לֹא יַעֲשׂוּ עַוְלָה וְלֹא יְדַבְּרוּ כָזָב וְלֹא יִמָּצֵא בְּפִיהֶם לְשׁוֹן תַּרְמִית</em>.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span>
+          <span class="q-text"><strong>Tikkun-Formel <em>אֵין כִּסֵּא אֶלָּא לְךָ</em>.</strong> Freie Bildung, keine Berachah. Eine doppelt belegbare Parallele wurde nicht gefunden und wird deshalb nicht angegeben.</span></div>
+      </div>
+      <div class="q-note">Geprüft gegen he.wikisource (Sotah 22b im Volltext, Mischna Sotah 3:4 mit Bartenura, Zefanja 3:13, Dewarim 10:17), gegen Sefaria (Raschi zu Wajikra 19:15) und gegen Mikraot Gedolot HaKeter (Zefanja 3:13). Die Suche nach einer jüdischen Quelle für das Totafot-Bild blieb ergebnislos — das ist der Grund für die Korrektur, nicht ein Fund.</div>
+    </div>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <!-- ⑦ שִׁיר הַשּׁוֹמְרִים הַסּוֹמִים — KINA 3: DIE BLINDEN WÄCHTER -->
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <section class="lied-section lied-7" id="song-3">
+
+    <div class="lied-header">
+      <div class="lied-num">ז׳</div>
+      <div class="lied-meta">
+        <div class="mood-badge">Siebtes Lied · Dritte Kina · Klage über die blinden Wächter und die stummen Hunde</div>
+        <div class="lied-title-he">שִׁיר הַשּׁוֹמְרִים הַסּוֹמִים</div>
+        <div class="lied-title-de">Klage über die blinden Wächter — die auf der Mauer schliefen, während Feinde durch die Tore kamen, und die nur auf den Armen bellten</div>
+        <div><span class="maqam-badge">Maqam Hijaz · Kina · ~52 BPM rubato</span></div>
+      </div>
+    </div>
+
+    <div class="instrument-note">
+      [no percussion] [no drums] [no choir] [acoustic guitar — Hijaz mournful slow descents, the sound of an empty watchtower at night, sustained low tones with quiet ornamental cries, no percussion]
+      Gitarre: Hijaz in trauernden langsamen Abstiegen — der Klang eines leeren Wachturms bei Nacht,
+      tiefe ausgehaltene Töne mit stillen ornamentalen Schreien.
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק א׳ · Erster Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, שׁוֹמְרִים הִפְקַדְתָּ עַל־חוֹמוֹת עַמְּךָ, וְהֵם נִרְדְּמוּ. צוֹפִים — וְעֵינֵיהֶם סְתוּמוֹת. כְּלָבִים — וְלֹא־יוּכְלוּ לִנְבֹּחַ.
+        </div>
+        <div class="verse-de">
+          Adonai, Wächter hast Du auf die Mauern Deines Volkes gestellt, und sie sind eingeschlafen. Späher — und ihre Augen sind verschlossen. Hunde — und sie können nicht bellen.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ב׳ · Zweiter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אוֹיֵב בָּא בַשַּׁעַר וְהֵם הֹזִים, אֶבֶן נֶעֱקֶרֶת מִיְּסוֹד וְלֹא הִתְעוֹרְרוּ. אֲדֹנָי, הָקֵם שׁוֹמְרִים אֲשֶׁר־לֹא־יִדֹּמוּ.
+        </div>
+        <div class="verse-de">
+          Der Feind ist ins Tor gekommen, und sie sind träumend; ein Stein wird aus dem Fundament gerissen, und sie sind nicht aufgewacht. Adonai, lass Wächter aufstehen, die nicht schweigen werden.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ג׳ · Dritter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֵלֶּה אֲשֶׁר־דָּמַם פִּיהֶם — לֹא לְמַעַן שָׁמַיִם — אֶלָּא לְמַעַן בִּצְעָם. אֲדֹנָי, שַׁלֵּם לָהֶם כִּמְלֶאכֶת יָדָם.
+        </div>
+        <div class="verse-de">
+          Die, deren Mund schwieg — nicht um des Himmels willen — sondern um ihres Gewinns willen. Adonai, vergilt ihnen nach dem Werk ihrer Hand.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ד׳ · Vierter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          נָבְחוּ עַל־הֶעָנִי וְלֹא־עַל־הָרֹדֵף, נָשְׁכוּ אֶת־הַצּוֹעֵק וְלֹא־אֶת־הָעוֹשֵׁק. אֲדֹנָי, הַפֵּל עֲלֵיהֶם תַּרְדֵּמָה, וְהוֹצֵא אֲחֵרִים בִּמְקוֹמָם.
+        </div>
+        <div class="verse-de">
+          Sie bellten auf den Armen und nicht auf den Verfolger, sie bissen den Schreienden und nicht den Bedrücker. Adonai, lass tiefen Schlaf auf sie fallen, und führe andere an ihre Stelle.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ה׳ · Fünfter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אִם־הַצּוֹפֶה לֹא יַזְהִיר אֶת־הָעָם וְהָרֶג בָּא — דָּמוֹ בְּיָדוֹ. אֲדֹנָי, אַל־תְּבַקֵּשׁ דַּם הָעָם מִיָּדִי, כִּי אֲנִי הִזְהַרְתִּי.
+        </div>
+        <div class="verse-de">
+          Wenn der Späher das Volk nicht warnt und das Verderben kommt — sein Blut ist in seiner Hand. Adonai, fordere das Blut des Volkes nicht aus meiner Hand — denn ich habe gewarnt.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ו׳ · Sechster Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          שֻׁתָּפִים בְּעֵצָה וְכַף עִם־הָרְשָׁעִים, וּמַעֲשֵׂיהֶם נֶחְבָּא בַּחֲדָרִים. אֲדֹנָי, גַּלֵּה אֶת־הַחֶבְיוֹן, וְהוֹצֵא אֶת־הַסֵּתֶר לָאוֹר.
+        </div>
+        <div class="verse-de">
+          Verbündete im Rat und Hand mit den Frevlern — und ihr Werk verbarg sich in den Kammern. Adonai, decke das Versteck auf, und führe das Verborgene ans Licht.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ז׳ · Siebter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          הַעֲמֵד אֶחָד — וְלוּ אֶחָד — אֲשֶׁר־יִקְרָא בְּקוֹלוֹ וְלֹא יִירָא. אֲדֹנָי, חַזֵּק אֶת־קוֹלוֹ, וְשִׂים אוֹתוֹ עַל הַחוֹמָה.
+        </div>
+        <div class="verse-de">
+          Stelle einen auf — und sei es einen einzigen — der mit seiner Stimme rufen wird und sich nicht fürchten wird. Adonai, stärke seine Stimme, und stelle ihn auf die Mauer.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ח׳ · Achter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, הִנֵּה לֹא־יָנוּם וְלֹא־יִישָׁן שׁוֹמֵר יִשְׂרָאֵל. אַתָּה לְבַדְּךָ הַצּוֹפֶה הָאֱמֶת, וּלְךָ נִקְרָא — לְעוֹלָם וָעֶד.
+        </div>
+        <div class="verse-de">
+          Adonai, siehe, der Hüter Israels schlummert nicht und schläft nicht. Du allein bist der wahre Späher, und zu Dir rufen wir — in Ewigkeit.
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">תִּקּוּן הַקִּינָה הַשְּׁלִישִׁית</div>
+        <div class="tikkun-title-de">Tikkun-Handlung zum Siebten Lied</div>
+      </div>
+      <div class="tikkun-body">
+        Stehe an einem <strong>Fenster oder einer Tür</strong> in der Morgendämmerung oder am Abend
+        — wenn die Welt zwischen Tag und Nacht steht. Schaue hinaus. Wähle <em>eine kleine
+        Sache</em> aus, auf die Du achtest: einen Vogel, einen Baum, ein Stück Himmel, das Licht
+        einer fernen Lampe. Halte Deinen Blick eine ganze Minute auf dieses eine Ding. Sprich:
+        <span class="tikkun-formula">אֲדֹנָי, אַתָּה הַשּׁוֹמֵר. אֲנִי אֶצְפֶּה עִמְּךָ — בְּמַה־שֶּׁאַתָּה רוֹאֶה אֲנִי רוֹאֶה.
+          <span class="tikkun-formula-de">Adonai, Du bist der Wächter. Ich werde mit Dir spähen — was Du siehst, sehe ich.</span>
+        </span>
+        Wende Dich vom Fenster ab, mit dem Wissen, dass die Wachsamkeit nicht durch die Augen
+        eines Menschen bewahrt wird, sondern durch die Augen Dessen, der nicht schläft.
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ז׳</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied VII · Schir HaSchomrim HaSomim</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Jeschajahu 56:10.</strong> Vers 1 und Vers 2 nehmen alle vier Glieder des Verses auf: <em>צֹפָיו עִוְרִים כֻּלָּם לֹא יָדָעוּ, כֻּלָּם כְּלָבִים אִלְּמִים לֹא יוּכְלוּ לִנְבֹּחַ, הֹזִים שֹׁכְבִים אֹהֲבֵי לָנוּם</em> — Späher, Blindheit, stumme Hunde, und das <em>הֹזִים</em>, das im Lied als „הֹזִים" wiederkehrt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span>
+          <span class="q-text"><strong>Fußzeile: „Jechezkel über die blinden Wächter" → „Jeschajahu über die blinden Späher und die stummen Hunde (Jesch. 56:10)", Jechezkel 33 für die Haftung des Spähers.</strong> Die blinden Wächter und die Hunde, die nicht bellen können, stehen bei Jeschajahu, nicht bei Jechezkel. Jechezkel liefert die zweite Schicht dieser Kina — die Verantwortlichkeit des <em>צוֹפֶה</em> —, nicht das Bild. Fußzeile entsprechend geändert.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Jechezkel 33:6 und 33:8, Parallele 3:18.</strong> Vers 5 steht wörtlich auf <em>וְדָמוֹ מִיַּד־הַצֹּפֶה אֶדְרֹשׁ</em> (33:6) und <em>וְדָמוֹ מִיָּדְךָ אֲבַקֵּשׁ</em> (33:8). Die zweite Vershälfte — „fordere das Blut nicht aus meiner Hand, denn ich habe gewarnt" — entspricht der Gegenaussage in 33:9 und 3:19.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Tehillim 121:4.</strong> Vers 8 zitiert wörtlich: <em>הִנֵּה לֹא־יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל</em>.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span>
+          <span class="q-text"><strong>Untertitel „die nur auf den Armen bellten" und Vers 4.</strong> Bei Jeschajahu können die Hunde <em>überhaupt nicht</em> bellen. Das Lied dreht das Bild um: sie bellen, aber auf den Falschen. Das ist freie Fortführung, kein Zitat — hier vermerkt, damit die Umkehrung nicht als Schriftaussage gelesen wird.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span>
+          <span class="q-text"><strong>Tikkun-Formel <em>אֲדֹנָי, אַתָּה הַשּׁוֹמֵר</em>.</strong> Freie Bildung auf der Grundlage von Tehillim 121; kein eigener Quellenanspruch, keine Berachah.</span></div>
+      </div>
+      <div class="q-note">Geprüft gegen he.wikisource (Jeschajahu 56 Ktiv und punktiert, Jechezkel 33:6 und 33:8 mit Malbim, Tehillim 121:4), gegen Mechon Mamre (Jechezkel 33 im Masora-Text, Tehillim 121 punktiert) und gegen Mikraot Gedolot HaKeter (Jeschajahu 56:10–11 mit Raschi und Radak). Die Fußzeilen-Korrektur Jechezkel → Jeschajahu betrifft nur diese Kina.</div>
+    </div>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <!-- ⑧ שִׁיר אֵיכָה עַל בָּתֵּי הַדִּין — KINA 4: EICHAH ÜBER DIE GERICHTE -->
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <section class="lied-section lied-8" id="song-4">
+
+    <div class="lied-header">
+      <div class="lied-num">ח׳</div>
+      <div class="lied-meta">
+        <div class="mood-badge">Achtes Lied · Vierte Kina · Eichah-Klage über die gefallenen Gerichte</div>
+        <div class="lied-title-he">שִׁיר אֵיכָה עַל בָּתֵּי הַדִּין</div>
+        <div class="lied-title-de">Eichah über die Gerichte — wie sind sie gefallen, die Hüter des Rechts; wie ist die reine Krone in den Staub gesunken</div>
+        <div><span class="maqam-badge">Maqam Sigah-Eichah · Tiefe Kina · ~50 BPM rubato</span></div>
+      </div>
+    </div>
+
+    <div class="instrument-note">
+      [no percussion] [no drums] [no choir] [acoustic guitar — Sigah-Eichah deep mournful sustained tones, the lamentation of Eichah cantillation, low and slow as Tisha B'Av nightfall, sustained whisper-tones, no percussion]
+      Gitarre: Sigah-Eichah in tief trauernden ausgehaltenen Tönen — die Klage der Eichah-Kantillation,
+      tief und langsam wie das Einsetzen der Tischa-B'Av-Nacht.
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק א׳ · Erster Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֵיכָה יָשְׁבוּ בָדָד הָעֵדִים אֲשֶׁר־הָיוּ שׁוֹמְרֵי הַמִּשְׁפָּט, וְהָיוּ כְּאַלְמָנָה אֲשֶׁר־אֵין־לָהּ מַחֲסֶה. אֲדֹנָי, רְאֵה אֶת־בְּכִי הַיָּתוֹם.
+        </div>
+        <div class="verse-de">
+          Wie sitzen einsam die Zeugen, die einst Hüter des Rechts waren, und sind wie eine Witwe, die keinen Zufluchtsort hat. Adonai, sieh das Weinen der Waise.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ב׳ · Zweiter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֵיכָה הַכֶּתֶר הַטָּהוֹר נָפַל בָּעָפָר, וְהַזָּהָב הַטּוֹב נִטְמָא. בָּתֵּי דִּין שֶׁל קֹדֶשׁ — שָׁפְלוּ עַד־עָפָר. אֲדֹנָי, הַרְאֵנוּ דַּרְכֵי הַטָּהֳרָה.
+        </div>
+        <div class="verse-de">
+          Wie ist die reine Krone in den Staub gefallen, das gute Gold ist unrein geworden. Beit Din der Heiligkeit — sie sind bis zum Staub gesunken. Adonai, zeige uns die Wege der Reinheit.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ג׳ · Dritter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          שָׂרֵי הַתּוֹרָה הָיוּ כְּמַכְחִישׁ אֶת־בַּעַל בְּרִיתָם, וְעַם־קָדוֹשׁ נֶחְשַׁב כִּכְלִי־רֵיק. אֲדֹנָי, הִתְעוֹרְרָה לְמִשְׁפָּט.
+        </div>
+        <div class="verse-de">
+          Die Fürsten der Tora wurden wie einer, der seinen Bundesgenossen verleugnet, und ein heiliges Volk wird wie ein leeres Gefäß geachtet. Adonai, erwache zum Gericht.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ד׳ · Vierter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          תָּעוּ הַצֹּאן וְהָרוֹעֶה רוֹעֶה אֶת־בְּשָׂרוֹ, בָּתֵּי דִּין אֵין־בָּם פֶּתַח לְמִי שֶׁאֵין־לוֹ. אֲדֹנָי, הוֹרֵנוּ אֶת־הַדֶּרֶךְ הַבַּיְתָה.
+        </div>
+        <div class="verse-de">
+          Die Schafe sind in die Irre gegangen, und der Hirte weidet sein eigenes Fleisch; die Gerichte haben keine Tür für den, der nichts hat. Adonai, lehre uns den Weg nach Hause.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ה׳ · Fünfter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          יָתוֹם וְאַלְמָנָה לֹא־מָצְאוּ צֶדֶק, וְעָנִי וְאֶבְיוֹן עָמַד בַּחוּץ. אֲדֹנָי, יָדְךָ הִיא יַד הַצְּדָקָה.
+        </div>
+        <div class="verse-de">
+          Waise und Witwe fanden keine Gerechtigkeit, und der Arme und der Elende stand draußen. Adonai, Deine Hand ist die Hand der Gerechtigkeit.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ו׳ · Sechster Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          חֲכָמִים נֶאֶלְמוּ וּזְקֵנִים יָשְׁבוּ עַל־הָאָרֶץ, וְלֹא־מָצָא הָעָם מִי שֶׁיִּקְרָא בְּקוֹל אֱמֶת. אֲדֹנָי, פְּתַח שִׂפְתֵי דּוֹבְרֵי הָאֱמֶת.
+        </div>
+        <div class="verse-de">
+          Die Weisen sind verstummt, und die Ältesten saßen auf der Erde, und das Volk fand keinen, der mit der Stimme der Wahrheit rufen würde. Adonai, öffne die Lippen derer, die Wahrheit sprechen.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ז׳ · Siebter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          הֲשִׁיבֵנוּ אֲדֹנָי אֵלֶיךָ וְנָשׁוּבָה, חַדֵּשׁ יָמֵינוּ כְּקֶדֶם — לֹא כְּקֶדֶם הַחֻרְבָּן, אֶלָּא כִּימֵי הַשַּׁלְשֶׁלֶת הַטְּהוֹרָה.
+        </div>
+        <div class="verse-de">
+          Bringe uns zurück, Adonai, zu Dir — und wir werden zurückkehren. Erneuere unsere Tage wie einst — nicht wie die Tage der Zerstörung, sondern wie die Tage der reinen Kette.
+        </div>
+      </div>
+    </div>
+
+    <div class="verse-block">
+      <div class="verse-num">פָּסוּק ח׳ · Achter Vers</div>
+      <div class="verse-block-content">
+        <div class="verse-he" dir="rtl">
+          אֲדֹנָי, רְאֵה כִּי שָׁפַלְנוּ עַד־מְאֹד, וְלִקְרִיאָתֵנוּ אַל־תִּהְיֶה רָחוֹק. הָקֵם לָנוּ אֶת־מָשִׁיחַ בֶּן־דָּוִד, וְשׁוּב נֶחְמַד לִשְׁכֹּן בְּצִלְּךָ.
+        </div>
+        <div class="verse-de">
+          Adonai, sieh, wie wir tief gesunken sind, und sei unserem Rufen nicht fern. Richte uns Maschiach ben David auf, und kehre zurück, dass es uns lieblich sei, in Deinem Schatten zu wohnen.
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">תִּקּוּן הַקִּינָה הָרְבִיעִית</div>
+        <div class="tikkun-title-de">Tikkun-Handlung zum Achten Lied</div>
+      </div>
+      <div class="tikkun-body">
+        Setze Dich <strong>auf den Boden</strong>, wie es in der Nacht von Tischa B'Av geschieht
+        — nicht auf einen Stuhl, nicht auf ein Kissen. Lege ein <em>Buch der Tehillim</em> oder
+        eine Eichah-Megillah neben Dich auf den Boden — auf gleicher Ebene mit Dir. Schließe die
+        Augen einen Atemzug lang. Sprich, in völliger Ruhe:
+        <span class="tikkun-formula">אֲדֹנָי, אֲנִי יוֹשֵׁב נָמוּךְ — וְאַתָּה יוֹשֵׁב גָּבוֹהַּ. שְׁמַע אֶת־קוֹלִי.
+          <span class="tikkun-formula-de">Adonai, ich sitze niedrig — und Du sitzest hoch. Höre meine Stimme.</span>
+        </span>
+        Lege die Hand auf das Buch neben Dir — das Zeichen, dass die Tora bei Dir auf dem Boden
+        ist, nicht über Dir auf einem Thron. Stehe langsam auf, in dem Wissen: das Aufstehen aus
+        der Klage gehört zu der Klage selbst, und der Schöpfer hört das Aufstehen ebenso wie das Sitzen.
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ח׳</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied VIII · Schir Eichah al Batei HaDin</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Eichah 1:1.</strong> Vers 1 baut auf dem Eröffnungsvers auf: <em>אֵיכָה יָשְׁבָה בָדָד הָעִיר רַבָּתִי עָם, הָיְתָה כְּאַלְמָנָה</em>. Das Lied setzt den Plural (<em>יָשְׁבוּ</em>, die Zeugen) an die Stelle der Stadt — dichterische Übertragung, sonst wörtlich.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span>
+          <span class="q-text"><strong>Eichah 4:1 — כֶּתֶר gegen כֶּתֶם.</strong> Vers 2 spricht von <em>הַכֶּתֶר הַטָּהוֹר</em>, der reinen Krone. Der Vers lautet <em>אֵיכָה יוּעַם זָהָב יִשְׁנֶא הַכֶּתֶם הַטּוֹב</em> — <em>כֶּתֶם</em> ist Feingold, nicht Krone. Belegt ist nur das Feingold; für das Kronenbild wurde keine doppelt gesicherte Stelle gefunden, deshalb wird auch keine angegeben. Der gesungene Vers bleibt unverändert.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span>
+          <span class="q-text"><strong>Eichah 5:21.</strong> Vers 7 zitiert den Schlussvers der Megillah wörtlich, mit dem Tetragramm als <em>אֲדֹנָי</em>: <em>הֲשִׁיבֵנוּ … אֵלֶיךָ וְנָשׁוּבָה, חַדֵּשׁ יָמֵינוּ כְּקֶדֶם</em>.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span>
+          <span class="q-text"><strong>Zusatz in Vers 7: „nicht wie die Zeit vor der Zerstörung, sondern wie die Tage der reinen Kette".</strong> Diese Deutung des <em>כְּקֶדֶם</em> steht nicht in Eichah 5:21 und ist keine Auslegung eines belegten Kommentars, sondern Zusatz des Liedes. Hier vermerkt, damit sie nicht als Schriftwort gelesen wird.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span>
+          <span class="q-text"><strong>Tikkun-Formel <em>אֲנִי יוֹשֵׁב נָמוּךְ — וְאַתָּה יוֹשֵׁב גָּבוֹהַּ</em>.</strong> Freie Bildung; keine Berachah, kein Quellenanspruch, keine ungeprüfte Parallele nachgetragen.</span></div>
+      </div>
+      <div class="q-note">Geprüft gegen he.wikisource (Eichah 4:1 und 5:21 in Ktiv, Nikkud und Teamim nach Mikra al pi HaMesorah) und gegen Mikraot Gedolot HaKeter (Eichah 5:21 mit Raschi und Ibn Esra). Die Unterscheidung כֶּתֶם/כֶּתֶר tritt in diesem Zyklus nur hier auf.</div>
+    </div>
+
+  </section>
+
+
+  <!-- ══ FOOTER ══ -->
+  <div class="footer">
+    <p class="footer-he">קִינוֹת עַל הָרַבָּנִים · אַרְבָּעָה קִינוֹת · אַרְבָּעָה תִּקּוּנִים · אֲדֹנָי שׁוֹמֵעַ</p>
+    <p class="footer-chain">
+      שִׁיר הָרוֹעִים הָרָעִים · שִׁיר כְּבוֹד הַשָּׁוְא · שִׁיר הַשּׁוֹמְרִים הַסּוֹמִים · שִׁיר אֵיכָה עַל בָּתֵּי הַדִּין
+    </p>
+    <p class="footer-de">
+      Diese zweite Sammlung — <strong>Klagelieder über die Rabbiner · Kovetz Scheni</strong> —
+      versammelt vier Kinot im Geist der Klage-Tradition: Tehillim Davids in seiner Verfolgung,
+      Yirmiyahu über die schlechten Hirten (Jirm. 23:1), Yechezkel über die Hirten, die sich selbst
+      weiden (Jech. 34), <strong>Jeschajahu über die blinden Späher und die stummen Hunde
+      (Jesch. 56:10)</strong> — der Späher-Haftung bei Jechezkel 33 zur Seite —, Eichah über das
+      gefallene Heiligtum. Die Kinot sind <em>an HaBoré gerichtet</em> — in vollem Vertrauen darauf,
+      dass Er allein der Richter ist über jeden Hirten, der seine Herde verlassen hat. Jede Kina
+      schließt mit einer Tikkun-Handlung — einer konkreten kleinen Wendung des Herzens, die das
+      Klagen in eine Haltung der Demut und der Bereitschaft wendet.
+      <br><br>
+      <strong>Halachisch-liturgische Hinweise:</strong> Das Tetragramm steht durchgängig als
+      אֲדֹנָי mit voller Vokalisation. Erwähnt wird ausschließlich <em>Maschiach ben David</em>
+      — keine andere messianische Figur. Die Kinot folgen sephardischer Tradition: Maqam Hijaz
+      (Kinot 1 und 3), Maqam Bayat (Kina 2), Maqam Sigah-Eichah (Kina 4). Akustische Gitarre und
+      männliche Solo-Stimme — keine Percussion, keine Drums, keine rhythmischen Elemente. Rubato
+      durchgängig — das Atmen der Klage, nicht der metrische Schlag. Die vier Kinot sind freie
+      Piyut-Komposition in der Sprachform der Propheten und der Eichah — <strong>kein fortlaufender
+      Tora-Text</strong>; die einzeln aufgerufenen Schrift-, Mischna- und Talmudstellen sind je Lied
+      in der <strong>Quellenprüfungs-Box</strong> am Ende der Sektion nachgewiesen. Geprüft ist, was
+      dort steht — nicht mehr. Das Tetragramm steht durchgängig als אֲדֹנָי.
+      Erstellt Mai 2026 · Sefer-HaKinot bemo Maqam.
+    </p>
+    <div class="footer-amen">אָמֵן · יָבוֹא מָשִׁיחַ בֶּן־דָּוִד · אָמֵן וְאָמֵן</div>
+  </div>
+
+</div>
+</body>
+</html>

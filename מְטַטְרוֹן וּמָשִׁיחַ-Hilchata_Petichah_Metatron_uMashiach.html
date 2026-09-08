@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הִלְכְתָא לִמְשִׁיחָא — פְּתִיחָה · מְטַטְרוֹן וּמָשִׁיחַ · Einleitungslied</title>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #060810; --deep: #0A0E18; --layer: #101828; --card: #0C1020;
+      --parchment: #f2e8d0; --ivory: #f0e8d8; --silver: #c8d4e0; --text: #90a0b8;
+      /* ── METATRON — Mitternachtsblau · Silber · Himmlisches Gold ── */
+      --met: #1840A0; --met-lt: #5890E8; --met-dim: #081028;
+      --met-bg: rgba(24,64,160,.06); --met-bdr: rgba(24,64,160,.32); --met-glow: rgba(88,144,232,.18);
+      /* ── MASHIACH — Gold · Strahlend ── */
+      --msh: #A08818; --msh-lt: #E8D050; --msh-dim: #282000;
+      --msh-glow: rgba(232,208,80,.14);
+      --maqam-saba: #7088C0;
+      --tikkun-bg: rgba(24,64,160,.08); --tikkun-bdr: rgba(24,64,160,.30);
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background: var(--bg); color: var(--silver); font-family: 'EB Garamond', serif; overflow-x: hidden; line-height: 1.85; padding: 40px 20px 80px; }
+    body::before { content:'';position:fixed;inset:0;pointer-events:none;z-index:0; background: radial-gradient(ellipse at 30% 15%, rgba(24,64,160,.12) 0%, transparent 50%), radial-gradient(ellipse at 70% 60%, rgba(160,136,24,.08) 0%, transparent 45%), radial-gradient(ellipse at 50% 50%, rgba(6,8,16,.90) 0%, transparent 70%); }
+    body::after { content:'';position:fixed;inset:0;pointer-events:none;z-index:0; background-image: radial-gradient(1px 1px at 5% 8%, rgba(88,144,232,.55) 0%, transparent 100%), radial-gradient(1px 1px at 15% 22%, rgba(232,208,80,.35) 0%, transparent 100%), radial-gradient(1px 1px at 32% 12%, rgba(200,212,224,.30) 0%, transparent 100%), radial-gradient(1.5px 1.5px at 55% 5%, rgba(88,144,232,.45) 0%, transparent 100%), radial-gradient(1px 1px at 72% 18%, rgba(200,212,224,.25) 0%, transparent 100%), radial-gradient(1px 1px at 88% 8%, rgba(232,208,80,.30) 0%, transparent 100%), radial-gradient(1px 1px at 25% 42%, rgba(88,144,232,.20) 0%, transparent 100%), radial-gradient(1px 1px at 45% 55%, rgba(232,208,80,.18) 0%, transparent 100%), radial-gradient(1px 1px at 68% 38%, rgba(200,212,224,.22) 0%, transparent 100%), radial-gradient(1.5px 1.5px at 82% 52%, rgba(88,144,232,.25) 0%, transparent 100%), radial-gradient(1px 1px at 10% 72%, rgba(200,212,224,.18) 0%, transparent 100%), radial-gradient(1px 1px at 40% 78%, rgba(88,144,232,.22) 0%, transparent 100%), radial-gradient(1px 1px at 60% 82%, rgba(232,208,80,.20) 0%, transparent 100%), radial-gradient(1px 1px at 90% 75%, rgba(200,212,224,.15) 0%, transparent 100%), radial-gradient(1px 1px at 50% 92%, rgba(88,144,232,.18) 0%, transparent 100%); }
+    .wrap { max-width:1080px; margin:0 auto; position:relative; z-index:1; }
+    .page-header { text-align:center; margin-bottom:80px; padding-bottom:40px; border-bottom:1px solid var(--met-bdr); position:relative; }
+    .page-header::after { content:'✦ ✡ ✦'; position:absolute; bottom:-14px; left:50%; transform:translateX(-50%); background:var(--bg); padding:0 20px; color:var(--msh-lt); font-size:.65em; letter-spacing:.5em; }
+    .page-title-he { font-family:'Frank Ruhl Libre', serif; font-size:3.6em; font-weight:900; color:var(--ivory); direction:rtl; letter-spacing:.05em; text-shadow:0 0 60px var(--met-glow),0 0 120px var(--msh-glow); margin-bottom:10px; line-height:1.15; }
+    .page-subtitle-he { font-family:'Frank Ruhl Libre', serif; font-size:1.4em; color:var(--met-lt); direction:rtl; margin-bottom:12px; }
+    .page-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.2em; color: #607898; margin-bottom:18px; }
+    .page-desc { font-size:1.0em; color:var(--text); max-width:720px; margin:0 auto; line-height:1.95; }
+    .song-section { margin-bottom:90px; }
+    .song-header { display:flex; flex-wrap:wrap; align-items:flex-start; gap:20px; margin-bottom:36px; }
+    .song-num { font-family:'Frank Ruhl Libre', serif; font-size:3.2em; font-weight:900; color:var(--msh-lt); direction:rtl; padding-right:14px; opacity:.4; }
+    .song-meta { flex:1; display:flex; flex-direction:column; gap:7px; }
+    .korban-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; color:var(--met-lt); }
+    .maqam-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; display:inline-block; padding:2px 8px; border-radius:4px; color:#060810; background:var(--maqam-saba); }
+    .song-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.8em; font-weight:700; color:var(--ivory); direction:rtl; }
+    .song-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.0em; color:var(--silver); }
+    .source-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.7em; color: #607898; }
+    .section-block { margin-bottom:34px; }
+    .section-label { font-family:'Frank Ruhl Libre', serif; font-size:.88em; font-weight:700; color:var(--met); direction:rtl; margin-bottom:7px; }
+    .instrument-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:var(--text); margin-bottom:8px; }
+    .lyrics-block { display:flex; gap:44px; flex-wrap:wrap; }
+    .lyrics-he, .lyrics-de { flex:1; min-width:280px; display:flex; flex-direction:column; gap:5px; }
+    .lyrics-he span.line { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; line-height:1.95; }
+    .lyrics-de span.line { font-family:'Cormorant Garamond', serif; font-size:1.05em; color:var(--silver); line-height:1.88; }
+    .refrain-box { background:var(--met-bg); border-left:3px solid var(--met-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box { background:rgba(160,136,24,.06); border-left:3px solid var(--msh-lt); padding:20px 26px; margin-top:8px; }
+    .climax-box { background:linear-gradient(135deg,rgba(24,64,160,.12),rgba(160,136,24,.08),rgba(6,8,16,.90)); border:2px solid var(--met-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .coda-box { background:rgba(6,8,16,.80); border:1px solid var(--met-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-whisper { font-family:'Frank Ruhl Libre', serif; font-size:1.18em; direction:rtl; line-height:2.3; opacity:.78; }
+    .coda-whisper .met { color:var(--met-lt); }
+    .coda-whisper .msh { color:var(--msh-lt); }
+    .coda-whisper strong { font-weight:900; opacity:1; }
+    .tikkun-box { background:var(--tikkun-bg); border:1px solid var(--tikkun-bdr); padding:26px; margin-top:30px; }
+    .tikkun-header { display:flex; flex-direction:column; gap:5px; margin-bottom:16px; }
+    .tikkun-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.15em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .tikkun-title-de { font-family:'Cormorant Garamond', serif; font-size:.98em; font-style:italic; color:var(--silver); }
+    .tikkun-src { font-family:'Cormorant Garamond', serif; font-size:.72em; color: #607898; }
+    .tikkun-body { font-family:'Cormorant Garamond', serif; font-size:.96em; color:var(--text); line-height:1.90; }
+    .tikkun-body strong { color:var(--ivory); }
+    .tikkun-tags { margin-top:14px; display:flex; gap:9px; flex-wrap:wrap; }
+    .tikkun-tag { padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .tikkun-tag.met { background:rgba(24,64,160,.14); color:var(--met-lt); }
+    .tikkun-tag.msh { background:rgba(160,136,24,.14); color:var(--msh-lt); }
+    .scenarios-section { margin-top:50px; margin-bottom:50px; }
+    .scenarios-title { font-family:'Frank Ruhl Libre', serif; font-size:1.35em; font-weight:700; text-align:center; color:var(--met-lt); margin-bottom:34px; direction:rtl; }
+    .scenarios-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:26px; }
+    .scenario-card { background:linear-gradient(135deg,rgba(8,16,40,.75),rgba(6,8,16,.92)); border:1px solid var(--met-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--met-glow); }
+    .sc-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.74em; color:var(--met); letter-spacing:.14em; text-transform:uppercase; margin-bottom:7px; }
+    .sc-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; font-weight:700; color:var(--ivory); direction:rtl; margin-bottom:4px; }
+    .sc-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.84em; color: #607898; margin-bottom:14px; }
+    .sc-body { font-size:.90em; color:var(--text); line-height:1.80; margin-bottom:14px; }
+    .sc-body strong { color:var(--met-lt); }
+    .sc-body strong.msh { color:var(--msh-lt); }
+    .key-moment { font-size:.86em; color:var(--met-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--met-lt); }
+    .reaction { font-size:.86em; color:var(--met); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--met); }
+    .footer { margin-top:90px; padding-top:50px; border-top:1px solid var(--met-bdr); text-align:center; }
+    .footer-world { font-family:'Frank Ruhl Libre', serif; font-size:1.9em; font-weight:900; color:var(--met-lt); direction:rtl; margin-bottom:16px; }
+    .footer-chain { font-family:'Frank Ruhl Libre', serif; font-size:1.05em; color:var(--msh-lt); direction:rtl; margin-bottom:22px; letter-spacing:.09em; }
+    .footer-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.96em; color:var(--text); line-height:2.0; max-width:680px; margin:0 auto 26px; }
+    .footer-amen { font-family:'Frank Ruhl Libre', serif; font-size:1.15em; color:var(--msh-lt); direction:rtl; margin-top:22px; letter-spacing:.14em; }
+    @media (max-width: 720px) { .page-title-he { font-size:2.4em; } .song-num { font-size:2.4em; } .lyrics-block { flex-direction:column; gap:24px; } .scenarios-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page-header">
+    <div class="page-title-he">מְטַטְרוֹן וּמָשִׁיחַ</div>
+    <div class="page-subtitle-he">שִׁיר פְּתִיחָה — הִלְכְתָא לִמְשִׁיחָא</div>
+    <div class="page-title-de">Metatron und Mashiach — Einleitungslied zum Zyklus der messianischen Gesetze</div>
+    <div class="page-desc">
+      Das Einleitungslied zum gesamten Hilchata-LeMeshicha-Zyklus. Metatron — שַׂר הַפָּנִים,
+      der höchste Engel, Schreiber der himmlischen Verdienste Israels (Chagigah 15a) —
+      bereitet den Weg für Mashiach ben David. Gemeinsam öffnen sie das Tor
+      zu den Gesetzen der Tumah und Taharah, die in der messianischen Zeit
+      wieder Halacha leMa'aseh werden. Keter als höchste Sefira — das Tor,
+      durch das die Reinheit in die Welt zurückkehrt.
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       EINLEITUNGSLIED — מְטַטְרוֹן וּמָשִׁיחַ · KETER · MAQAM SABA
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="song-section" id="metatron">
+    <div class="song-header">
+      <div class="song-num">✡</div>
+      <div class="song-meta">
+        <div class="korban-badge">Keter — כֶּתֶר · שַׂר הַפָּנִים וּמָשִׁיחַ בֶּן דָּוִד</div>
+        <div class="song-title-he">מְטַטְרוֹן וּמָשִׁיחַ — שִׁיר פְּתִיחָה לְהִלְכְתָא לִמְשִׁיחָא</div>
+        <div class="song-title-de">Metatron und Mashiach — Das Tor der Reinheit öffnet sich</div>
+        <div><span class="maqam-badge">Maqam Saba</span></div>
+        <div class="source-badge">חֲגִיגָה ט״ו:א׳ · סַנְהֶדְרִין ל״ח:ב׳ · שְׁמוֹת כ״ג:כ׳–כ״א · בְּרֵאשִׁית ה:כ״ד · זוֹהַר בְּרֵאשִׁית ל״ז:א׳ · רמח״ל דֶּרֶךְ ה׳ ב:ה · רשש נהר שלום · בן איש חי שנה ראשונה לך לך</div>
+      </div>
+    </div>
+
+    <!-- PETICHA -->
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — אֲדֹנָי שׁוֹלֵחַ מַלְאָכוֹ</div>
+      <div class="instrument-note">[solo acoustic guitar — Saba opening, vast and celestial, a gate of light opening in the heavens, very slow, barely audible first notes like stars appearing] Gitarre: Saba-Maqam öffnet sich wie ein himmlisches Tor — unendlich weit, kaum hörbare erste Töne wie Sterne, die erscheinen.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ,</span>
+          <span class="line">מְטַטְרוֹן — שַׂר הַפָּנִים — יוֹשֵׁב וְכוֹתֵב,</span>
+          <span class="line">זְכוּיוֹת יִשְׂרָאֵל — בְּסֵפֶר שֶׁל מַעְלָה,</span>
+          <span class="line">וּמָשִׁיחַ בֶּן דָּוִד — מְחַכֶּה לַשַּׁעַר.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — siehe, ich sende einen Engel vor dir her,</span>
+          <span class="line">Metatron — Fürst des Angesichts — sitzt und schreibt,</span>
+          <span class="line">die Verdienste Israels — in das Buch der Höhe,</span>
+          <span class="line">und Mashiach ben David — wartet am Tor.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BEIT ALEF -->
+    <div class="section-block">
+      <div class="section-label">בֵּית א — חֲנוֹךְ שֶׁנֶּהְפַּךְ</div>
+      <div class="instrument-note">[acoustic guitar — Saba ascending, Chanoch transformed into Metatron, human becoming angelic] Gitarre: Saba aufsteigend — Chanoch wird zu Metatron verwandelt, das Menschliche wird himmlisch.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">חֲנוֹךְ הִתְהַלֵּךְ — אֶת הָאֱלֹהִים,</span>
+          <span class="line">וְאֵינֶנּוּ — כִּי לָקַח אֹתוֹ אֱלֹהִים,</span>
+          <span class="line">נֶהְפַּךְ לְמְטַטְרוֹן — נַעַר שֶׁל הַמָּקוֹם,</span>
+          <span class="line">שְׁמוֹ כְּשֵׁם רַבּוֹ — כִּי שְׁמִי בְּקִרְבּוֹ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Chanoch wandelte — mit Gott,</span>
+          <span class="line">und war nicht mehr — denn Gott nahm ihn,</span>
+          <span class="line">verwandelt zu Metatron — Diener des Ortes,</span>
+          <span class="line">sein Name wie der Name seines Herrn — denn Mein Name ist in ihm.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BEIT BET -->
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — מָשִׁיחַ עוֹמֵד בַּשַּׁעַר</div>
+      <div class="instrument-note">[acoustic guitar — Saba shifting to gold-warmth, Mashiach stands at the gate, waiting for the merit of Torah study] Gitarre: Saba wandelt sich zu goldener Wärme — Mashiach steht am Tor, wartet auf das Verdienst des Torah-Studiums.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">וּמָשִׁיחַ בֶּן דָּוִד — עוֹמֵד בְּשַׁעֲרֵי רוֹמִי,</span>
+          <span class="line">בֵּין הָעֲנִיִּים — מְחַכֶּה לִקְרִיאָה,</span>
+          <span class="line">מְטַטְרוֹן כּוֹתֵב — כׇּל שָׁעָה שֶׁל לִמּוּד,</span>
+          <span class="line">כׇּל הֲלָכָה שֶׁנִּלְמְדָה — מְקָרֶבֶת אֶת הַגְּאֻלָּה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Und Mashiach ben David — steht an den Toren Roms,</span>
+          <span class="line">unter den Armen — wartet er auf den Ruf,</span>
+          <span class="line">Metatron schreibt — jede Stunde des Studiums,</span>
+          <span class="line">jede Halacha, die gelernt wird — bringt die Erlösung näher.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PIZMON -->
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · pp · p · mf</div>
+      <div class="refrain-box">
+        <div class="instrument-note">[acoustic guitar — Saba refrain, growing from whisper to proclamation, the gate opening wider, pp → p → mf] Gitarre: Saba-Thema — vom Flüstern zur Verkündigung, das Tor öffnet sich weiter.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">מְטַטְרוֹן — כּוֹתֵב בַּשָּׁמַיִם,</span>
+            <span class="line">מָשִׁיחַ — מְחַכֶּה בָּאָרֶץ,</span>
+            <span class="line">הִלְכְתָא לִמְשִׁיחָא — הַדֶּרֶךְ נִפְתַּחַת,</span>
+            <span class="line">אֲדֹנָי — שְׁלַח טָהֳרָה לָעוֹלָם.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Metatron — schreibt im Himmel,</span>
+            <span class="line">Mashiach — wartet auf Erden,</span>
+            <span class="line">Hilchata LeMeshicha — der Weg öffnet sich,</span>
+            <span class="line">Adonai — sende Reinheit in die Welt.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GESHER -->
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — הַשַּׁעַר בֵּין שָׁמַיִם לָאָרֶץ</div>
+      <div class="bridge-box">
+        <div class="instrument-note">[acoustic guitar — Saba meets golden Rast undertone, the bridge between heaven and earth, Metatron descends, Mashiach ascends, they meet at the gate of Taharah] Gitarre: Saba trifft goldenen Rast-Unterton — Metatron steigt herab, Mashiach steigt auf, sie treffen sich am Tor der Taharah.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">מְטַטְרוֹן — יוֹרֵד מִן הַכִּסֵּא,</span>
+            <span class="line">מָשִׁיחַ — עוֹלֶה מִן הַשְּׁעָרִים,</span>
+            <span class="line">נִפְגָּשִׁים — בְּשַׁעַר הַטָּהֳרָה,</span>
+            <span class="line">מַלְאָךְ וּמֶלֶךְ — פּוֹתְחִים אֶת הַדֶּרֶךְ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Metatron — steigt herab vom Thron,</span>
+            <span class="line">Mashiach — steigt auf von den Toren,</span>
+            <span class="line">sie treffen sich — am Tor der Reinheit,</span>
+            <span class="line">Engel und König — öffnen den Weg.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TIKKUN -->
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן — לִמּוּד הִלְכוֹת טֻמְאָה וְטָהֳרָה כְּהֲכָנָה לַמָּשִׁיחַ</div>
+        <div class="tikkun-title-de">Tikkun — Das Studium der Reinheitsgesetze als Vorbereitung auf den Mashiach</div>
+        <div class="tikkun-src">חֲגִיגָה ט״ו:א׳ · סַנְהֶדְרִין ל״ח:ב׳ · שְׁמוֹת כ״ג:כ׳–כ״א · בְּרֵאשִׁית ה:כ״ד · זוֹהַר בְּרֵאשִׁית ל״ז:א׳ · רמח״ל דרך ה׳ ב:ה · רשש נהר שלום · שַׁבָּת ל״א:א׳ · חפץ חיים ליקוטי הלכות</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Talmud Chagigah 15a lehrt: Metatron <em>sitzt und schreibt die Verdienste Israels</em> — jede Stunde des Torah-Studiums wird im himmlischen Buch verzeichnet. Talmud Sanhedrin 38b: <em>Sein Name ist wie der Name seines Herrn</em> — „Ki Shemi beKirbo" (Shemot 23:21). Bereishit 5:24: Chanoch wandelte mit Gott — nach der Tradition wurde er zu Metatron verwandelt. Ramchal (Derech Hashem 2:5) lehrt über die Hierarchie der himmlischen Wesen: <em>Metatron als höchster Mittler</em> zwischen den Welten. Rashash (Nahar Shalom) lehrt: Die Kavanot des Gebets steigen <em>durch die Engel auf</em> — Metatron als der höchste Kanal. Ben Ish Chai (Shanah Rishona, Lech Lecha) erklärt: Chanoch ist das Modell für <em>die Verwandlung des Physischen ins Geistige</em> — die Arbeit, die Mashiach vollenden wird.
+        <br><br>
+        Der Chafetz Chaim mahnte: Man muss <em>Hilchot Kodashim und Tohorot lernen</em>, um für die messianische Zeit vorbereitet zu sein. Der Talmud (Shabbat 31a) fragt: <em>„Tzafita liYeshua?"</em> — „Hast du auf die Erlösung gehofft?" Dieses Lied antwortet: Ja — und das Studium der Reinheitsgesetze ist <em>die konkreteste Form dieser Hoffnung</em>.
+        <br><br>
+        <strong>Praktische Handlung:</strong> Widme jeden Tag eine feste Zeit dem Studium von Hilchot Tumah und Taharah — selbst wenn nur wenige Minuten. Sage vor dem Studium: „Adonai, ich lerne diese Halachot als Vorbereitung auf die Geulah. Metatron, Sar HaPanim, schreibe dieses Verdienst in das Buch der Höhe. Mashiach ben David, möge mein Studium den Tag deines Kommens beschleunigen." Sephardische Praxis: Nach dem Studium sage das Kaddish D'Rabbanan — denn jedes Torah-Studium verdient die Heiligung des Namens.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag met">מְטַטְרוֹן</span>
+        <span class="tikkun-tag msh">מָשִׁיחַ בֶּן דָּוִד</span>
+        <span class="tikkun-tag met">שַׂר הַפָּנִים</span>
+        <span class="tikkun-tag msh">צִפִּיָּה לִישׁוּעָה</span>
+        <span class="tikkun-tag met">זְכוּיוֹת יִשְׂרָאֵל</span>
+      </div>
+    </div>
+
+    <!-- SHIA -->
+    <div class="section-block">
+      <div class="section-label">שִׁיא — mf · הַשַּׁעַר נִפְתָּח</div>
+      <div class="climax-box">
+        <div class="instrument-note">[acoustic guitar — full Saba chord mf, the gate of purity swings open, Metatron and Mashiach together, celestial and earthly power united] Gitarre: Voller Saba-Akkord, mf — das Tor der Reinheit schwingt auf, Metatron und Mashiach vereint, himmlische und irdische Kraft als eins.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">מְטַטְרוֹן! — שַׂר הַפָּנִים! — כּוֹתֵב!</span>
+            <span class="line">מָשִׁיחַ! — בֶּן דָּוִד! — בָּא!</span>
+            <span class="line">הַשַּׁעַר! — נִפְתָּח! — הַטָּהֳרָה! — חוֹזֶרֶת!</span>
+            <span class="line">אֲדֹנָי! — שְׁלַח! — גְּאֻלָּה!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Metatron! — Fürst des Angesichts! — Schreibt!</span>
+            <span class="line">Mashiach! — Ben David! — Kommt!</span>
+            <span class="line">Das Tor! — Öffnet sich! — Reinheit! — Kehrt zurück!</span>
+            <span class="line">Adonai! — Sende! — Erlösung!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CODA -->
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — דְּמָמָה שֶׁל צִפִּיָּה</div>
+      <div class="coda-box">
+        <div class="instrument-note">[acoustic guitar — Saba dissolving into starlight, the waiting continues, but now with hope, barely audible harmonics like celestial writing] Gitarre: Saba löst sich in Sternenlicht auf — das Warten geht weiter, aber nun mit Hoffnung, kaum hörbare Obertöne wie himmlisches Schreiben.</div>
+        <div class="coda-whisper">
+          <strong class="met">מְטַטְרוֹן</strong> — <span class="met">כּוֹתֵב</span> — <strong class="msh">מָשִׁיחַ</strong> — <span class="msh">מְחַכֶּה</span> — <strong class="met">הַשַּׁעַר</strong> — <span class="msh">נִפְתָּח</span> — <strong class="met">אֲדֹנָי</strong></div></div></div><div class="scenarios-section"><div class="scenarios-grid"><div class="scenario-card">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="footer">
+    <div class="footer-world">מְטַטְרוֹן וּמָשִׁיחַ · שִׁיר פְּתִיחָה</div>
+    <div class="footer-chain">כֶּתֶר · מַקָּם סַבָּא · שַׂר הַפָּנִים וּמָשִׁיחַ בֶּן דָּוִד</div>
+    <div class="footer-de">
+      Sephardische Autorität · Maqam-Tradition: Aleppo, Jerusalem ·
+      Instrument: Akustische Gitarre (geerdet in physischer Reinheitspraxis) ·
+      Quellen: Talmud Bavli (Chagigah 15a, Sanhedrin 38b, Shabbat 31a),
+      Torah (Bereishit 5:24, Shemot 23:20-21), Zohar (Bereishit 37a),
+      Ramchal (Derech Hashem 2:5), Rashash (Nahar Shalom),
+      Ben Ish Chai (Shanah Rishona, Lech Lecha), Chafetz Chaim (Likutei Halachot) ·
+      Nussach Zadoq · Erstellt April 2026
+      <br><br>
+      <em>Einleitungslied zum gesamten Hilchata-LeMeshicha-Zyklus.
+      Metatron als himmlischer Schreiber · Mashiach ben David als irdischer Erlöser ·
+      Das Studium der Reinheitsgesetze als Weg zur Geulah.</em>
+    </div>
+    <div class="footer-amen">בָּרוּךְ אַתָּה אֲדֹנָי — שְׁלַח טָהֳרָה לָעוֹלָם — אָמֵן וְאָמֵן</div>
+  </div>
+
+</div>
+
+
+</body></html>

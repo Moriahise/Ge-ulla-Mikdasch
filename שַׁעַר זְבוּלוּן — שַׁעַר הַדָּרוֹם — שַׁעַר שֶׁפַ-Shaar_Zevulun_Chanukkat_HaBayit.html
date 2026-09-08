@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ — שַׁעַר זְבוּלוּן · נֻסַּח זְבוּלוּן · מַקָּם רָסְט</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ — שַׁעַר זְבוּלוּן
+   נֻסַּח זְבוּלוּן · מַקָּם רָסְט · הוֹד שֶׁבְּחָכְמָה
+   Dankeslied zur Tempeleinweihung — Das Tor Sebulons
+   Farben: Saphir-Meeresblau · Weißer Marmor · Meeressonne-Gold
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  --bg:          #020508;
+  --deep:        #03080F;
+  --layer:       #050C16;
+  --card:        #030710;
+
+  /* ── SAPHIR-MEER — Zebulon ── */
+  --sap:         #1050A0;
+  --sap-lt:      #2880D0;
+  --sap-vlt:     #60B0F0;
+  --sap-dim:     #040A18;
+  --sap-bg:      rgba(16,80,160,.08);
+  --sap-bdr:     rgba(16,80,160,.34);
+  --sap-glow:    rgba(40,128,208,.20);
+
+  /* ── MEERESSONNE-GOLD ── */
+  --sun:         #9A8010;
+  --sun-lt:      #C8A820;
+  --sun-vlt:     #E8C840;
+  --sun-bg:      rgba(154,128,16,.06);
+  --sun-bdr:     rgba(154,128,16,.26);
+
+  /* ── WEISSER MARMOR — Akzent ── */
+  --mar:         #B0C8E0;
+  --mar-lt:      #D4E8F8;
+  --mar-vlt:     #EEF6FF;
+
+  /* ── TIKKUN ── */
+  --tik:         #083068;
+  --tik-lt:      #2060B8;
+  --tik-bg:      rgba(8,48,104,.12);
+  --tik-bdr:     rgba(8,48,104,.36);
+
+  /* ── Schrift ── */
+  --ivory:       #E8F2FC;
+  --ivory-lt:    #F2F8FF;
+  --ivory-dim:   #7898B8;
+  --silver:      #A0B8D0;
+  --silver-dim:  #304860;
+  --text:        #506880;
+
+  /* Sefira */
+  --hod:         #7040B8;
+  --netzach:     #387838;
+  --tiferet:     #C8A010;
+  --chochma:     #4870D8;
+
+  /* Maqam Rast — open, warm, sea */
+  --rast:        #208870;
+  --rast-lt:     #30B898;
+  --rast-vlt:    #60D8B8;
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--bg);
+  color:var(--silver);
+  font-family:'EB Garamond',serif;
+  overflow-x:hidden;
+  line-height:1.88;
+}
+
+/* ── ATMOSPHÄRE: Meerestor — Saphir, Marmor, Morgensonne auf Wasser ── */
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(ellipse at 22%  6%,  rgba(16,80,160,.22)   0%,transparent 52%),
+    radial-gradient(ellipse at 82% 12%,  rgba(154,128,16,.10)  0%,transparent 46%),
+    radial-gradient(ellipse at  4% 70%,  rgba(16,80,160,.10)   0%,transparent 44%),
+    radial-gradient(ellipse at 88% 74%,  rgba(32,136,112,.08)  0%,transparent 42%),
+    radial-gradient(ellipse at 50% 50%,  rgba(2,5,8,.95)       0%,transparent 72%);
+}
+body::after{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    radial-gradient(1px   1px   at  4%  6%,  rgba(160,200,240,.55) 0%,transparent 100%),
+    radial-gradient(2px   2px   at 38%  3%,  rgba(40,128,208,.58)  0%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 80%  8%,  rgba(200,168,32,.48)  0%,transparent 100%),
+    radial-gradient(1px   1px   at 14% 34%,  rgba(32,136,112,.28)  0%,transparent 100%),
+    radial-gradient(1px   1px   at 65% 47%,  rgba(40,128,208,.22)  0%,transparent 100%),
+    radial-gradient(2px   2px   at  7% 67%,  rgba(16,80,160,.40)   0%,transparent 100%),
+    radial-gradient(1px   1px   at 87% 77%,  rgba(160,200,240,.26) 0%,transparent 100%),
+    radial-gradient(1px   1px   at 31% 85%,  rgba(16,80,160,.18)   0%,transparent 100%),
+    radial-gradient(1px   1px   at 55%  4%,  rgba(200,168,32,.34)  0%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 93% 43%,  rgba(40,128,208,.20)  0%,transparent 100%);
+}
+
+.wrap{
+  position:relative;z-index:1;
+  max-width:1020px;margin:0 auto;
+  padding:60px 40px 120px;
+}
+
+/* ── NAV ── */
+.nav{
+  position:sticky;top:0;z-index:200;
+  background:rgba(2,5,8,.97);
+  backdrop-filter:blur(22px);
+  border-bottom:1px solid rgba(16,80,160,.26);
+  display:flex;align-items:stretch;
+  overflow-x:auto;scrollbar-width:none;
+}
+.nav::-webkit-scrollbar{display:none;}
+.nav-brand{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:12px 24px;border-right:1px solid rgba(16,80,160,.20);
+  flex-shrink:0;gap:2px;
+}
+.nav-brand-main{
+  font-family:'Frank Ruhl Libre',serif;font-size:.88em;font-weight:700;
+  color:var(--sap-lt);letter-spacing:.06em;direction:rtl;white-space:nowrap;
+}
+.nav-brand-sub{
+  font-family:'Cormorant Garamond',serif;font-size:.60em;letter-spacing:.18em;
+  color:var(--sun-lt);text-transform:uppercase;white-space:nowrap;
+}
+.nav-link{
+  display:flex;align-items:center;gap:7px;padding:0 18px;
+  font-family:'Frank Ruhl Libre',serif;font-size:.72em;font-weight:700;
+  color:var(--ivory-dim);text-decoration:none;letter-spacing:.10em;
+  border-right:1px solid rgba(16,80,160,.10);white-space:nowrap;
+  transition:color .2s,background .2s;
+}
+.nav-link:hover,.nav-link.active{color:var(--sap-lt);background:rgba(16,80,160,.07);}
+.nav-num{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.1em;color:var(--sun-lt);
+}
+
+/* ── PAGE HEADER ── */
+.page-header{
+  text-align:center;margin-bottom:64px;
+  padding-bottom:48px;border-bottom:1px solid rgba(16,80,160,.14);
+}
+.eyebrow{
+  font-family:'Cormorant Garamond',serif;font-size:.76em;
+  letter-spacing:.28em;color:var(--sun-lt);text-transform:uppercase;
+  margin-bottom:18px;opacity:.85;
+}
+.page-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:2.9em;font-weight:900;
+  color:var(--sap-vlt);direction:rtl;line-height:1.12;letter-spacing:.04em;
+  text-shadow:0 0 60px rgba(16,80,160,.52),0 0 120px rgba(16,80,160,.22);
+  margin-bottom:8px;
+}
+.page-title-sub{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.3em;font-weight:700;
+  color:var(--sap-lt);direction:rtl;margin-bottom:14px;letter-spacing:.06em;
+}
+.page-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.10em;color:var(--ivory-dim);letter-spacing:.06em;margin-bottom:28px;
+}
+.page-desc{
+  font-size:.94em;color:var(--text);max-width:660px;margin:0 auto 32px;
+  line-height:2.0;text-align:center;
+}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--rast-lt);}
+
+/* ── SOURCE CORRECTION ── */
+.correction-note{
+  margin:0 auto 42px;max-width:680px;
+  border:1px solid rgba(40,128,208,.28);
+  padding:14px 22px;background:rgba(16,80,160,.05);
+  font-family:'Cormorant Garamond',serif;font-size:.78em;
+  color:var(--sap-lt);font-style:italic;line-height:1.78;position:relative;
+}
+.correction-note::before{
+  content:'⚠ Quellenkorrektur — Source Correction';
+  display:block;font-size:.88em;letter-spacing:.12em;
+  color:var(--sun-lt);margin-bottom:6px;font-style:normal;
+}
+
+/* ── NUSACH BOX ── */
+.nusach-box{
+  margin:0 auto 52px;max-width:720px;
+  border:1px solid rgba(16,80,160,.32);
+  padding:26px 32px;
+  background:linear-gradient(135deg,rgba(16,80,160,.08),rgba(154,128,16,.04));
+  position:relative;
+}
+.nusach-box::before{
+  content:'נֻסַּח זְבוּלוּן — Nusach Zevulun';
+  position:absolute;top:-10px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--sap-lt);
+  letter-spacing:.16em;font-family:'Frank Ruhl Libre',serif;
+}
+.nusach-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:.96em;font-weight:700;
+  color:var(--sap-vlt);direction:rtl;line-height:1.88;margin-bottom:12px;text-align:right;
+}
+.nusach-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.82em;color:var(--ivory-dim);line-height:1.84;
+}
+
+/* ── SUNO BOX ── */
+.suno-box{
+  border:1px solid rgba(16,80,160,.22);padding:22px 30px;
+  margin-bottom:52px;background:rgba(16,80,160,.04);
+}
+.suno-title{
+  font-family:'Cormorant Garamond',serif;font-size:.72em;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--sap-lt);margin-bottom:14px;
+}
+.suno-body{
+  font-family:'EB Garamond',serif;font-size:.84em;color:var(--text);line-height:1.92;
+}
+.suno-body strong{color:var(--ivory-dim);}
+
+/* ── SONG SECTION ── */
+.song-section{
+  margin-bottom:80px;padding:44px 0 0;
+  border-top:2px solid rgba(16,80,160,.22);
+}
+.song-header{
+  display:grid;grid-template-columns:80px 1fr auto;
+  align-items:start;gap:24px;margin-bottom:42px;
+}
+.song-num{
+  font-family:'Frank Ruhl Libre',serif;font-size:3.6em;font-weight:900;
+  color:rgba(16,80,160,.28);line-height:1;
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+}
+.snum-sefira{
+  font-size:.26em;font-weight:700;color:var(--sun-lt);
+  letter-spacing:.12em;direction:rtl;
+}
+.song-meta{display:flex;flex-direction:column;gap:6px;}
+.sefira-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.74em;font-weight:700;
+  color:var(--sap-lt);direction:rtl;letter-spacing:.08em;
+}
+.maqam-badge{
+  font-family:'Cormorant Garamond',serif;font-size:.76em;font-style:italic;
+  color:var(--rast-lt);letter-spacing:.05em;
+}
+.song-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.7em;font-weight:900;
+  color:var(--sap-vlt);direction:rtl;letter-spacing:.04em;
+  text-shadow:0 0 40px rgba(16,80,160,.40);
+}
+.song-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.84em;color:var(--ivory-dim);
+}
+.source-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.65em;
+  color:var(--sun-lt);border:1px solid rgba(154,128,16,.28);
+  padding:6px 14px;background:rgba(154,128,16,.05);
+  direction:rtl;text-align:right;line-height:1.7;flex-shrink:0;align-self:start;
+}
+.source-badge-de{
+  display:block;font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.88em;color:var(--ivory-dim);direction:ltr;text-align:left;
+  margin-top:3px;opacity:.75;
+}
+
+/* ── SONG BODY ── */
+.song-body{display:flex;flex-direction:column;gap:32px;}
+
+.section-block{
+  padding:28px 32px;
+  border:1px solid rgba(16,80,160,.12);
+  background:rgba(2,5,8,.65);
+  position:relative;overflow:hidden;
+}
+.section-block::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--sap),transparent);
+  opacity:.30;
+}
+.section-label{
+  font-family:'Cormorant Garamond',serif;font-size:.68em;
+  letter-spacing:.16em;color:var(--sun-lt);opacity:.72;
+  margin-bottom:14px;font-style:italic;direction:ltr;text-align:left;
+}
+.kinnor-note{
+  font-family:'Cormorant Garamond',serif;font-size:.76em;
+  color:var(--rast-lt);font-style:italic;margin-bottom:18px;
+  padding:10px 16px;border-left:2px solid rgba(32,136,112,.30);
+  background:rgba(32,136,112,.04);line-height:1.78;opacity:.88;
+}
+
+/* ── LYRICS ── */
+.lyrics-block{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px 40px;align-items:start;
+}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:4px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(16,80,160,.14);padding-left:28px;}
+.lyrics-he .line{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.06em;
+  color:var(--ivory);line-height:1.78;
+}
+.lyrics-de .line{
+  font-family:'EB Garamond',serif;font-size:.90em;
+  color:var(--ivory-dim);line-height:1.84;font-style:italic;
+}
+
+/* ── REFRAIN BOX ── */
+.refrain-box{
+  border:1px solid rgba(40,128,208,.26);
+  padding:22px 28px;
+  background:linear-gradient(135deg,rgba(16,80,160,.10),rgba(154,128,16,.04));
+  position:relative;
+}
+.refrain-box::before{
+  content:'REFRAIN — 3× · pp · mf · forte';
+  position:absolute;top:-10px;right:18px;background:var(--bg);
+  padding:0 10px;font-size:.58em;color:var(--sap-lt);
+  letter-spacing:.16em;font-family:'Frank Ruhl Libre',serif;
+}
+.refrain-box .lyrics-he .line{
+  color:var(--sap-vlt);font-size:1.10em;font-weight:700;
+}
+
+/* ── BRIDGE BOX ── */
+.bridge-box{
+  border:1px solid rgba(154,128,16,.22);
+  padding:20px 26px;background:rgba(154,128,16,.04);position:relative;
+}
+.bridge-box::before{
+  content:'BRIDGE — Übergang';
+  position:absolute;top:-10px;right:16px;background:var(--bg);
+  padding:0 10px;font-size:.58em;color:var(--sun-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+
+/* ── CLIMAX BOX ── */
+.climax-box{
+  border:1px solid rgba(232,200,64,.24);
+  padding:22px 28px;
+  background:linear-gradient(135deg,rgba(154,128,16,.10),rgba(16,80,160,.06));
+  position:relative;
+}
+.climax-box::before{
+  content:'CLIMAX — forte';
+  position:absolute;top:-10px;right:16px;background:var(--bg);
+  padding:0 10px;font-size:.58em;color:var(--sun-vlt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.climax-box .lyrics-he .line{
+  color:var(--sun-vlt);font-size:1.12em;font-weight:700;
+}
+
+/* ── KODA BOX ── */
+.koda-box{
+  border:1px solid rgba(16,80,160,.20);
+  padding:20px 26px;background:rgba(2,5,8,.80);
+  position:relative;opacity:.92;
+}
+.koda-box::before{
+  content:'CODA — ppp';
+  position:absolute;top:-10px;right:16px;background:var(--bg);
+  padding:0 10px;font-size:.58em;color:var(--rast-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.koda-box .lyrics-he .line{
+  color:var(--rast-vlt);font-style:italic;
+}
+
+/* ── TIKKUN BOX ── */
+.tikkun-box{
+  border:1px solid rgba(16,80,160,.36);
+  padding:28px 34px;
+  background:linear-gradient(135deg,rgba(8,48,104,.14),rgba(154,128,16,.04));
+  position:relative;margin-top:10px;
+}
+.tikkun-box::before{
+  content:'מַעֲשֵׂה הַתִּיקּוּן — Die Tikkun-Handlung · נֻסַּח זְבוּלוּן';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--sap-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.tikkun-header{
+  display:flex;align-items:flex-start;justify-content:space-between;
+  margin-bottom:18px;padding-bottom:14px;
+  border-bottom:1px solid rgba(16,80,160,.18);gap:18px;flex-wrap:wrap;
+}
+.tikkun-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:.96em;font-weight:700;
+  color:var(--sap-lt);direction:rtl;
+}
+.tikkun-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.76em;color:var(--sap-lt);display:block;margin-top:3px;opacity:.72;
+}
+.tikkun-src{
+  font-family:'Frank Ruhl Libre',serif;font-size:.65em;
+  color:var(--sun-lt);border:1px solid rgba(154,128,16,.28);
+  padding:4px 12px;background:rgba(154,128,16,.05);
+  direction:rtl;white-space:nowrap;flex-shrink:0;font-style:italic;
+}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;}
+.mitzva-tag{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;
+  color:var(--sap-lt);border:1px solid rgba(16,80,160,.28);
+  padding:3px 11px;background:rgba(16,80,160,.05);direction:rtl;
+}
+.piyut-ref{
+  margin-top:16px;padding:12px 18px;
+  background:rgba(154,128,16,.04);border-left:2px solid rgba(154,128,16,.26);
+  font-family:'Frank Ruhl Libre',serif;font-size:.78em;
+  color:var(--sun-vlt);direction:rtl;line-height:1.72;font-style:italic;
+}
+.piyut-ref-label{
+  font-family:'Cormorant Garamond',serif;font-size:.82em;
+  color:var(--sun-lt);letter-spacing:.10em;display:block;margin-bottom:4px;direction:ltr;
+}
+
+/* ── SCENARIOS ── */
+.scenarios-section{
+  margin-top:48px;padding-top:40px;border-top:1px solid rgba(16,80,160,.10);
+}
+.scenarios-title{
+  font-family:'Frank Ruhl Libre',serif;font-size:1em;font-weight:700;
+  color:var(--sap-lt);direction:rtl;text-align:right;margin-bottom:22px;
+}
+.scenarios-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.scenario-card{
+  border:1px solid;padding:20px 22px;
+  background:rgba(2,5,8,.65);position:relative;overflow:hidden;
+}
+.scenario-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;}
+.sc1{border-color:rgba(16,80,160,.24);}  .sc1::before{background:linear-gradient(90deg,var(--sap),transparent);}
+.sc2{border-color:rgba(154,128,16,.20);} .sc2::before{background:linear-gradient(90deg,var(--sun),transparent);}
+.sc3{border-color:rgba(32,136,112,.22);} .sc3::before{background:linear-gradient(90deg,var(--rast),transparent);}
+.sc4{border-color:rgba(50,60,80,.18);}   .sc4::before{background:linear-gradient(90deg,var(--silver-dim),transparent);}
+.sc-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.62em;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px;opacity:.65;}
+.sc1 .sc-num{color:var(--sap-lt);}  .sc2 .sc-num{color:var(--sun-lt);}
+.sc3 .sc-num{color:var(--rast-lt);} .sc4 .sc-num{color:var(--silver-dim);}
+.sc-title-he{font-family:'Frank Ruhl Libre',serif;font-size:.92em;font-weight:700;direction:rtl;margin-bottom:2px;}
+.sc1 .sc-title-he{color:var(--sap-lt);}   .sc2 .sc-title-he{color:var(--sun-lt);}
+.sc3 .sc-title-he{color:var(--rast-vlt);} .sc4 .sc-title-he{color:var(--silver);}
+.sc-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.74em;color:var(--silver-dim);margin-bottom:10px;}
+.sc-body{font-size:.87em;color:var(--text);line-height:1.84;}
+.sc-body strong{color:var(--ivory-dim);}
+.key-moment{margin-top:10px;padding:8px 14px;border-left:2px solid;background:rgba(255,255,255,.02);font-size:.85em;font-style:italic;color:var(--ivory-dim);}
+.sc1 .key-moment{border-left-color:var(--sap);}  .sc2 .key-moment{border-left-color:var(--sun);}
+.sc3 .key-moment{border-left-color:var(--rast);} .sc4 .key-moment{border-left-color:var(--silver-dim);}
+.reaction{margin-top:9px;font-size:.83em;color:var(--silver-dim);border-top:1px solid rgba(16,80,160,.07);padding-top:8px;}
+.reaction strong{color:var(--ivory-lt);font-family:'Frank Ruhl Libre',serif;}
+
+/* ── ORNAMENT ── */
+.ornament{display:flex;align-items:center;gap:18px;margin:54px 0 44px;}
+.ornament-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(16,80,160,.34),transparent);}
+.ornament-star{color:var(--sap-lt);font-size:.65em;letter-spacing:.5em;opacity:.40;}
+
+/* ── FOOTER ── */
+.footer{text-align:center;margin-top:90px;padding-top:60px;border-top:1px solid rgba(16,80,160,.12);}
+.footer-world{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.4em;font-weight:900;
+  color:var(--sap-vlt);direction:rtl;letter-spacing:.08em;
+  text-shadow:0 0 50px rgba(16,80,160,.48);margin-bottom:14px;
+}
+.footer-chain{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.84em;color:var(--silver-dim);letter-spacing:.12em;margin-bottom:26px;
+}
+.footer-de{font-size:.88em;color:var(--text);line-height:1.9;max-width:580px;margin:0 auto 32px;}
+.footer-de strong{color:var(--ivory-dim);}
+.footer-sources{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;
+  color:var(--silver-dim);direction:rtl;text-align:center;
+  max-width:720px;margin:0 auto 32px;line-height:1.9;
+  border:1px solid rgba(154,128,16,.14);padding:18px 24px;background:rgba(154,128,16,.03);
+}
+
+@media(max-width:720px){
+  .wrap{padding:48px 20px 100px;}
+  .song-header{grid-template-columns:64px 1fr;gap:14px;}
+  .source-badge{display:none;}
+  .lyrics-block{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(16,80,160,.08);padding-top:14px;margin-top:8px;}
+  .scenarios-grid{grid-template-columns:1fr;}
+  .page-title-he{font-size:2.1em;}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     STICKY NAV
+     ══════════════════════════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">שַׁעַר זְבוּלוּן — חֲנֻכַּת הַמִּקְדָּשׁ</span>
+    <span class="nav-brand-sub">NUSACH ZEVULUN · MAQAM RAST · HOD SHEBECHOCHMA</span>
+  </div>
+  <a class="nav-link active" href="#song-main"><span class="nav-num">שִׁיר</span> שַׁעַר זְבוּלוּן</a>
+  <a class="nav-link" href="#tikkun"><span class="nav-num">תִּיקּוּן</span> שֶׁפַע יַמִּים</a>
+  <a class="nav-link" href="#scenarios"><span class="nav-num">תַּרְחִישִׁים</span> אַרְבָּעָה</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════════════════════════════════════════════════
+     PAGE HEADER
+     ══════════════════════════════════════════════════════════ -->
+<header class="page-header">
+  <div class="eyebrow">יְחֶזְקֵאל מח:לג · בְּרֵאשִׁית מט:יג · דְּבָרִים לג:יח–יט · שְׁמוֹת כד:י · בְּרֵאשִׁית רַבָּה צט:ט</div>
+  <div class="page-title-he">שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ</div>
+  <div class="page-title-sub">שַׁעַר זְבוּלוּן — שַׁעַר הַדָּרוֹם — שַׁעַר שֶׁפַע הַיָּמִּים</div>
+  <div class="page-title-de">Dankeslied zur Tempeleinweihung · Das Tor Sebulons · Das Südtor · Das Tor der Fülle des Meeres</div>
+  <p class="page-desc">
+    שַׁעַר זְבוּלוּן עוֹמֵד בַּחוֹמָה הַדְּרוֹמִית — שָׁם שֶׁהַסַּפִּיר מֵאִיר בְּאוֹר הַדָּרוֹם.
+    יְחֶזְקֵאל מח:לג: שִׁמְעוֹן, יִשָּׂשכָר, זְבוּלוּן — שְׁלֹשָׁה שַׁעֲרֵי הַדָּרוֹם.
+    זְבוּלוּן — הַסּוֹחֵר, הַמַּלָּח, הַמְּחַיֶּה — תּוֹמֵךְ אֶת יִשָּׂשכָר הַלּוֹמֵד.<br><br>
+    <strong>נֻסַּח זְבוּלוּן</strong> הוּא קוֹל הַשֶּׁפַע הַמְּקֻדָּשׁ:
+    <em>מַקָּם רָסְט</em> — פָּתוּחַ, חַמִּים, מָלֵא אוֹר — קוֹל הַיָּם שֶׁנּוֹשֵׂא מַשָּׂא קָדוֹשׁ.
+    מַה שֶּׁנִּרְאֶה כְּמִסְחָר — הוּא תּוֹרָה.
+    מַה שֶּׁנִּרְאֶה כִּנְסִיעָה — הוּא עֲלִיָּה.</p></header>
+
+<!-- ══════════════════════════════════════════════════════════
+     NUSACH ZEVULUN
+     ══════════════════════════════════════════════════════════ -->
+<div class="nusach-box">
+  <div class="nusach-he">
+    שֶׁפַע יַמִּים מְקֻדָּשׁ — מִסְחָר שֶׁהוּא תּוֹרָה — נֻסַּח זְבוּלוּן ·
+    מַקָּם רָסְט — פָּתוּחַ וְחַמִּים כְּמוֹ שֶׁמֶשׁ עַל הַמַּיִם — קוֹל הַהוֹדָיָה הָרְחָבָה ·
+    שַׁעַר הַדָּרוֹם — שָׁם הַיָּם פּוֹגֵשׁ אֶת הַקֹּדֶשׁ.
+  </div>
+  <div class="nusach-de">
+    Nusach Zevulun trägt die Qualität der geheiligten Fülle: Maqam Rast —
+    warm, offen, hell wie Morgensonne auf dem Wasser — ist der Maqam des
+    freudigen Empfangens, der aufgetanen Hände. In der sephardischen Bakashot-Tradition
+    wird Rast für Hallel-nahe Piyutim und Danklieder verwendet.
+    Die Einheit von Zevulun und Issachar (Bereishit Rabbah 99:9) ist das theologische Herz:
+    der Kaufmann, der den Gelehrten trägt — das Meer, das die Torah füttert.
+    Hod shebeChochma: die Pracht des Wissens, das sich in die Welt ergießt.</div></div>
+
+<!-- ══════════════════════════════════════════════════════════
+     שִׁיר — שַׁעַר זְבוּלוּן
+     ══════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-main">
+
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">שַׁעַר</span>
+      ז
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">שַׁעַר זְבוּלוּן · הוֹד שֶׁבְּחָכְמָה · שַׁעַר הַדָּרוֹם · חֲנֻכַּת הַמִּקְדָּשׁ</span>
+      <span class="maqam-badge">Maqam Rast · Warm Expansive Open Mode · Maritime Abundance · Wave-Like Melodic Phrases · Sacred Commerce</span>
+      <span class="song-title-he">שֶׁפַע יַמִּים יִינָקוּ</span>
+      <span class="song-title-de">Die Fülle der Meere nähren sie — Zevulun · Meereshändler · Tempel-Einweihung · Heiligung des Alltags</span>
+    </div>
+    <div class="source-badge">
+      יְחֶזְקֵאל מח:לג · דְּבָרִים לג:יט
+      <span class="source-badge-de">Ezechiel 48:33 · Deuteronomium 33:18–19 · Genesis 49:13</span>
+    </div>
+  </div>
+
+  <div class="song-body">
+
+    <!-- ── 1. OPENING ── -->
+    <div class="section-block">
+      <div class="section-label">[OPENING — Adonai — single kinnor open string, ppp, warm — the southern gate stands in midday light, sapphire lapis threshold shimmering like water, white marble catching the sun]</div>
+      <div class="kinnor-note">כִּנּוֹר: מֵיתָר פָּתוּחַ יָחִיד, ppp, רָסְט — כְּמוֹ שֶׁמֶשׁ שֶׁנוֹגַעַת בַּמַּיִם לָרִאשׁוֹנָה. הַמַּקָּם רָסְט פָּתוּחַ כְּיָם: אֵין בּוֹ מֶתַח, רַק הַזְּמִינוּת שֶׁל מִי שֶׁמְּחַכֶּה לְקַבֵּל. שַׁעַר הַדָּרוֹם נוֹצֵץ — הַסַּפִּיר שֶׁל הַמַּפְתָּן כְּמַיִם עֲמֻקִּים — וְהַקּוֹל פּוֹתֵחַ בְּאֲדֹנָי כְּמִי שֶׁבָּא מִן הַיָּם וְרוֹאֶה אֶת הַמִּקְדָּשׁ לָרִאשׁוֹנָה.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — אֲדֹנָי —</span>
+          <span class="line">שַׁעַר הַדָּרוֹם — עוֹמֵד,</span>
+          <span class="line">סַפִּיר — בּוֹהֶקֶת כַּמַּיִם,</span>
+          <span class="line">חֲנֻכַּת הַבַּיִת — לָאֵל.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — Adonai —</span>
+          <span class="line">das Südtor — steht,</span>
+          <span class="line">Saphir — leuchtet wie Wasser,</span>
+          <span class="line">die Einweihung des Hauses — für Gott.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 2. VERSE I ── -->
+    <div class="section-block">
+      <div class="section-label">[VERSE I — Genesis 49:13 — Jacob's blessing: Zevulun dwells at the seashore, a haven for ships — Kinnor Rast pp, open flowing — the sea-road as a sacred road]</div>
+      <div class="kinnor-note">כִּנּוֹר: רָסְט אַרְפֶּגְ'יוֹ, פָּתוּחַ וְנִגָּר, pp — כְּגַלִּים קְטַנִּים בְּיוֹם שָׁקֵט. בִּרְכַּת יַעֲקֹב לִזְבוּלֻן קְצָרָה וּרְחָבָה: חוֹף יַמִּים — חוֹף אֳנִיּוֹת — יְרֵכוֹ עַל צִידוֹן. הַרָסְט נוֹשֵׂא אֶת הָרֹחַב הַזֶּה: כָּל מוֹד אַחֵר הָיָה מְצַמְצֵם — הָרָסְט מַרְחִיב. הַמֶּלִיסְמָה עַל „לְחוֹף" נִגְרֶרֶת כְּגַל.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">זְבוּלֻן — לְחוֹף יַמִּים יִשְׁכֹּן —</span>
+          <span class="line">וְהוּא — לְחוֹף אֳנִיּוֹת,</span>
+          <span class="line">דַּרְכּוֹ — בַּיָּם —</span>
+          <span class="line">דֶּרֶךְ — הַקֹּדֶשׁ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Sebulon — wohnt am Saum der Meere —</span>
+          <span class="line">er ist — ein Hafen der Schiffe,</span>
+          <span class="line">sein Weg — ist das Meer —</span>
+          <span class="line">der Weg — des Heiligen.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 3. VERSE II ── -->
+    <div class="section-block">
+      <div class="section-label">[VERSE II — Deuteronomy 33:18–19 · Exodus 24:10 — Moses' blessing: rejoice Zevulun in your going out, they draw nourishment from the sea's abundance · the sapphire beneath the Divine Throne — Kinnor Rast rising mf]</div>
+      <div class="kinnor-note">כִּנּוֹר: רָסְט מִתְרוֹמֵם, mf — הַמֵּיתָרִים עוֹלִים כְּמוֹ שֶׁמֶשׁ שֶׁמִּתְגַּבֶּרֶת. מֹשֶׁה מְבָרֵךְ זְבוּלֻן בִּשְׂמָחָה — שִׂמְחַת הַיְצִיאָה, לֹא רַק הַשִּׁיבָה. שֶׁפַע יַמִּים יִינָקוּ — הַיָּם עַצְמוֹ מֵינִיק אֶת הַתּוֹרָה. וּמִתַּחַת לַכִּסֵּא הָאֱלֹהִי — כְּמַרְאֵה סַפִּיר (שְׁמוֹת כד:י) — הַיָּם הָעֶלְיוֹן. מַה שֶּׁיֵּשׁ בַּיָּם הַתַּחְתּוֹן — הוּא תַּמְהִיל שֶׁל מַה שֶּׁיֵּשׁ בְּיָּם הָעֶלְיוֹן.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">שְׂמַח זְבוּלֻן — בְּצֵאתֶךָ —</span>
+          <span class="line">כִּי שֶׁפַע יַמִּים — יִינָקוּ,</span>
+          <span class="line">וּמִתַּחַת לַכִּסֵּא — סַפִּיר —</span>
+          <span class="line">יָם עֶלְיוֹן — מְחַיֶּה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Freue dich, Sebulon — in deinem Ausziehen —</span>
+          <span class="line">denn die Fülle der Meere — nährt euch,</span>
+          <span class="line">und unter dem Thron — Saphir —</span>
+          <span class="line">ein oberes Meer — gibt Leben.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 4. REFRAIN ── -->
+    <div class="section-block">
+      <div class="section-label">[REFRAIN — 3× · pp · mf · forte — in the Sephardic Bakashot Rast nusach — the merchant-pilgrim's dedication at the temple gate: what I earned at sea, I bring to the House]</div>
+      <div class="refrain-box">
+        <div class="kinnor-note">כִּנּוֹר: רָסְט מָלֵא, mf. הַפִּזְמוֹן הוּא שִׁיר הַסּוֹחֵר שֶׁבָּא לַמִּקְדָּשׁ — לֹא כְּחוֹטֵא שֶׁמְּבַקֵּשׁ כַּפָּרָה אֶלָּא כְּאוֹהֵב שֶׁמֵּבִיא פְּרִי. בַּמַּחְזוֹר הָרִאשׁוֹן pp — כְּלַחַשׁ בְּחֲנוּת רְחוֹקָה. בַּשֵּׁנִי mf — קוֹל מִן הַסִּפִּינָה. בַּשְּׁלִישִׁי forte — הַמִּקְדָּשׁ בְּמַלֹּא עֹצְמָתוֹ. מֶלִיסְמָה עַל „שֶׁפַע" — הַמֶּלִיסְמָה הַגְּדוֹלָה שֶׁל הַשִּׁיר.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">שֶׁפַע יַמִּים — לְבֵית אֲדֹנָי —</span>
+            <span class="line">מֵאֵת זְבוּלֻן — שַׁעַר הַדָּרוֹם,</span>
+            <span class="line">שַׁעַר זְבוּלוּן — נִפְתָּח —</span>
+            <span class="line">וְהַמִּקְדָּשׁ — עוֹמֵד.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Die Fülle der Meere — ins Haus Adonais —</span>
+            <span class="line">von Sebulon — dem Südtor,</span>
+            <span class="line">das Tor Sebulons — ist geöffnet —</span>
+            <span class="line">und der Tempel — steht.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 5. BRIDGE ── -->
+    <div class="section-block">
+      <div class="section-label">[BRIDGE — Bereishit Rabbah 99:9 — the Zevulun-Issachar partnership: Zevulun trades at sea, Issachar learns Torah — both share in each other's reward · the merchant who sustains the scholar is also a scholar — Kinnor Rast warm and deliberate]</div>
+      <div class="bridge-box">
+        <div class="kinnor-note">כִּנּוֹר: רָסְט חַמִּים וְנֶחְרָץ, טוֹן מֻחְזָק. הַמִּדְרָשׁ (בְּרֵאשִׁית רַבָּה צט:ט) מְלַמֵּד: זְבוּלֻן וְיִשָּׂשכָר עָשׂוּ שֻׁתָּפוּת — זְבוּלֻן יוֹצֵא לִסְחוֹר, מְפַרְנֵס אֶת יִשָּׂשכָר הַיּוֹשֵׁב וְלוֹמֵד — וְשָׁוִין בְּשָׂכָר. זֶה הַסּוֹד שֶׁל שַׁעַר זְבוּלוּן: לֹא רַק הֲבָאַת שֶׁפַע — אֶלָּא הֲבָאַת תּוֹרָה. כָּל מִסְחָר לְשֵׁם שָׁמַיִם — הוּא תַּלְמוּד תּוֹרָה. הָרָסְט נוֹשֵׂא אֶת הַשֻּׁתָּפוּת הַזֹּאת בְּחֹם.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">זְבוּלֻן — יָצָא לַסְּחוֹרָה —</span>
+            <span class="line">וְיִשָּׂשכָר — יָשַׁב לַתּוֹרָה,</span>
+            <span class="line">שָׁוִין בְּשָׂכָר — שְׁנֵיהֶם —</span>
+            <span class="line">כִּי הַיָּם — מְחַיֶּה — אֶת הַקֹּדֶשׁ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Sebulon — zog aus zum Handel —</span>
+            <span class="line">und Issachar — saß bei der Torah,</span>
+            <span class="line">gleich im Lohn — beide —</span>
+            <span class="line">denn das Meer — nährt — das Heilige.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 6. TIKKUN ── -->
+    <div class="tikkun-box" id="tikkun">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן — קִדּוּשׁ הַמִּסְחָר בְּנִגּוּן רָסְט — כַּוָּנַת זְבוּלֻן לְשֻׁתָּפוּת תּוֹרָה</div>
+          <div class="tikkun-title-de">Die Tikkun-Handlung — Heiligung des Handelns/Berufs im Maqam Rast · Kavvanah der Zevulun-Issachar-Partnerschaft · Ramak, Tomer Devorah Kap. 5 (Hod) · Chovot HaLevavot, Sha'ar HaBitachon · Ben Ish Chai, Shanah Rishonah</div>
+        </div>
+        <div class="tikkun-src">בְּרֵאשִׁית רַבָּה צט:ט · רַמַּ"ק, תּוֹמֶר דְּבוֹרָה, פֶּרֶק ה · חוֹבוֹת הַלְּבָבוֹת, שַׁעַר הַבִּטָּחוֹן · בֶּן אִישׁ חַי, שְׁנָה רִאשׁוֹנָה</div>
+      </div>
+      <div class="kinnor-note">כִּנּוֹר: ppp, דְּרוֹן רָסְט פָּתוּחַ — כְּמוֹ נְשִׁימָה עֲמֻקָּה לִפְנֵי הַיְּצִיאָה. הַקּוֹל מְדַבֵּר לְאַט — כְּמִי שֶׁעוֹמֵד לִפְנֵי שַׁעַר זְבוּלוּן עִם מְלֹאת רְשִׁימַת הַמִּסְחָר שֶׁלּוֹ, וּמַבִּין לָרִאשׁוֹנָה: הָרְשִׁימָה הַזֹּאת — הִיא תּוֹרָה.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">לִפְנֵי כָּל יְצִיאָה לַמֶּרְחָב —</span>
+          <span class="line">עֲמֹד — פְּנֵה דָּרוֹמָה,</span>
+          <span class="line">שִׁיר בְּנִגּוּן רָסְט:</span>
+          <span class="line">שֶׁפַע יַמִּים — לְבֵית אֲדֹנָי.</span>
+          <span class="line"> </span>
+          <span class="line">חוֹבוֹת הַלְּבָבוֹת לִמְּדוּ —</span>
+          <span class="line">בִּטָּחוֹן בָּאֵל — בָּזֶה שֶׁהַשֶּׁפַע —</span>
+          <span class="line">אֵינוֹ שֶׁלְּךָ לְגַמְרֵי:</span>
+          <span class="line">הוּא עוֹבֵר דֶּרֶךְ יָדֶיךָ — אֶל הַתּוֹרָה.</span>
+          <span class="line"> </span>
+          <span class="line">הָרַמַּ"ק לִמֵּד — תּוֹמֶר דְּבוֹרָה, פֶּרֶק ה —</span>
+          <span class="line">הוֹד — הוּא הַהֶדֶר שֶׁל הַבְּרִיאָה —</span>
+          <span class="line">וּזְבוּלֻן — הוֹד שֶׁבְּחָכְמָה —</span>
+          <span class="line">כִּי הַיָּם — מְלֵא — חָכְמַת הָאֵל.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Vor jedem Ausziehen in die Weite —</span>
+          <span class="line">stehe auf — wende dich nach Süden,</span>
+          <span class="line">singe im Maqam Rast:</span>
+          <span class="line">Die Fülle der Meere — ins Haus Adonais.</span>
+          <span class="line"> </span>
+          <span class="line">Chovot HaLevavot lehrte —</span>
+          <span class="line">Vertrauen auf Gott bedeutet: die Fülle —</span>
+          <span class="line">gehört dir nicht ganz:</span>
+          <span class="line">sie fließt durch deine Hände — zur Torah.</span>
+          <span class="line"> </span>
+          <span class="line">Der Ramak lehrte — Tomer Devorah Kap. 5 —</span>
+          <span class="line">Hod — ist die Pracht der Schöpfung —</span>
+          <span class="line">und Zevulun — Hod shebeChochma —</span>
+          <span class="line">denn das Meer — ist voll — von Gottes Weisheit.</span>
+        </div>
+      </div>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">קִדּוּשׁ הַמִּסְחָר — רָסְט</span>
+        <span class="mitzva-tag">עֲמִידָה פְּנֵי דָּרוֹם בַּיְצִיאָה</span>
+        <span class="mitzva-tag">שֻׁתָּפוּת זְבוּלֻן–יִשָּׂשכָר</span>
+        <span class="mitzva-tag">הוֹד שֶׁבְּחָכְמָה — רַמַּ"ק ה</span>
+        <span class="mitzva-tag">בִּטָּחוֹן בַּשֶּׁפַע — חוֹבוֹת הַלְּבָבוֹת</span>
+        <span class="mitzva-tag">שֶׁפַע יַמִּים — לְבֵית אֲדֹנָי</span>
+        <span class="mitzva-tag">מִסְחָר כְּתּוֹרָה — מִדְרָשׁ</span>
+        <span class="mitzva-tag">בֶּן אִישׁ חַי — שְׁנָה רִאשׁוֹנָה</span>
+      </div>
+      <div class="piyut-ref">
+        <span class="piyut-ref-label">פִּיּוּט — Sephardischer Piyut-Bezug · Nusach Zevulun · Maqam Rast</span>
+        בַּקָּשׁוֹת בְּמַקָּם רָסְט לְהַלֵּל וְהוֹדָיָה — בַּמֶּסֹרֶת הַסְּפָרַדִּית-מַרוֹקַאִית: רָסְט הוּא מַקָּם הַשִּׂמְחָה שֶׁמֻּנַּחַת עַל תַּשְׁתִּית עֲמֻקָּה. שָׁרִים בּוֹ בְּבַקָּשׁוֹת שֶׁל הוֹדָיָה עַל שֶׁפַע, בְּיָמִים טוֹבִים וּבְשַׁחֲרִית שֶׁל חַנֻכַּת הַבַּיִת. שַׁעַר זְבוּלוּן בַּחוֹמָה הַדְּרוֹמִית — שָׁם הַשֶּׁמֶשׁ בְּשִׁיאָהּ — הוּא שַׁעַר הַהוֹדָיָה הָרְחָבָה: מִי שֶׁנִּכְנַס שָׁמָּה — מֵבִיא שֶׁפַע וּמְקַדֵּשׁ אוֹתוֹ. הַמַּקָּם רָסְט מֵאִיר כְּמוֹ אוֹר מֵעַל הַמַּיִם — לֹא עֶצֶב וְלֹא תְּפִלָּה — הוֹדָיָה שֶׁמֵּאֲלֶיהָ עוֹלָה.
+      </div>
+    </div>
+
+    <!-- ── 7. CLIMAX ── -->
+    <div class="section-block">
+      <div class="section-label">[CLIMAX — forte immediately pp — the abundance of the sea reaches the Temple gate — Kinnor full forte · single conch shell horn over the waves · luminous triumph · then open sea-stillness]</div>
+      <div class="climax-box">
+        <div class="kinnor-note">כִּנּוֹר: מֵיתָרִים מְלֵאִים forte — עֲלִיָּה כְּמוֹ גַּל גָּדוֹל שֶׁמַּגִּיעַ לַחוֹף. קֶרֶן הַחִילָּזוֹן: קְרִיאָה אַחַת — לֹא מִלְחָמָה, קְרִיאַת נְמַל. מִיָּד pp — הַמִּקְדָּשׁ פּוֹגֵשׁ אֶת הַיָּם בְּשֶׁקֶט. הָרָסְט בְּשִׁיאוֹ: לֹא פֶּרֶץ — פְּתִיחָה. שַׁעַר זְבוּלוּן מִתְחַנֵּךְ — הַסַּפִּיר אוֹחֵז אֶת אוֹר הַשֶּׁמֶשׁ.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">שֶׁפַע! — יַמִּים! — בָּא!</span>
+            <span class="line">זְבוּלֻן! — הַמִּקְדָּשׁ! — פָּגַשׁ!</span>
+            <span class="line">שַׁעַר הַדָּרוֹם! — נִפְתָּח!</span>
+            <span class="line">הַבַּיִת — עוֹמֵד — לָאֵל!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Die Fülle! — des Meeres! — ist angekommen!</span>
+            <span class="line">Sebulon! — hat den Tempel! — erreicht!</span>
+            <span class="line">Das Südtor! — ist geöffnet!</span>
+            <span class="line">Das Haus — steht — für Gott!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 8. CODA ── -->
+    <div class="section-block">
+      <div class="section-label">[CODA — ppp · kinnor harmonic, open and warm · the sea becomes still · Shaar Zevulun in the afternoon light · Maqam Rast returns to its open drone · the merchant rests at the gate]</div>
+      <div class="koda-box">
+        <div class="kinnor-note">כִּנּוֹר: הַרְמוֹנִיקָה פְּתוּחָה, ppp — הָרָסְט חוֹזֵר אֶל הַדְּרוֹן הַפָּתוּחַ שֶׁלּוֹ. כְּמוֹ יָם אַחֲרֵי הַסַּעַר: לֹא הַיָּם הַרוֹגֵז — הַיָּם הַשּׁוֹקֵט שֶׁמַּחְכֶּה לַסְּפִינָה הַבָּאָה. הַקּוֹל שׁוֹהֶה עַל „שֶׁפַע" — הַמֶּלִיסְמָה הָאַחֲרוֹנָה — הַתֵּבָה נוֹגַעַת בְּסַפִּיר שַׁעַר זְבוּלוּן וְנֶאֱחֶזֶת בָּאוֹר.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">אֲדֹנָי — שַׁעַר זְבוּלוּן —</span>
+            <span class="line">פָּתוּחַ — לְעוֹלְמֵי עַד,</span>
+            <span class="line">הַשֶּׁפַע — בָּא —</span>
+            <span class="line">וְהַבַּיִת — קָם — לָאֵל.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Adonai — das Tor Sebulons —</span>
+            <span class="line">geöffnet — in alle Ewigkeit,</span>
+            <span class="line">die Fülle — ist angekommen —</span>
+            <span class="line">und das Haus — steht — für Gott.</span></div></div></div></div>
+
+  </div>
+</section>
+
+<div class="ornament"><div class="ornament-line"></div><span class="ornament-star">✦ ✦ ✦</span><div class="ornament-line"></div></div>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-world">שַׁעַר זְבוּלוּן — חֲנֻכַּת הַמִּקְדָּשׁ</div>
+  <div class="footer-chain">NUSACH ZEVULUN · MAQAM RAST · HOD SHEBECHOCHMA · SHEFA YAMIM LEBET ADONAI</div>
+  <div class="footer-de">
+    Das Dankeslied zur Tempeleinweihung durch das Tor Sebulons ist das Lied der
+    <strong>geheiligten Fülle</strong>. Sebulon — der Meereshändler, der Träger
+    des Issachar-Bundes — bringt den Tempel nicht mit Gold oder Stein allein,
+    sondern mit dem Meer selbst: dem Abbild des Saphir-Meeres unter dem
+    göttlichen Thron (Ex 24:10). Der Ramak lehrt in Tomer Devorah (Kap. 5):
+    Hod ist die Pracht der Schöpfung. <strong>Nusach Zevulun</strong> ist der
+    Klang dieser Pracht: Maqam Rast — warm, offen, wie Morgensonne auf dem
+    Mittelmeer — trägt die Botschaft, die die Torah über den Handel lehrt:
+    <em>was durch deine Hände geht für Gott, gehört schon Ihm</em>.
+    Das Südtor empfängt die Fülle. Der Tempel steht.
+  </div>
+  <div class="footer-sources">
+    <strong>מְקוֹרוֹת — Primärquellen (doppelt verifiziert · historisch gesichert):</strong>
+    יְחֶזְקֵאל מח:לג — שַׁעַר זְבוּלוּן, חוֹמָה דְּרוֹמִית (נְבוּאַת הַמִּקְדָּשׁ הָעֲתִידִי) ·
+    בְּרֵאשִׁית מט:יג — בִּרְכַּת יַעֲקֹב לִזְבוּלֻן (כ"ז לְמֵאָה הַח' לִפְנֵי הַסְּפִירָה) ·
+    דְּבָרִים לג:יח–יט — בִּרְכַּת מֹשֶׁה, שֶׁפַע יַמִּים (כ"ג לְמֵאָה הַי"ג לִפְנֵי הַסְּפִירָה) ·
+    שְׁמוֹת כד:י — מַרְאֵה הַסַּפִּיר תַּחַת כִּסֵּא הַכָּבוֹד (כ"ג לְמֵאָה הַי"ג לִפְנֵי הַסְּפִירָה) ·
+    בְּרֵאשִׁית רַבָּה צט:ט — שֻׁתָּפוּת זְבוּלֻן–יִשָּׂשכָר (רַבִּי יְהוּדָה הַנָּשִׂיא, צִפּוֹרִי, כ"ג לְמֵאָה הַב') ·
+    דְּבָרִים רַבָּה יא:ו — שָׁוִין בְּשָׂכָר (כ"ד–ה' לְמֵאוֹת) ·
+    רַמַּ"ק, תּוֹמֶר דְּבוֹרָה, פֶּרֶק ה — הוֹד הַבְּרִיאָה (רַבִּי מֹשֶׁה קוֹרְדוֹבֵירוֹ, צְפַת, 1522–1570) ·
+    חוֹבוֹת הַלְּבָבוֹת, שַׁעַר הַבִּטָּחוֹן — בִּטָּחוֹן בַּשֶּׁפַע (רַבִּי בַּחְיֵי אִבְּן פְּקוּדָה, סָרַגוֹסָה, כ"יא לְמֵאָה) ·
+    בֶּן אִישׁ חַי, שְׁנָה רִאשׁוֹנָה — קִדּוּשׁ הַמִּסְחָר לְשֵׁם שָׁמַיִם (רַבִּי יוֹסֵף חַיִּים, בַּגְדָּד, 1835–1909)
+  </div>
+</footer>
+
+</div><!-- /wrap -->
+
+
+</body></html>

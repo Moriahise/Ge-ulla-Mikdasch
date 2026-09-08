@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="he-IL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הִלְכְתָא לִמְשִׁיחָא — שַׁעַר הַגְּאֻלָּה · Lieder XIII–XVI · יִחְיוּ מֵתֶיךָ · בִּלַּע הַמָּוֶת · יְשֵׁנֵי אַדְמַת עָפָר · תְּקִיעוֹת הַיּוֹם־יוֹם</title>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #060808; --deep: #0A0E0E; --layer: #101414; --card: #0C1010;
+      --parchment: #f2e8d0; --ivory: #f0e8d8; --silver: #c8d4e0; --text: #a0a89c;
+      /* ── TECHIJAH (Sektion V) — Mystisch-Silber ── */
+      --tch: #788090; --tch-lt: #B8C0D0; --tch-dim: #1A1E24;
+      --tch-bg: rgba(120,128,144,.10); --tch-bdr: rgba(120,128,144,.40); --tch-glow: rgba(184,192,208,.26);
+      /* ── SCHOFAR (Sektion VI) — Bronze ── */
+      --shf: #8B5828; --shf-lt: #D49060; --shf-dim: #281408;
+      --shf-bg: rgba(139,88,40,.10); --shf-bdr: rgba(139,88,40,.40); --shf-glow: rgba(212,144,96,.26);
+      /* ── Maqam-Farben ── */
+      --maqam-saba: #B0904A;
+      --maqam-hijaz: #C85050;
+      --maqam-bayat: #A07850;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background: var(--bg); color: var(--silver); font-family: 'EB Garamond', serif; overflow-x: hidden; line-height: 1.85; padding: 0; }
+    body::before { content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+      background: radial-gradient(ellipse at 18% 12%, rgba(120,128,144,.13) 0%, transparent 45%),
+                  radial-gradient(ellipse at 82% 75%, rgba(139,88,40,.13) 0%, transparent 50%),
+                  radial-gradient(ellipse at 50% 50%, rgba(6,8,8,.88) 0%, transparent 70%); }
+    body::after { content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+      background-image:
+        radial-gradient(1px 1px at 8% 10%, rgba(184,192,208,.30) 0%, transparent 100%),
+        radial-gradient(1px 1px at 48% 5%, rgba(212,144,96,.30) 0%, transparent 100%),
+        radial-gradient(1px 1px at 82% 16%, rgba(184,192,208,.26) 0%, transparent 100%),
+        radial-gradient(1px 1px at 25% 42%, rgba(212,144,96,.30) 0%, transparent 100%),
+        radial-gradient(1px 1px at 68% 58%, rgba(184,192,208,.22) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 12% 75%, rgba(212,144,96,.30) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 78%, rgba(184,192,208,.32) 0%, transparent 100%); }
+    /* ── NAV ── */
+    .nav { position:sticky; top:0; z-index:200; background:rgba(6,8,8,.97); backdrop-filter:blur(20px); border-bottom:1px solid var(--tch-bdr); display:flex; align-items:stretch; overflow-x:auto; scrollbar-width:none; }
+    .nav::-webkit-scrollbar { display:none; }
+    .nav-brand { font-family:'Frank Ruhl Libre', serif; font-weight:900; padding:12px 22px; border-right:1px solid rgba(120,128,144,.28); white-space:nowrap; flex-shrink:0; display:flex; flex-direction:column; align-items:flex-end; gap:1px; }
+    .nav-brand-main { font-size:.95em; color:var(--tch-lt); letter-spacing:.05em; direction:rtl; line-height:1.3; }
+    .nav-brand-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.50em; color:#807060; font-weight:300; letter-spacing:.14em; direction:ltr; }
+    .nav-link { font-family:'Frank Ruhl Libre', serif; font-size:.78em; font-weight:700; color:rgba(184,192,208,.58); text-decoration:none; padding:0 11px; white-space:nowrap; border-bottom:2px solid transparent; transition:color .2s, border-color .2s; display:flex; align-items:center; gap:5px; direction:rtl; flex-shrink:0; }
+    .nav-link:hover { color:var(--tch-lt); border-bottom-color:var(--tch); }
+    .nav-link.shf { color:rgba(212,144,96,.58); }
+    .nav-link.shf:hover { color:var(--shf-lt); border-bottom-color:var(--shf); }
+    .nav-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.8em; opacity:.45; direction:ltr; }
+    .wrap { max-width:1080px; margin:0 auto; position:relative; z-index:1; padding:40px 20px 80px; }
+    .page-header { text-align:center; margin-bottom:80px; padding-bottom:40px; border-bottom:1px solid var(--tch-bdr); position:relative; }
+    .page-header::after { content:'✦ ✡ ✦'; position:absolute; bottom:-14px; left:50%; transform:translateX(-50%); background:var(--bg); padding:0 20px; color:var(--tch-lt); font-size:.65em; letter-spacing:.5em; }
+    .page-title-he { font-family:'Frank Ruhl Libre', serif; font-size:3.2em; font-weight:900; color:var(--ivory); direction:rtl; letter-spacing:.05em; text-shadow:0 0 60px var(--tch-glow),0 0 120px var(--shf-glow); margin-bottom:8px; line-height:1.15; }
+    .page-subtitle-he { font-family:'Frank Ruhl Libre', serif; font-size:1.25em; color:var(--tch-lt); direction:rtl; margin-bottom:10px; }
+    .page-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.15em; color:#7090A0; margin-bottom:18px; }
+    .page-desc { font-size:1.0em; color:var(--text); max-width:740px; margin:0 auto; line-height:1.95; }
+    .sec-div { display:flex; align-items:center; gap:20px; margin:70px 0 44px; padding:18px 26px; border-radius:8px; position:relative; overflow:hidden; }
+    .sec-div::before { content:''; position:absolute; inset:0; opacity:.08; z-index:0; background:radial-gradient(ellipse at 20% 50%, currentColor 0%, transparent 60%); }
+    .sec-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; opacity:.18; flex-shrink:0; z-index:1; }
+    .sec-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.4em; font-weight:700; direction:rtl; letter-spacing:.06em; z-index:1; }
+    .sec-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.88em; opacity:.65; z-index:1; }
+    .sec-div.tch { color:var(--tch-lt); background:var(--tch-bg); border:1px solid var(--tch-bdr); }
+    .sec-div.shf { color:var(--shf-lt); background:var(--shf-bg); border:1px solid var(--shf-bdr); }
+    .song-section { scroll-margin-top:62px; margin-bottom:90px; padding-bottom:70px; }
+    .song-section.tch-song { border-bottom:1px dashed var(--tch-bdr); }
+    .song-section.shf-song { border-bottom:1px dashed var(--shf-bdr); }
+    .song-header { display:flex; flex-wrap:wrap; align-items:flex-start; gap:20px; margin-bottom:36px; }
+    .song-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; direction:rtl; padding-right:14px; }
+    .song-num.tch { color:var(--tch-lt); }
+    .song-num.shf { color:var(--shf-lt); }
+    .song-meta { flex:1; display:flex; flex-direction:column; gap:7px; }
+    .korban-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; }
+    .korban-badge.tch { color:var(--tch-lt); }
+    .korban-badge.shf { color:var(--shf-lt); }
+    .maqam-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; display:inline-block; padding:2px 8px; border-radius:4px; color:#060808; font-weight:600; }
+    .maqam-saba { background:var(--maqam-saba); }
+    .maqam-hijaz { background:var(--maqam-hijaz); color:#f0e8d8; }
+    .maqam-bayat { background:var(--maqam-bayat); color:#f0e8d8; }
+    .song-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.7em; font-weight:700; color:var(--ivory); direction:rtl; }
+    .song-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.0em; color:var(--silver); }
+    .source-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.7em; color:#7090A0; }
+    .section-block { margin-bottom:34px; }
+    .section-label { font-family:'Frank Ruhl Libre', serif; font-size:.88em; font-weight:700; direction:rtl; margin-bottom:7px; }
+    .section-label.tch { color:var(--tch); }
+    .section-label.shf { color:var(--shf); }
+    .instrument-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:var(--text); margin-bottom:8px; }
+    .lyrics-block { display:flex; gap:44px; flex-wrap:wrap; }
+    .lyrics-he, .lyrics-de { flex:1; min-width:280px; display:flex; flex-direction:column; gap:5px; }
+    .lyrics-he span.line { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; line-height:1.95; }
+    .lyrics-de span.line { font-family:'Cormorant Garamond', serif; font-size:1.05em; color:var(--silver); line-height:1.88; }
+    .refrain-box.tch { background:var(--tch-bg); border-left:3px solid var(--tch-lt); padding:20px 26px; margin-top:8px; }
+    .refrain-box.shf { background:var(--shf-bg); border-left:3px solid var(--shf-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box.tch { background:rgba(184,192,208,.06); border-left:3px solid var(--tch-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box.shf { background:rgba(212,144,96,.06); border-left:3px solid var(--shf-lt); padding:20px 26px; margin-top:8px; }
+    .climax-box.tch { background:linear-gradient(135deg,rgba(120,128,144,.16),rgba(6,8,8,.88)); border:2px solid var(--tch-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .climax-box.shf { background:linear-gradient(135deg,rgba(139,88,40,.16),rgba(6,8,8,.88)); border:2px solid var(--shf-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .coda-box.tch { background:rgba(6,8,8,.78); border:1px solid var(--tch-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-box.shf { background:rgba(6,8,8,.78); border:1px solid var(--shf-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-whisper { font-family:'Frank Ruhl Libre', serif; font-size:1.18em; direction:rtl; line-height:2.3; opacity:.82; }
+    .coda-whisper.tch { color:var(--tch-lt); }
+    .coda-whisper.shf { color:var(--shf-lt); }
+    .coda-whisper strong { font-weight:900; opacity:1; }
+    /* ── QUELLENPRUEFUNG ── */
+    .quellen-box { background:rgba(10,14,14,.72); border:1px solid var(--tch-bdr); border-left:3px solid var(--tch); padding:24px 26px; margin-top:26px; }
+    .quellen-box.shf { border-color:var(--shf-bdr); border-left-color:var(--shf); }
+    .quellen-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .quellen-title-de { font-family:'Cormorant Garamond', serif; font-size:.95em; font-style:italic; color:var(--silver); margin-bottom:15px; }
+    .q-row { display:flex; gap:13px; align-items:baseline; padding:8px 0; border-bottom:1px dotted rgba(120,128,144,.30); }
+    .quellen-box.shf .q-row { border-bottom-color:rgba(139,88,40,.30); }
+    .q-row:last-child { border-bottom:none; }
+    .q-flag { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.66em; letter-spacing:.10em; text-transform:uppercase; padding:2px 8px; border-radius:3px; white-space:nowrap; flex-shrink:0; min-width:78px; text-align:center; }
+    .f-ok { background:rgba(184,192,208,.18); color:var(--tch-lt); }
+    .quellen-box.shf .f-ok { background:rgba(212,144,96,.18); color:var(--shf-lt); }
+    .f-warn { background:rgba(200,168,96,.16); color:#C8A860; }
+    .f-corr { background:rgba(200,80,80,.20); color:#E88080; }
+    .f-nus { background:rgba(104,144,176,.20); color:#8FB4D8; }
+    .q-text { font-family:'Cormorant Garamond', serif; font-size:.90em; color:var(--text); line-height:1.78; }
+    .q-text strong { color:var(--ivory); font-weight:600; }
+    .q-text em { color:var(--tch-lt); font-style:italic; }
+    .quellen-box.shf .q-text em { color:var(--shf-lt); }
+    .q-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:#807060; margin-top:15px; padding-top:12px; border-top:1px solid rgba(120,128,144,.26); line-height:1.72; }
+    .quellen-box.shf .q-note { border-top-color:rgba(139,88,40,.26); }
+    .tikkun-box.tch { background:rgba(120,128,144,.10); border:1px solid rgba(120,128,144,.32); padding:26px; margin-top:30px; }
+    .tikkun-box.shf { background:rgba(139,88,40,.10); border:1px solid rgba(139,88,40,.32); padding:26px; margin-top:30px; }
+    .tikkun-header { display:flex; flex-direction:column; gap:5px; margin-bottom:16px; }
+    .tikkun-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.15em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .tikkun-title-de { font-family:'Cormorant Garamond', serif; font-size:.98em; font-style:italic; color:var(--silver); }
+    .tikkun-src { font-family:'Cormorant Garamond', serif; font-size:.72em; color:#7090A0; }
+    .tikkun-body { font-family:'Cormorant Garamond', serif; font-size:.96em; color:var(--text); line-height:1.90; }
+    .tikkun-body strong { color:var(--ivory); }
+    .tikkun-tags { margin-top:14px; display:flex; gap:9px; flex-wrap:wrap; }
+    .tikkun-tag.tch { background:rgba(120,128,144,.18); color:var(--tch-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .tikkun-tag.shf { background:rgba(139,88,40,.18); color:var(--shf-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .scenarios-section { margin-top:50px; margin-bottom:50px; }
+    .scenarios-title { font-family:'Frank Ruhl Libre', serif; font-size:1.35em; font-weight:700; text-align:center; margin-bottom:34px; direction:rtl; }
+    .scenarios-title.tch { color:var(--tch-lt); }
+    .scenarios-title.shf { color:var(--shf-lt); }
+    .scenarios-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:26px; }
+    .scenario-card.tch { background:linear-gradient(135deg,rgba(26,30,36,.78),rgba(6,8,8,.92)); border:1px solid var(--tch-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card.tch:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--tch-glow); }
+    .scenario-card.shf { background:linear-gradient(135deg,rgba(40,20,8,.78),rgba(6,8,8,.92)); border:1px solid var(--shf-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card.shf:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--shf-glow); }
+    .sc-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.74em; letter-spacing:.14em; text-transform:uppercase; margin-bottom:7px; }
+    .sc-num.tch { color:var(--tch); }
+    .sc-num.shf { color:var(--shf); }
+    .sc-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; font-weight:700; color:var(--ivory); direction:rtl; margin-bottom:4px; }
+    .sc-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.84em; color:#7090A0; margin-bottom:14px; }
+    .sc-body { font-size:.90em; color:var(--text); line-height:1.80; margin-bottom:14px; }
+    .sc-body strong.tch { color:var(--tch-lt); }
+    .sc-body strong.shf { color:var(--shf-lt); }
+    .key-moment.tch { font-size:.86em; color:var(--tch-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--tch-lt); }
+    .key-moment.shf { font-size:.86em; color:var(--shf-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--shf-lt); }
+    .reaction.tch { font-size:.86em; color:var(--tch); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--tch); }
+    .reaction.shf { font-size:.86em; color:var(--shf); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--shf); }
+    .closing-box { background:linear-gradient(135deg,rgba(120,128,144,.12),rgba(139,88,40,.14),rgba(6,8,8,.90)); border:3px solid var(--tch-bdr); padding:40px; margin-top:60px; margin-bottom:60px; text-align:center; border-radius:12px; }
+    .closing-he { font-family:'Frank Ruhl Libre', serif; font-size:2.0em; font-weight:900; color:var(--tch-lt); direction:rtl; margin-bottom:16px; text-shadow:0 0 40px var(--tch-glow); }
+    .closing-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.1em; color:var(--silver); margin-bottom:22px; }
+    .closing-stats { font-family:'Frank Ruhl Libre', serif; font-size:.95em; color:var(--text); direction:rtl; line-height:2.2; }
+    .closing-stats strong { color:var(--tch-lt); }
+    .footer { margin-top:90px; padding-top:50px; border-top:1px solid var(--tch-bdr); text-align:center; }
+    .footer-world { font-family:'Frank Ruhl Libre', serif; font-size:1.85em; font-weight:900; color:var(--tch-lt); direction:rtl; margin-bottom:16px; text-shadow:0 0 40px var(--tch-glow); }
+    .footer-chain { font-family:'Frank Ruhl Libre', serif; font-size:1.05em; color:var(--silver); direction:rtl; margin-bottom:22px; letter-spacing:.09em; }
+    .footer-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.96em; color:var(--text); line-height:2.0; max-width:680px; margin:0 auto 26px; }
+    .footer-amen { font-family:'Frank Ruhl Libre', serif; font-size:1.3em; color:var(--tch-lt); direction:rtl; margin-top:22px; letter-spacing:.14em; text-shadow:0 0 30px var(--tch-glow); }
+    @media (max-width: 720px) {
+      .page-title-he { font-size:2.3em; }
+      .song-num { font-size:2.2em; }
+      .lyrics-block { flex-direction:column; gap:24px; }
+      .scenarios-grid { grid-template-columns:1fr; }
+      .closing-he { font-size:1.5em; }
+      .nav-brand { padding:10px 14px; }
+      .nav-brand-sub { display:none; }
+      .nav-link { font-size:.72em; padding:0 9px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">הִלְכְתָא לִמְשִׁיחָא · תְּחִיַּת הַמֵתִים</span>
+    <span class="nav-brand-sub">Lieder XIII–XVI &middot; Techijat HaMetim &middot; Schofar &middot; Akustische Gitarre</span>
+  </div>
+  <a class="nav-link" href="#song-13"><span class="nav-num">י״ג</span>יִחְיוּ מֵתֶיךָ</a>
+  <a class="nav-link" href="#song-14"><span class="nav-num">י״ד</span>בִּלַּע הַמָּוֶת לָנֶצַח</a>
+  <a class="nav-link" href="#song-15"><span class="nav-num">ט״ו</span>יְשֵׁנֵי אַדְמַת עָפָר יָקִיצוּ</a>
+  <a class="nav-link shf" href="#song-16"><span class="nav-num">ט״ז</span>תְּקִיעוֹת הַיּוֹם וֶאֱלוּל</a>
+</nav>
+
+<div class="wrap">
+
+  <header class="page-header">
+    <div class="page-title-he">הִלְכְתָא לִמְשִׁיחָא — שַׁעַר הַגְּאֻלָּה · הֶמְשֵׁךְ ג׳</div>
+    <div class="page-subtitle-he">יִחְיוּ מֵתֶיךָ · בִּלַּע הַמָּוֶת · יְשֵׁנֵי אַדְמַת עָפָר · תְּקִיעוֹת הַיּוֹם־יוֹם</div>
+    <div class="page-title-de">Hilchata LeMeshicha — Tor der Erlösung · Lieder XIII–XVI · Auferstehung &amp; täglicher Schofar</div>
+    <div class="page-desc">
+      Die vierte Vierergruppe des Geulah-Sefer durchschreitet das gesamte Tor der
+      <strong>Auferstehung der Toten</strong> (Sektion V, Mystisch-Silber) und tritt in
+      das <strong>Tor des Schofars</strong> ein (Sektion VI, Bronze). Drei Lieder der
+      Techijah — Yichju Metecha (Keter, höchste Verheißung), Bila HaMavet laNetzach
+      (Gevurah, Sieg über den Tod), Yeshenei Admat Afar (Binah, mütterliches
+      Erwachen). Ein Lied der täglichen Tempel-Tekiot mit Elul-Schofar (Hod, Pracht
+      des täglichen Klangs). Vier Maqamim — Saba, Hijaz, Bayat, Bayat — durchqueren
+      die Sefirot von der höchsten Schwelle bis zum demütigen täglichen Klang.
+      Basierend auf dem Sefer <em>הלכתא למשיחא</em> von Rav Shlomo Baruch Alon und
+      dem Nussach Zadoq (Rashash).
+      <br><strong>אַרְבָּעָה שִׁירִים · תְּחִיָּה · נִצָּחוֹן · הַקִיצָה · קוֹל יוֹמְיוֹמִי</strong>
+    </div>
+  </header>
+
+
+  <!-- ══ SEKTION V — TECHIJAT HAMETIM ══ -->
+  <div class="sec-div tch">
+    <span class="sec-num">ה</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">תְּחִיַּת הַמֵּתִים — Auferstehung der Toten</span>
+      <span class="sec-sub">Drei Lieder · Keter · Gevurah · Binah · Höchste Verheißung &amp; Sieg über den Tod &amp; Erwachen</span>
+    </div>
+  </div>
+
+
+  <!-- LIED XIII — יִחְיוּ מֵתֶיךָ · KETER · SABA -->
+  <section class="song-section tch-song" id="song-13">
+    <div class="song-header">
+      <div class="song-num tch">יג</div>
+      <div class="song-meta">
+        <div class="korban-badge tch">Keter — כֶּתֶר · Höchste Schwelle der Auferstehungs-Verheißung</div>
+        <div class="song-title-he">יִחְיוּ מֵתֶיךָ — Eure Toten werden leben</div>
+        <div class="song-title-de">Tau der Lichter, der die Erdstaub-Bewohner zum Singen weckt</div>
+        <div><span class="maqam-badge maqam-saba">Maqam Saba</span></div>
+        <div class="source-badge">יְשַׁעְיָהוּ כ״ו:י״ט · רמב״ם י״ג עִקָּרִים, עִקָּר י״ג · רמב״ם אִגֶּרֶת תְּחִיַּת הַמֵּתִים · משנה סנהדרין י:א׳ · ברכת „מְחַיֵּה הַמֵּתִים" בעמידה · רש״ש, סדור הרש״ש · רמח״ל דעת תבונות · בן איש חי שנה ראשונה ויחי §א׳</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">פְּתִיחָה — טַל אוֹרֹת מֵעָל</div>
+      <div class="instrument-note">[solo acoustic guitar — Saba opening with the highest threshold awe, the dew of lights from above awakening the dust-dwellers, rubato, no percussion, no drums, no beat] Gitarre: Saba-Maqam öffnet mit höchster Schwellen-Ehrfurcht — der Tau der Lichter von oben weckt die Erdstaub-Bewohner.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — יִחְיוּ מֵתֶיךָ,</span>
+          <span class="line">נְבֵלָתִי — יְקוּמוּן,</span>
+          <span class="line">הָקִיצוּ וְרַנְּנוּ — שֹׁכְנֵי עָפָר,</span>
+          <span class="line">כֶּתֶר — שֶׁל טַל הָאוֹרוֹת.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — eure Toten werden leben,</span>
+          <span class="line">mein Leichnam — wird auferstehen,</span>
+          <span class="line">erwacht und jubelt — Bewohner des Erdstaubs,</span>
+          <span class="line">Keter — des Taus der Lichter.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">בֵּית א — אֲנִי מַאֲמִין עִקָּר י״ג</div>
+      <div class="instrument-note">[acoustic guitar — Saba reverent, Rambam's 13th Article: I believe with complete faith in the resurrection of the dead, no percussion] Gitarre: Saba ehrfürchtig — Rambams 13. Glaubensartikel: Ich glaube mit vollkommenem Glauben an die Auferstehung der Toten.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">רמב״ם לִמֵּד — עִקָּר שְׁלֹשָׁה עָשָׂר,</span>
+          <span class="line">אֲנִי מַאֲמִין — בֶּאֱמוּנָה שְׁלֵמָה,</span>
+          <span class="line">שֶׁתִּהְיֶה תְּחִיַּת הַמֵּתִים — בְּעֵת שֶׁיַּעֲלֶה הָרָצוֹן,</span>
+          <span class="line">כֶּתֶר — שֶׁל הָעִקָּר הָאַחֲרוֹן.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Rambam lehrte — den 13. Glaubensartikel,</span>
+          <span class="line">ich glaube — mit vollkommenem Glauben,</span>
+          <span class="line">dass es Auferstehung der Toten geben wird — wenn der Wille hervorgeht,</span>
+          <span class="line">Keter — des letzten Glaubensartikels.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">בֵּית ב — מְחַיֵּה הַמֵּתִים בָּעֲמִידָה</div>
+      <div class="instrument-note">[acoustic guitar — Saba liturgical, the second Brachah of the Amidah three times daily — Adonai who revives the dead, no percussion] Gitarre: Saba liturgisch — die zweite Brachah der Amidah dreimal täglich: Adonai, der die Toten lebendig macht.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">בְּרָכָה שְׁנִיָּה — בָּעֲמִידָה,</span>
+          <span class="line">מְכַלְכֵּל חַיִּים בְּחֶסֶד — מְחַיֵּה מֵתִים בְּרַחֲמִים רַבִּים,</span>
+          <span class="line">בָּרוּךְ אַתָּה אֲדֹנָי — מְחַיֵּה הַמֵּתִים,</span>
+          <span class="line">כֶּתֶר — שֶׁל הַתְּפִלָּה הַחוֹזֶרֶת.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Zweite Brachah — in der Amidah,</span>
+          <span class="line">der Lebende erhält in Liebe — der Tote belebt mit großem Erbarmen,</span>
+          <span class="line">gepriesen seist du, Adonai — der die Toten belebt,</span>
+          <span class="line">Keter — des wiederkehrenden Gebets.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · f · ff</div>
+      <div class="refrain-box tch">
+        <div class="instrument-note">[acoustic guitar — Saba refrain, the dust-dwellers awakening, mf → f → ff (sacred crescendo of resurrection), no percussion] Gitarre: Saba-Thema — die Erdstaub-Bewohner erwachen, heiliges Auferstehungs-Crescendo.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">יִחְיוּ! — מֵתֶיךָ! — וְיָקוּמוּ!</span>
+            <span class="line">הָקִיצוּ! — וְרַנְּנוּ! — שֹׁכְנֵי עָפָר!</span>
+            <span class="line">טַל אוֹרֹת — טַלֶּךָ — מְחַיֶּה,</span>
+            <span class="line">כֶּתֶר — שֶׁל הַתְּחִיָּה — הַשְּׁלֵמָה.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Es werden leben! — Eure Toten! — Und auferstehen!</span>
+            <span class="line">Erwacht! — Und jubelt! — Bewohner des Erdstaubs!</span>
+            <span class="line">Tau der Lichter — dein Tau — belebt,</span>
+            <span class="line">Keter — der Auferstehung — der vollendeten.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">גֶּשֶׁר — רשש וְהַתִּיקּוּן הַשָּׁלֵם</div>
+      <div class="bridge-box tch">
+        <div class="instrument-note">[acoustic guitar — Saba bridge, Rashash teaches: Techijah is the completion of the Tikkun, the original Hashbaah lifted, no percussion] Gitarre: Saba als Brücke — Rashash lehrt: Techijah ist die Vollendung des Tikkun, die ursprüngliche Hashbaah aus Bereschit wird aufgehoben.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רשש לִמֵּד — תְּחִיַּת הַמֵּתִים,</span>
+            <span class="line">הַשְׁלָמַת הַתִּיקּוּן — שֶׁל בְּרֵאשִׁית,</span>
+            <span class="line">הַהַשְׁבָּעָה הַמְּקוֹרִית — מְבוּטֶלֶת,</span>
+            <span class="line">כֶּתֶר — שֶׁל הַחֲזָרָה הַגְּבוֹהָה יוֹתֵר.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Rashash lehrte — Auferstehung der Toten,</span>
+            <span class="line">Vollendung des Tikkun — der Schöpfung,</span>
+            <span class="line">die ursprüngliche Hashbaah — wird aufgehoben,</span>
+            <span class="line">Keter — der höher-stellenden Rückkehr.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box tch">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן יג — בִּרְכַּת מְחַיֵּה הַמֵּתִים וְעִקָּר י״ג</div>
+        <div class="tikkun-title-de">Tikkun XIII – Die Mechayeh-HaMetim-Brachah und Glaubensartikel 13</div>
+        <div class="tikkun-src">יְשַׁעְיָהוּ כ״ו:י״ט („יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר כִּי טַל אוֹרֹת טַלֶּךָ") · רמב״ם, י״ג עִקָּרִים, עִקָּר י״ג („אני מאמין באמונה שלמה שתהיה תחיית המתים") · רמב״ם, אִגֶּרֶת תְּחִיַּת הַמֵּתִים · משנה סנהדרין י:א׳ („כל ישראל יש להם חלק לעולם הבא … ואלו שאין להם חלק האומר אין תחיית המתים מן התורה") · ברכת „מְחַיֵּה הַמֵּתִים" בעמידה (ברכה ב׳) · רש״ש, סדור הרש״ש · רמח״ל, דעת תבונות · בן איש חי, שנה ראשונה, ויחי §א׳</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Yeshayahu 26:19 ist der zentrale prophetische Auferstehungs-Vers: <em>„יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר כִּי טַל אוֹרֹת טַלֶּךָ וָאָרֶץ רְפָאִים תַּפִּיל"</em> — Eure Toten werden leben, mein Leichnam wird auferstehen, erwacht und jubelt, Bewohner des Erdstaubs, denn dein Tau ist Tau der Lichter, und die Erde wird die Refaim hervorgebären. Das Bild des <em>Tau der Lichter</em> (Tal Orot) ist sephardisch von zentraler kabbalistischer Bedeutung: Tau ist nicht zerstörerisch wie Regen-Stürme, sondern <em>fein</em>, <em>nährend</em>, <em>unaufdringlich</em> — er nährt das, was tot scheint, und macht es lebendig. Genau so wirkt die Auferstehung: nicht apokalyptische Gewalt, sondern leise, nährende Wieder-Belebung. Rambam (13 Glaubensartikel #13) macht die Auferstehung zum letzten und entscheidenden Glaubensgrundsatz: <em>„אֲנִי מַאֲמִין בֶּאֱמוּנָה שְׁלֵמָה שֶׁתִּהְיֶה תְּחִיַּת הַמֵּתִים בְּעֵת שֶׁיַּעֲלֶה הָרָצוֹן מֵאֵת הַבּוֹרֵא יִתְבָּרַךְ שְׁמוֹ וְיִתְעַלֶּה זִכְרוֹ לָעַד וּלְנֵצַח נְצָחִים"</em> — Ich glaube mit vollkommenem Glauben, dass die Auferstehung der Toten stattfinden wird, wenn der Wille des Schöpfers hervorgehen wird. Bemerkenswert: Rambam sagt nicht „wann", sondern <em>„be'et schejaaleh haRatzon"</em> — wenn der Wille hervorgehen wird. Der genaue Zeitpunkt bleibt verborgen, der Glaube an das Faktum ist absolut. Rambam (Igeret Techijat HaMetim, sein verteidigender Brief gegen seine Kritiker) macht die Lehre eindeutig: Die Auferstehung ist <em>real und körperlich</em>, kein metaphorisches Bild für unsterbliche Seele. Rambam wurde von einigen Zeitgenossen verdächtigt, Techijah allegorisch zu deuten — er widerlegt dies kategorisch. Die Auferstandenen werden tatsächliche Körper haben, die jedoch (siehe Lied X über Olam HaBa) schließlich aufsteigen in den körperlosen Olam HaBa. Mishnah Sanhedrin 10:1 verschärft die theologische Konsequenz: <em>„כׇּל יִשְׂרָאֵל יֵשׁ לָהֶם חֵלֶק לְעוֹלָם הַבָּא … וְאֵלּוּ שֶׁאֵין לָהֶם חֵלֶק הָאוֹמֵר אֵין תְּחִיַּת הַמֵּתִים מִן הַתּוֹרָה"</em> — Ganz Israel hat Anteil an der kommenden Welt, außer demjenigen, der sagt, die Auferstehung sei nicht aus der Tora. Die Verleugnung der Auferstehung ist sephardisch der einzige theologische Punkt, der einen Juden vom Anteil an Olam HaBa ausschließt. Rashash (Sidur HaRashash) lehrt die kabbalistische Tiefe: Techijah ist <em>Vollendung</em> des Tikkun, der mit der Schewirat HaKelim begann. Die ursprüngliche <em>Hashbaah</em> aus Bereschit (die Trennung von Geist und Materie nach dem Sündenfall) wird aufgehoben — Geist und Materie werden wieder als Einheit erlebt, aber jetzt auf einer höheren Stufe. Ramchal (Da'at Tevunot) ergänzt: Die Auferstehung ist nicht <em>Wiederherstellung</em> des Vor-Tod-Zustands, sondern <em>Höher-Stellung</em>: die Auferstandenen erhalten Körper, die das Schechinah-Licht direkt ertragen können, während ihre Vor-Tod-Körper das nicht konnten. Die Auferstehung ist Aufstieg, nicht Rückkehr. Ben Ish Chai (Shanah Rishona, Parashat Vayechi §1) lehrt eine zentrale praktische Konsequenz mit Bezug auf Yaakov Avinu: Yaakov „starb nicht" (Bereschit-Wendung), sein Schlafzustand ist <em>Modell aller Tzaddikim</em>. Bei Tzaddikim ist der Tod nicht Vernichtung, sondern <em>Schlaf</em>; ihr Erwachen wird die Norm der Auferstehung sein. Sephardisch ist deshalb der tägliche Gebrauch der zweiten Amidah-Brachah <em>„Mechayeh HaMetim"</em> nicht nur Anerkennung, sondern aktiver <em>Vor-Klang</em> der kommenden Auferstehung. Sephardischer Minhag (Aleppo, Damascus, Marokko, Yemen, Yerushalayim): bei der zweiten Amidah-Brachah dreimal täglich besondere Kawanah bei den Worten „<em>Mechayeh meitim Atah</em>". Jeder Mensch, der diese Brachah dreimal täglich mit Kawanah spricht, übt 3 × 365 = 1.095 Auferstehungs-Vorklang-Akte pro Jahr. Ben Ish Chai: Diese Anhäufung beschleunigt die kollektive Auferstehung.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Mechayeh HaMetim mit voller Kawanah</em>: Sephardischer Standard nach Ben Ish Chai (Vayechi §1) — bei jedem Schacharit, Mincha, Maariv bei der zweiten Brachah <em>„Atah Gibor"</em> bei den Worten <em>„Mechayeh meitim Atah rav lehoschia"</em> innerlich pause, atmen, visualisieren in zwei Schichten: <em>Erstens</em>, Verstorbene aus der eigenen Familie — Eltern, Großeltern, geliebte Menschen — erheben sich aus ihren Gräbern, erkennen einander, jubeln. <em>Zweitens</em>, alle Tzaddikim aller Generationen erheben sich gleichzeitig: Avraham, Yitzchak, Yaakov, die zwölf Stämme, die Propheten, die Tannaim, die Amoraim, die Geonim, die Rischonim, die Acharonim. Yom Echad der Auferstehung. (2) <em>Tehillim 23 bei Yahrzeit</em>: Sephardisch (Ben Ish Chai) — bei jeder Yahrzeit eines Verwandten Tehillim 23 mit besonderer Kawanah lesen, der Schluss-Vers <em>„weschavti beVeit Adonai leOrech yamim"</em> als <em>Auferstehungs-Verheißung</em> empfangen: „<em>Eines Tages wird der Verstorbene wieder sein, in einem höheren Zustand. Möge dieser Tag nahe sein.</em>" (3) <em>Bei Friedhofs-Besuchen</em>: Sephardischer Brauch — bei jedem Friedhofs-Besuch (Beit HaKvarot) am Eingang die Brachah <em>„Atah Gibor"</em> sprechen mit erweiterter Kawanah: „<em>Adonai — der die Toten lebendig macht — möge bald die Stunde kommen. Möge ich diese Gräber leer finden, weil die Auferstehung erfolgt ist.</em>" Sephardischer Standard: Beim Verlassen des Friedhofs Hände waschen, mit Kawanah: Reinigung von der Tod-Begegnung als Vor-Erfahrung der reinen Auferstehungs-Welt. (4) <em>Schma She'al haMittah als Mini-Auferstehungs-Übung</em>: Sephardisch nach Ari z"l und Ben Ish Chai — beim Kriat Schma She'al haMittah Kawanah: „<em>Schlaf ist 1/60 von Tod. Wenn ich heute Nacht meinen Geist Adonai übergebe, übe ich für die Auferstehung. Das morgendliche Erwachen ist Mini-Techijah.</em>" Die Brachot des Morgens „<em>Modeh Ani</em>" und „<em>Elohai Neschamah</em>" werden dann mit Auferstehungs-Bewusstsein gesprochen: jede Erweckung ist Vor-Übung. (5) <em>Bei jedem 13. Tag des Hebräischen Monats</em>: Sephardischer Minhag (esoterische Tradition unter Ben Ish Chai-Schülern) — am 13. jedes Hebräischen Monats die 13 Glaubensartikel sprechen, mit besonderer Kawanah beim 13. — Techijat HaMetim. Diese monatliche Wiederholung verankert den Glaubensgrundsatz tief. (6) <em>Bei Petirot</em>: Sephardisch beim Begräbnis und beim Kel-Maleh-Rachamim leise sprechen: „<em>Adonai — der die Toten lebendig macht — möge die Neschama dieses/dieser Verstorbenen unter den Auferstehenden sein, möge der Tau der Lichter sie wecken, möge ihre Stimme jubeln, wenn die Stunde kommt.</em>" (7) <em>Bei Schwierigkeiten oder Verlust</em>: Sephardisch leise sprechen: „<em>Adonai — der die Toten lebendig macht — du machst auch den Lebenden lebendig. Möge ich aus dieser Schwierigkeit auferstehen, ein Stein hinzu in meinem Glauben an die Auferstehung.</em>"
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag tch">יִחְיוּ מֵתֶיךָ</span>
+        <span class="tikkun-tag tch">תְּחִיַּת הַמֵּתִים</span>
+        <span class="tikkun-tag tch">טַל אוֹרֹת</span>
+        <span class="tikkun-tag tch">עִקָּר י״ג</span>
+        <span class="tikkun-tag tch">כֶּתֶר</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">שִׁיא — ff · הַתְּחִיָּה הַשְּׁלֵמָה</div>
+      <div class="climax-box tch">
+        <div class="instrument-note">[acoustic guitar — full Saba chord ff (fortississimo), the complete resurrection, all generations rising together, no percussion, no drums] Gitarre: Voller Saba-Akkord, fortississimo — die vollendete Auferstehung, alle Generationen erheben sich gemeinsam.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">תְּחִיָּה! — שְׁלֵמָה! — לְכׇל הַדּוֹרוֹת!</span>
+            <span class="line">אַבְרָהָם! — יִצְחָק! — וְיַעֲקֹב!</span>
+            <span class="line">כׇּל הַצַּדִּיקִים! — קָמִים! — בְּיַחַד!</span>
+            <span class="line">כֶּתֶר! — שֶׁל הָחַיִּים! — הַחֲדָשִׁים!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Auferstehung! — Vollendet! — Aller Generationen!</span>
+            <span class="line">Avraham! — Yitzchak! — Und Yaakov!</span>
+            <span class="line">Alle Gerechten! — Auferstehen! — Gemeinsam!</span>
+            <span class="line">Keter! — Des Lebens! — Des neuen!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">קוֹדָה — דְּמָמָה שֶׁל הַטַּל הַמְעוֹרֵר</div>
+      <div class="coda-box tch">
+        <div class="instrument-note">[acoustic guitar — Saba dissolving into the still dew of awakening lights, no percussion] Gitarre: Saba löst sich in den stillen Tau der erweckenden Lichter auf.</div>
+        <div class="coda-whisper tch">
+          <strong>כֶּתֶר</strong> — יִחְיוּ מֵתֶיךָ — <strong>נְבֵלָתִי יְקוּמוּן</strong> — טַל אוֹרֹת טַלֶּךָ — <strong>הָקִיצוּ וְרַנְּנוּ</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ג</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XIII · Jichju Metecha</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Jeschajahu 26:19</strong> — „יחיו מתיך נבלתי יקומון, הקיצו ורננו שוכני עפר, כי טל אורות טלך“; der Titelvers, wörtlich in der Quellenzeile.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Sanhedrin 10:1</strong> — „כל ישראל יש להם חלק לעולם הבא … ואלו שאין להם חלק: האומר אין תחיית המתים מן התורה“. Die Mischna ist damit die halachische Grundlage für den dreizehnten Ikkar, den der Text danebenstellt.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Ikkar 13</strong> und die <strong>Igeret Techijat HaMetim</strong> — belegtes Sendschreiben, in dem der Rambam sich gegen den Vorwurf verteidigt, er leugne die leibliche Auferstehung. Die Zusammenstellung ist sachlich richtig. <strong>Zweite Berachah der Amidah „מחיה המתים“</strong> — Verortung stimmt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom“ → Sidur HaRaschasch.</strong> In dieser Datei betrifft das acht Angaben, alle ohne Stellenangabe — die höchste Zahl im Geulah-Sefer.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ramchal, Da’at Tewunot</strong> (ohne Paragraphenzahl — hier die saubere Lösung) und <strong>Ben Isch Chai, Schanah Rischonah Wajechi §1.</strong> Paraschah existiert, Inhalt nicht gegengelesen.</span></div>
+      </div>
+      <div class="q-note">Die Zuordnung von Mischna Sanhedrin 10:1 zum dreizehnten Ikkar wurde gegen den Mischna-Text und die Ikkarim-Formel geprüft.</div>
+    </div>
+  </section>
+
+
+  <!-- LIED XIV — בִּלַּע הַמָּוֶת לָנֶצַח · GEVURAH · HIJAZ -->
+  <section class="song-section tch-song" id="song-14">
+    <div class="song-header">
+      <div class="song-num tch">יד</div>
+      <div class="song-meta">
+        <div class="korban-badge tch">Gevurah — גְּבוּרָה · Sieg über den Tod und die Tränen</div>
+        <div class="song-title-he">בִּלַּע הַמָּוֶת לָנֶצַח — Tod wird verschlungen für immer</div>
+        <div class="song-title-de">Adonai wischt die Träne von jedem Gesicht ab — der Sieg ist endgültig</div>
+        <div><span class="maqam-badge maqam-hijaz">Maqam Hijaz</span></div>
+        <div class="source-badge">יְשַׁעְיָהוּ כ״ה:ח׳ · יְשַׁעְיָהוּ כ״ה:ו׳–ט׳ · רמב״ם הלכות מלכים י״ב:ב׳ · ברכת המזון „הוא מלך טוב ומיטיב לכל" · רש״ש, סדור הרש״ש · רמח״ל דעת תבונות · בן איש חי שנה ראשונה אמור §כ״ב · משנה אבות ד:כ״ב</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">פְּתִיחָה — וּמָחָה דִּמְעָה מֵעַל כׇּל פָּנִים</div>
+      <div class="instrument-note">[solo acoustic guitar — Hijaz opening with yearning royal triumph, the wiping of tears from every face, rubato, no percussion, no drums, no beat] Gitarre: Hijaz-Maqam öffnet mit sehnendem königlichem Triumph — das Wischen der Tränen von jedem Gesicht.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — בִּלַּע הַמָּוֶת — לָנֶצַח,</span>
+          <span class="line">וּמָחָה אֲדֹנָי — דִּמְעָה מֵעַל כׇּל פָּנִים,</span>
+          <span class="line">וְחֶרְפַּת עַמּוֹ — יָסִיר מֵעַל כׇּל הָאָרֶץ,</span>
+          <span class="line">גְּבוּרָה — שֶׁל הַנִּצָּחוֹן הַסּוֹפִי.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — verschlingt den Tod — für immer,</span>
+          <span class="line">und Adonai wischt — die Träne ab von jedem Gesicht,</span>
+          <span class="line">und die Schmach seines Volkes — wird er entfernen von der ganzen Erde,</span>
+          <span class="line">Gevurah — des endgültigen Sieges.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">בֵּית א — מִשְׁתֵּה שְׁמָנִים בָּהָר הַזֶּה</div>
+      <div class="instrument-note">[acoustic guitar — Hijaz festive, the banquet of fat ones for all peoples on this mountain — Yeshayahu 25:6, no percussion] Gitarre: Hijaz festlich — das Festmahl der Fetten für alle Völker auf diesem Berg, Yeshayahu 25:6.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">וְעָשָׂה אֲדֹנָי צְבָאוֹת — לְכׇל הָעַמִּים,</span>
+          <span class="line">בָּהָר הַזֶּה — מִשְׁתֵּה שְׁמָנִים,</span>
+          <span class="line">מִשְׁתֵּה שְׁמָרִים — שְׁמָנִים מְמֻחָיִם,</span>
+          <span class="line">גְּבוּרָה — שֶׁל הַסְּעוּדָה הָעוֹלָמִית.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai der Herrscharen wird machen — für alle Völker,</span>
+          <span class="line">auf diesem Berg — ein Mahl der Fetten,</span>
+          <span class="line">ein Mahl der Hefenweine — fette Speisen reich,</span>
+          <span class="line">Gevurah — des universellen Mahls.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">בֵּית ב — וְאָמַר בַּיּוֹם הַהוּא הִנֵּה אֱלֹהֵינוּ זֶה</div>
+      <div class="instrument-note">[acoustic guitar — Hijaz proclaiming, on that day they will say: behold this is our God we have waited for him, no percussion] Gitarre: Hijaz proklamierend — an jenem Tag werden sie sagen: siehe, das ist unser Gott, auf den wir gewartet haben.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">וְאָמַר בַּיּוֹם הַהוּא — הִנֵּה אֱלֹהֵינוּ זֶה,</span>
+          <span class="line">קִוִּינוּ לוֹ — וְיוֹשִׁיעֵנוּ,</span>
+          <span class="line">זֶה אֲדֹנָי קִוִּינוּ לוֹ — נָגִילָה וְנִשְׂמְחָה בִּישׁוּעָתוֹ,</span>
+          <span class="line">גְּבוּרָה — שֶׁל הַהַכְרָה הַסּוֹפִית.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Und sie werden sagen an jenem Tag — siehe, das ist unser Gott,</span>
+          <span class="line">auf ihn haben wir gewartet — und er wird uns erlösen,</span>
+          <span class="line">das ist Adonai, auf den wir gewartet haben — wir wollen jubeln und uns freuen seines Heils,</span>
+          <span class="line">Gevurah — der endgültigen Anerkennung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · f · ff</div>
+      <div class="refrain-box tch">
+        <div class="instrument-note">[acoustic guitar — Hijaz refrain, the death swallowed forever, the tears wiped, mf → f → ff (triumphant crescendo), no percussion] Gitarre: Hijaz-Thema — der Tod verschlungen für immer, die Tränen abgewischt, triumphales Crescendo.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">בִּלַּע! — הַמָּוֶת! — לָנֶצַח!</span>
+            <span class="line">וּמָחָה! — דִּמְעָה! — מֵעַל כׇּל פָּנִים!</span>
+            <span class="line">חֶרְפַּת עַמּוֹ! — תָּסוּר! — לְעוֹלָם!</span>
+            <span class="line">גְּבוּרָה! — שֶׁל הַנִּצָּחוֹן! — הַשָּׁלֵם!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Verschlungen! — Der Tod! — Für immer!</span>
+            <span class="line">Und abgewischt! — Die Träne! — Von jedem Gesicht!</span>
+            <span class="line">Die Schmach des Volkes! — Wird vergehen! — Auf ewig!</span>
+            <span class="line">Gevurah! — Des Sieges! — Des vollendeten!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">גֶּשֶׁר — אָבוֹת ד:כ״ב וְהָעוֹלָם הַטּוֹב</div>
+      <div class="bridge-box tch">
+        <div class="instrument-note">[acoustic guitar — Hijaz bridge, Avot 4:22 — better one hour of bliss in the world to come than all the life of this world, no percussion] Gitarre: Hijaz als Brücke — Avot 4:22: besser eine Stunde Wohlsein in der kommenden Welt als das ganze Leben dieser Welt.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">אָבוֹת ד:כ״ב — לִמֵּד,</span>
+            <span class="line">יָפָה שָׁעָה אַחַת — שֶׁל קוֹרַת רוּחַ,</span>
+            <span class="line">בָּעוֹלָם הַבָּא — מִכׇּל חַיֵּי הָעוֹלָם הַזֶּה,</span>
+            <span class="line">גְּבוּרָה — שֶׁל הָאוֹר הַחָדָשׁ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Avot 4:22 — lehrte,</span>
+            <span class="line">schöner ist eine Stunde — der Erquickung,</span>
+            <span class="line">in der kommenden Welt — als das ganze Leben dieser Welt,</span>
+            <span class="line">Gevurah — des neuen Lichts.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box tch">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן יד — הַמְבָרֵךְ עַל הַנֶּחָמָה וּמְחִיַּת הַדְּמָעוֹת</div>
+        <div class="tikkun-title-de">Tikkun XIV – Der Tröstung-Brachot und das aktive Tränen-Wischen</div>
+        <div class="tikkun-src">יְשַׁעְיָהוּ כ״ה:ח׳ („בִּלַּע הַמָּוֶת לָנֶצַח וּמָחָה אֲדֹנָי דִּמְעָה מֵעַל כׇּל פָּנִים") · יְשַׁעְיָהוּ כ״ה:ו׳–ט׳ (כל הקטע — משתה ההרים) · רמב״ם, הלכות מְלָכִים י״ב:ב׳ · ברכת המזון „הוא מלך טוב ומיטיב לכל" · רש״ש, סדור הרש״ש · רמח״ל, דעת תבונות · בן איש חי, שנה ראשונה, אמור §כ״ב · משנה אבות ד:כ״ב</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Yeshayahu 25:8 ist der zentrale Vers des Sieges über den Tod: <em>„בִּלַּע הַמָּוֶת לָנֶצַח וּמָחָה אֲדֹנָי אֱלֹהִים דִּמְעָה מֵעַל כׇּל פָּנִים וְחֶרְפַּת עַמּוֹ יָסִיר מֵעַל כׇּל הָאָרֶץ כִּי אֲדֹנָי דִּבֵּר"</em> — Er verschlingt den Tod für immer, und Adonai Elohim wischt die Träne ab von jedem Gesicht, und die Schmach seines Volkes wird er entfernen von der ganzen Erde, denn Adonai hat gesprochen. Drei Aktionen: Tod-Verschlingung, Tränen-Wischung, Schmach-Entfernung. Die Reihenfolge ist sephardisch theologisch wichtig — die Tränen-Wischung folgt der Tod-Verschlingung, weil so lange Tod existiert, fließen Tränen. Wenn Tod verschlungen ist, fließen keine Tränen mehr; Adonai wischt die übrigen ab als Gestus der Tröstung. Die Schmach-Entfernung schließlich ist die kollektive Heilung des Volkes Israel — die historische Demütigung, die Verfolgungs-Geschichte, die Anti-jüdische Verachtung wird endgültig aufgehoben. Yeshayahu 25:6-9 entfaltet das Gesamt-Bild: Adonai Tzewaot wird auf diesem Berg (Yerushalayim, der Berg Moriah) ein <em>Mahl der Fetten</em> (Mishteh Schmanim) für <em>alle Völker</em> bereiten — universelles Festmahl der messianischen Zeit. Vom Berg Yerushalayim aus wird das Mahl angeboten; die Völker steigen hinauf, um teilzuhaben. Vers 9 fügt die Anerkennungs-Klausel hinzu: <em>„וְאָמַר בַּיּוֹם הַהוּא הִנֵּה אֱלֹהֵינוּ זֶה קִוִּינוּ לוֹ וְיוֹשִׁיעֵנוּ זֶה אֲדֹנָי קִוִּינוּ לוֹ נָגִילָה וְנִשְׂמְחָה בִּישׁוּעָתוֹ"</em> — An jenem Tag werden sie sagen: siehe, das ist unser Gott, auf ihn haben wir gewartet, und er wird uns retten; das ist Adonai, wir wollen jubeln und uns freuen seines Heils. Diese Anerkennungs-Klausel ist sephardisch wichtig: die Erlösung wird <em>nachträglich erkannt</em> — das Volk und die Völker erkennen erst nach den Ereignissen, dass diese die langersehnte Geulah waren. Rambam (Hilchot Melachim 12:2) zitiert Yeshayahu 25 in seinem Maschiach-Kapitel und macht klar: die Verheißungen sind <em>real</em>, nicht metaphorisch. Tod wird tatsächlich verschlungen, Tränen werden tatsächlich abgewischt. Aber: kein Naturwunder im Sinne der „Wölfe als Lämmer" — die <em>moralisch-existentielle</em> Realität verändert sich, nicht die biologische. Tod hört auf, weil das Schwerewesen, das den Tod ermöglicht (Yetzer HaRa, kosmische Brüche), aufgehoben ist. Rashash (Sidur HaRashash) lehrt die kabbalistische Tiefe: <em>Bila HaMavet</em> ist Aufhebung der <em>Sitra Achra</em> (der „anderen Seite", des Bösen) auf kosmischer Ebene. Tod ist nicht primär biologisches Phänomen, sondern <em>kosmische Bruchlinie</em> zwischen Leben und Nicht-Leben. Wenn die Sitra Achra aufgehoben ist, hört der Tod als Phänomen auf — weil seine kosmische Wurzel weg ist. Die Tränen-Wischung ist nicht <em>einzelne</em> Tröstung, sondern Aufhebung der <em>kosmischen Trauer-Strukturen</em>, die seit der Urzeit der Welt durchziehen. Ramchal (Da'at Tevunot) verbindet: die Träne ist Manifestation der Trennung-zwischen-Mensch-und-Adonai (Hester Panim); wenn Hester Panim aufgehoben ist, hört die Träne auf. Direkte Schau Adonais lässt keine Träne mehr zu. Avot 4:22 lehrt das berühmte Wort: <em>„יָפָה שָׁעָה אַחַת שֶׁל קוֹרַת רוּחַ בָּעוֹלָם הַבָּא מִכׇּל חַיֵּי הָעוֹלָם הַזֶּה"</em> — schöner ist eine Stunde der Seelenerquickung in der kommenden Welt als das ganze Leben dieser Welt. Diese Aussage ist sephardisch ein praktisches <em>Trost-Wort</em> bei Trauer und Verlust: das, was wir hier verlieren, gewinnen wir dort in unverhältnismäßiger Fülle. Eine Stunde dort ist mehr als ein Leben hier. Ben Ish Chai (Shanah Rishona, Parashat Emor §22) lehrt eine zentrale praktische Konsequenz: Wer in dieser Welt Tränen-Wischung übt — Trauernde tröstet, Tröstung-Brachot mit Kawanah spricht, Empathie zeigt — übt das ein, was Adonai im großen Maßstab tun wird. Sephardischer Standard für Brachat HaMazon (Birkat HaMazon nach dem Essen): bei der vierten Brachah <em>„HaTov VeHaMetiv"</em> bei den Worten „<em>hu melech tov umetiv lakol</em>" innerlich beten: „<em>Adonai — der gut ist und Gutes tut allen — möge bald die Stunde kommen, in der du den Tod verschlingst und die Tränen abwischst.</em>" Die Brachot HaMazon-Vierte-Brachah wurde laut Talmud (Berachot 48b) von den Weisen Yavneh nach dem Bar-Kochba-Aufstand eingeführt — Erinnerung an das letzte tragische Ereignis, das der Maschiach-Erfüllung entgegensteht. Sephardisch (Aleppo, Marokko) wird diese Brachah mit besonderer Trauer-Tröstungs-Kawanah gesprochen.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Brachat HaMazon — vierte Brachah mit erweiterter Kawanah</em>: Sephardisch nach Ben Ish Chai (Emor §22) — bei jedem Birkat HaMazon (täglich nach Brot-Mahl, dreimal täglich an Schabbat und Feiertagen) bei der vierten Brachah <em>„HaTov VeHaMetiv"</em> innerlich pause, atmen, visualisieren: Adonai der den Tod verschlingt und die Tränen abwischt. Bei den Schluss-Worten <em>„hu melech tov umetiv lakol"</em> innerlich beten: „<em>Möge bald die Stunde kommen.</em>" (2) <em>Tröstungs-Brachah bei Trauernden</em>: Sephardischer Brauch — beim Trösten Trauernder (Schiwa-Besuche, Levayah, Yahrzeit-Begleitung) die traditionelle sephardische Tröstungsformel sprechen: <em>„המקום ינחם אתכם בתוך שאר אבלי ציון וירושלים"</em> (haMakom yenachem etchem betoch sche'ar avelei Tzion viYrushalayim) — Adonai möge euch trösten unter den übrigen Trauernden Tzions und Yerushalayims. Beim Sprechen Kawanah: dies ist Mikrokosmus der „Tränen-Wischung" — das, was Adonai im Großen tun wird, übe ich hier im Kleinen ein. (3) <em>Aktives Tränen-Wischen als Mitzwah</em>: Sephardisch (Ben Ish Chai, Emor §22) — wer einen Trauernden weinen sieht, soll nicht beschämt wegschauen, sondern bewusst da sein, manchmal physisch die Hand reichen, manchmal stille Anwesenheit. Diese aktive Empathie ist Vor-Übung der „Mechiyat Dim'ah" — das Tränen-Wischen, das Adonai im großen Maßstab tun wird. (4) <em>Bei Schwierigkeiten oder eigenem Schmerz</em>: Sephardisch leise sprechen: „<em>Adonai — der den Tod verschlingt und die Tränen abwischt — du wischst auch meine Tränen heute. Möge die Schwierigkeit ein Stein hinzu in meinem Vertrauen sein, dass die Stunde der vollständigen Tränen-Wischung kommt.</em>" (5) <em>Avot 4:22 als Trauer-Tröstung</em>: Sephardischer Brauch — bei eigenem Verlust oder beim Trösten anderer das Avot 4:22-Wort innerlich rezitieren: „<em>Schöner ist eine Stunde der Seelenerquickung in der kommenden Welt als das ganze Leben dieser Welt.</em>" Diese Wendung verwandelt Verlust in Vor-Freude: die geliebte Person ist nicht entzogen, sondern zur höheren Form versetzt. (6) <em>Wenn man Nachrichten von Tragödien hört</em> (Krieg, Terror, Naturkatastrophen): Sephardisch leise sprechen: „<em>Adonai — der den Tod verschlingt — möge bald die Stunde kommen, in der diese Tragödien nicht mehr möglich sind. Möge die Schmach Israels und der Menschheit aufgehoben werden.</em>" (7) <em>Beim Aufhören-zu-Trauern (nach Schiwa, Schloschim, Jahr)</em>: Sephardisch — beim Übergang aus den Trauer-Phasen leise sprechen: „<em>Adonai — du wischst meine Tränen ab. Möge dieser Übergang ein Vor-Klang sein der vollendeten Tränen-Wischung. Ich kehre ins Leben zurück, mit der Verheißung im Herzen.</em>"
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag tch">בִּלַּע הַמָּוֶת</span>
+        <span class="tikkun-tag tch">מָחָה דִּמְעָה</span>
+        <span class="tikkun-tag tch">חֶרְפָּה תָּסוּר</span>
+        <span class="tikkun-tag tch">נִצָּחוֹן</span>
+        <span class="tikkun-tag tch">גְּבוּרָה</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">שִׁיא — ff · הַסְּעוּדָה הָעוֹלָמִית</div>
+      <div class="climax-box tch">
+        <div class="instrument-note">[acoustic guitar — full Hijaz chord ff (fortississimo), the universal banquet on the mountain, all peoples gathered, no percussion, no drums] Gitarre: Voller Hijaz-Akkord, fortississimo — das universelle Festmahl auf dem Berg, alle Völker versammelt.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">סְעוּדָה! — בָּהָר הַזֶּה! — לְכׇל הָעַמִּים!</span>
+            <span class="line">הַמָּוֶת! — בָּלוּעַ! — לָנֶצַח!</span>
+            <span class="line">דִּמְעָה! — נִמְחָה! — מִכׇּל פָּנִים!</span>
+            <span class="line">גְּבוּרָה! — הַנִּצָּחוֹן! — שֶׁל אֲדֹנָי!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Festmahl! — Auf diesem Berg! — Für alle Völker!</span>
+            <span class="line">Der Tod! — Verschlungen! — Auf ewig!</span>
+            <span class="line">Träne! — Abgewischt! — Von jedem Gesicht!</span>
+            <span class="line">Gevurah! — Der Sieg! — Adonais!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">קוֹדָה — דְּמָמָה שֶׁל הַפָּנִים הַיְבֵשִׁים</div>
+      <div class="coda-box tch">
+        <div class="instrument-note">[acoustic guitar — Hijaz dissolving into the still warmth of dry faces, no more tears, no percussion] Gitarre: Hijaz löst sich in die stille Wärme der trockenen Gesichter auf — keine Tränen mehr.</div>
+        <div class="coda-whisper tch">
+          <strong>גְּבוּרָה</strong> — בִּלַּע הַמָּוֶת — <strong>לָנֶצַח</strong> — וּמָחָה דִּמְעָה — <strong>מֵעַל כׇּל פָּנִים</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ד</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XIV · Billa HaMawet laNezach</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Jeschajahu 25:8</strong> („בלע המות לנצח ומחה … דמעה מעל כל פנים“) und der ganze Abschnitt <strong>25:6–9</strong> mit dem Gastmahl auf dem Berg; im Text mit אֲדֹנָי wiedergegeben.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Melachim 12:2.</strong> In diesem Projekt bereits im Volltext gelesen — „יעמוד נביא לישר ישראל … אלא לשום שלום בעולם“; dasselbe Kapitel warnt ausdrücklich vor dem Berechnen der Endzeit.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Awot 4:22</strong> — „הילודים למות והמתים להחיות“, thematisch genau der Bogen des Liedes. Zu beachten: in manchen Ausgaben als 4:29 gezählt. <strong>„הוא מלך טוב ומיטיב לכל“</strong> im Birkat HaMazon — Verortung stimmt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom“ → Sidur HaRaschasch.</strong></span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ramchal, Da’at Tewunot</strong> und <strong>Ben Isch Chai, Schanah Rischonah Emor §22.</strong> Beide unter Vorbehalt.</span></div>
+      </div>
+      <div class="q-note"> Melachim 12:2 stammt aus der Volltextprüfung der Datei Malchut I–IV; die Awot-Stelle wurde gegen den Mischna-Text geprüft.</div>
+    </div>
+  </section>
+
+
+  <!-- LIED XV — יְשֵׁנֵי אַדְמַת עָפָר · BINAH · BAYAT -->
+  <section class="song-section tch-song" id="song-15">
+    <div class="song-header">
+      <div class="song-num tch">טו</div>
+      <div class="song-meta">
+        <div class="korban-badge tch">Binah — בִּינָה · Mütterliche Schwelle des Erwachens</div>
+        <div class="song-title-he">יְשֵׁנֵי אַדְמַת עָפָר יָקִיצוּ — Schlafende des Erdstaubs erwachen</div>
+        <div class="song-title-de">Manche zum ewigen Leben, manche zur Schmach — Daniels Vision der gerechten Trennung</div>
+        <div><span class="maqam-badge maqam-bayat">Maqam Bayat</span></div>
+        <div class="source-badge">דָּנִיֵּאל י״ב:ב׳–ג׳ · רמב״ם הלכות תשובה ח:ב׳–ז׳ · רמב״ם הלכות מלכים י״א:ג׳ · ברכות יז:א׳ · רמח״ל דעת תבונות · רש״ש, סדור הרש״ש · בן איש חי שנה ראשונה ויחי §ז׳ · משנה אבות ג:א׳</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">פְּתִיחָה — וְרַבִּים מִיְּשֵׁנֵי אַדְמַת עָפָר יָקִיצוּ</div>
+      <div class="instrument-note">[solo acoustic guitar — Bayat opening with deep maternal contemplation, the sleepers of the dust awakening, rubato, no percussion, no drums, no beat] Gitarre: Bayat-Maqam öffnet mit tiefer mütterlicher Kontemplation — die Schlafenden des Erdstaubs erwachen.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — וְרַבִּים מִיְּשֵׁנֵי — אַדְמַת עָפָר יָקִיצוּ,</span>
+          <span class="line">אֵלֶּה לְחַיֵּי עוֹלָם — וְאֵלֶּה לַחֲרָפוֹת,</span>
+          <span class="line">לְדִרְאוֹן עוֹלָם — אָמַר דָּנִיֵּאל,</span>
+          <span class="line">בִּינָה — שֶׁל הַהַקִּיצָה הַגְּדוֹלָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — und viele von den Schlafenden — des Erdstaubs werden erwachen,</span>
+          <span class="line">diese zum ewigen Leben — und jene zur Schmach,</span>
+          <span class="line">zur ewigen Verachtung — sprach Daniel,</span>
+          <span class="line">Binah — des großen Erwachens.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">בֵּית א — וְהַמַּשְׂכִּילִים יַזְהִירוּ כְּזֹהַר הָרָקִיעַ</div>
+      <div class="instrument-note">[acoustic guitar — Bayat radiant, the wise will shine like the brightness of the firmament, those who lead the many to righteousness like the stars forever, no percussion] Gitarre: Bayat strahlend — die Weisen werden leuchten wie der Glanz des Firmaments, die Vielen-zur-Gerechtigkeit-Führende wie Sterne ewig.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">וְהַמַּשְׂכִּילִים — יַזְהִירוּ כְּזֹהַר הָרָקִיעַ,</span>
+          <span class="line">וּמַצְדִּיקֵי הָרַבִּים — כַּכּוֹכָבִים לְעוֹלָם וָעֶד,</span>
+          <span class="line">דָּנִיֵּאל י״ב:ג׳ — הַחֲזוֹן,</span>
+          <span class="line">בִּינָה — שֶׁל הַזּוֹהַר הַשְּׁמֵימִי.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Und die Verständigen — werden leuchten wie der Glanz des Firmaments,</span>
+          <span class="line">und die Vielen-zur-Gerechtigkeit-Führende — wie Sterne auf ewig,</span>
+          <span class="line">Daniel 12:3 — die Vision,</span>
+          <span class="line">Binah — des himmlischen Glanzes.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">בֵּית ב — רמב״ם וְהַמִּשְׁפָּט הַצּוֹדֵק</div>
+      <div class="instrument-note">[acoustic guitar — Bayat just, Rambam clarifies — only the righteous are resurrected for eternal life, no percussion] Gitarre: Bayat gerecht — Rambam erklärt: nur die Gerechten werden zur ewigen Lebens-Stufe auferweckt.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">רמב״ם לִמֵּד — מִי שֶׁיִּזְכֶּה,</span>
+          <span class="line">לְחַיֵּי הָעוֹלָם הַבָּא — צַדִּיקִים בִּלְבָד,</span>
+          <span class="line">כׇּל יִשְׂרָאֵל — חוּץ מִיחִידִים,</span>
+          <span class="line">בִּינָה — שֶׁל הַמִּשְׁפָּט הָאֶמֶת.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Rambam lehrte — wer würdig wird,</span>
+          <span class="line">zur Stufe der kommenden Welt — Gerechte allein,</span>
+          <span class="line">ganz Israel — außer einzelnen,</span>
+          <span class="line">Binah — des wahren Gerichts.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · mf · f</div>
+      <div class="refrain-box tch">
+        <div class="instrument-note">[acoustic guitar — Bayat refrain, the sleepers awakening, the wise shining like stars, mf → mf → f, no percussion] Gitarre: Bayat-Thema — die Schlafenden erwachen, die Weisen leuchten wie Sterne.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">יְשֵׁנֵי — אַדְמַת עָפָר — יָקִיצוּ,</span>
+            <span class="line">אֵלֶּה — לְחַיֵּי עוֹלָם — בְּצֶדֶק,</span>
+            <span class="line">מַשְׂכִּילִים — יַזְהִירוּ — כַּכּוֹכָבִים,</span>
+            <span class="line">בִּינָה — שֶׁל הַהַקִּיצָה — הַשְּׁלֵמָה.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Schlafende — des Erdstaubs — erwachen,</span>
+            <span class="line">diese — zum ewigen Leben — in Gerechtigkeit,</span>
+            <span class="line">Verständige — werden leuchten — wie Sterne,</span>
+            <span class="line">Binah — des Erwachens — des vollendeten.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">גֶּשֶׁר — אָבוֹת ג:א׳ וְהָאַחְרָיוּת</div>
+      <div class="bridge-box tch">
+        <div class="instrument-note">[acoustic guitar — Bayat bridge, Avot 3:1 — know whence you came and whither you are going, before whom you will give account, no percussion] Gitarre: Bayat als Brücke — Avot 3:1: wisse, woher du kamst, wohin du gehst, vor wem du Rechenschaft ablegen wirst.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">אָבוֹת ג:א׳ — לִמֵּד,</span>
+            <span class="line">מֵאַיִן בָּאתָ — וּלְאָן אַתָּה הוֹלֵךְ,</span>
+            <span class="line">וְלִפְנֵי מִי — אַתָּה עָתִיד לִתֵּן דִּין וְחֶשְׁבּוֹן,</span>
+            <span class="line">בִּינָה — שֶׁל הַהֵכָל הַפְּנִימִי.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Avot 3:1 — lehrte,</span>
+            <span class="line">woher du gekommen bist — und wohin du gehst,</span>
+            <span class="line">und vor wem — du Rechenschaft ablegen wirst,</span>
+            <span class="line">Binah — der inneren Halle.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box tch">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן טו — הַקַּדִּישׁ בְּכַוָּנַת הַתְּחִיָּה וְלִמּוּד דָּנִיֵּאל</div>
+        <div class="tikkun-title-de">Tikkun XV – Kaddisch mit Auferstehungs-Kawanah und Daniel-12-Studium</div>
+        <div class="tikkun-src">דָּנִיֵּאל י״ב:ב׳–ג׳ („וְרַבִּים מִיְּשֵׁנֵי אַדְמַת עָפָר יָקִיצוּ אֵלֶּה לְחַיֵּי עוֹלָם … וְהַמַּשְׂכִּילִים יַזְהִירוּ כְּזֹהַר הָרָקִיעַ") · רמב״ם, הלכות תשובה ח:ב׳–ז׳ · רמב״ם, הלכות מְלָכִים י״א:ג׳ · ברכות יז:א׳ · רמח״ל, דעת תבונות · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, ויחי §ז׳ · משנה אבות ג:א׳ · נוסח הקדיש („יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ")</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Daniel 12:2-3 enthält die wichtigste explizite Auferstehungs-Vision des Tanach: <em>„וְרַבִּים מִיְּשֵׁנֵי אַדְמַת עָפָר יָקִיצוּ אֵלֶּה לְחַיֵּי עוֹלָם וְאֵלֶּה לַחֲרָפוֹת לְדִרְאוֹן עוֹלָם · וְהַמַּשְׂכִּילִים יַזְהִירוּ כְּזֹהַר הָרָקִיעַ וּמַצְדִּיקֵי הָרַבִּים כַּכּוֹכָבִים לְעוֹלָם וָעֶד"</em> — Viele von den Schlafenden des Erdstaubs werden erwachen, diese zum ewigen Leben, jene zur Schmach und ewigen Verachtung; und die Verständigen (Maskilim) werden leuchten wie der Glanz des Firmaments, und die Vielen-zur-Gerechtigkeit-Führende (Matzdikei HaRabim) wie die Sterne auf ewig. Diese zwei Verse sind sephardisch von zentraler theologischer Bedeutung, weil sie die <em>differenzierte</em> Auferstehungs-Lehre etablieren: nicht alle erwachen zum gleichen Schicksal. Manche zur Olam HaBa-Stufe, manche zur Schmach. Das Wort <em>„rabim"</em> (viele, nicht „alle") deutet bereits auf diese Differenzierung hin. Rambam (Hilchot Teshuvah 8:2-7) klärt diese Differenzierung weiter: Olam HaBa ist die Stufe für Tzaddikim. Für andere ist die Auferstehung selbst <em>nicht</em> automatisch — Rambam zitiert die Mishnah Sanhedrin 10:1: „<em>kol Yisrael yesh lahem chelek le'olam haba</em>" — ganz Israel hat Anteil an der kommenden Welt, mit Ausnahmen einzelner spezifizierter Verbrechen. Rambam (Hilchot Melachim 11:3) fügt eine wichtige Klarstellung hinzu: das genaue Wer-und-Wann der Auferstehung ist <em>verborgen</em> (Sof davar — diese Dinge sind verborgen). Man soll nicht spekulieren, wer dazugehört und wer nicht — diese Beurteilung ist ausschließlich Adonais. Rambam ermutigt: solange du im Vorraum (Olam HaZeh) bist, bereite dich vor, lebe als ob du dazugehörst. Berachot 17a (das wir bereits in Lied X und XII als Olam-HaBa-Beschreibung sahen) ergänzt: die Tzaddikim sitzen mit ihren Atarot und genießen vom Schechinah-Glanz. Das ist die Stufe, zu der die Auferstandenen aus Daniel 12:2 erste Gruppe gelangen. Das Bild der <em>Maskilim leuchten wie Sterne</em> (Daniel 12:3) ist sephardisch zentral für die Tora-Lerner-Tradition: jeder Maskil — Tora-Gelehrter, der sein Wissen <em>vermittelt</em> (matzdik et harabim) — wird in Olam HaBa als Stern leuchten. Das ist nicht generischer Heiligen-Heiligenschein, sondern <em>spezifische biographische Glorie</em>: jeder eigene Stern, gewebt aus der eigenen Maskil-Tätigkeit. Rashash (Sidur HaRashash) lehrt die kabbalistische Tiefe: <em>Binah</em> ist die mütterliche Sefirah, die <em>Erkenntnis als Geburt</em> ermöglicht (siehe auch Lied VI über Binah und universelle Erkenntnis). Das Erwachen aus dem Erdstaub ist <em>Wieder-Geburt</em> aus dem mütterlichen Schoß der Erde. Jede Neschama, die schläft, wartet auf die kommende Wieder-Geburt — wie ein Embryo im Mutterleib auf die Geburt wartet. Die Erde selbst ist <em>imah</em> (Mutter) der Auferstandenen, sie wird sie in der bestimmten Zeit <em>gebären</em>. Das Bild ist sephardisch tröstlich für Trauernde: das Grab ist nicht <em>Endstation</em>, sondern <em>Mutterleib der Wiedergeburt</em>. Ramchal (Da'at Tevunot) verbindet: die Stufung der Auferstehung — Tzaddikim zuerst, dann andere — entspricht der ontologischen Stufung der Erkenntnis. Wer im Diesseits Erkenntnis sammelte, wird zuerst erweckt, weil seine Neschama bereits empfangsbereit ist. Wer wenig sammelte, braucht längeren Schlaf-Reinigungs-Prozess vor dem Erwachen. Ben Ish Chai (Shanah Rishona, Parashat Vayechi §7) lehrt eine zentrale praktische Konsequenz: <em>Maskil-werden</em> heute ist Vor-Stern-werden für Olam HaBa. Wer heute lehrt, übt das Sterne-Werden ein. Jede Tora-Stunde, die ich anderen vermittle, ist Strahl meines zukünftigen Sterns. Sephardischer Brauch: am Erev Schabbat Daniel 12 mit der Familie lesen — die Vision des Erwachens wird als Familien-Hoffnung kultiviert. Sephardischer Standard für Kaddisch (besonders bei Trauer-Kaddisch nach Petira): die Worte <em>„yehe shme rabba mevorach le'alam ul'almei almaya"</em> mit Auferstehungs-Kawanah sprechen — die kollektive Antwort der Gemeinde verstärkt die Auferstehungs-Verheißung. Ben Ish Chai (Vayechi §7): die kollektive Antwort der Gemeinde im Kaddisch ist <em>kosmische Beschleunigung</em> der Auferstehung des Verstorbenen.
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Kaddisch mit Auferstehungs-Kawanah</em>: Sephardisch (Ben Ish Chai, Vayechi §7) — wer Trauer-Kaddisch sagt (für Eltern, Verwandte) bei den Worten <em>„yitgadal veyitkadasch shme rabba"</em> innerlich beten: „<em>Adonai — möge der Verstorbene unter den Maskilim sein, die wie Sterne leuchten. Möge mein Kaddisch ein Strahl seines Sterns werden.</em>" Die Gemeinde-Antwort <em>„yehe shme rabba mevorach"</em> verstärkt diese Auferstehungs-Hoffnung kollektiv. Sephardisch: bei jedem Kaddisch im Schul (auch wenn nicht eigener Trauer-Kaddisch) mit einklingen — das ist Bei-Tragen zur kollektiven Auferstehungs-Bewegung. (2) <em>Daniel 12 als jährliches Lernen</em>: Sephardischer Minhag — mindestens einmal jährlich (traditionell zwischen Tu B'Av und Rosch HaSchana, der Vorbereitungszeit) das ganze Daniel 12 mit Raschi und Ibn Ezra studieren. Mit Kawanah: „<em>Möge ich unter den Maskilim und Matzdikei HaRabim sein.</em>" (3) <em>Lehren als Vor-Stern-Werden</em>: Sephardisch (Ben Ish Chai) — wer Eltern, Lehrer, Mentor oder informeller Lehrer ist, soll die Lehr-Tätigkeit mit Daniel-12-Kawanah verbinden: „<em>Adonai — jede Lehr-Tat ist Strahl meines zukünftigen Sterns. Möge ich nicht ‚nur Wissen' weitergeben, sondern Erkenntnis-Fähigkeit aufbauen — Matzdik et harabim.</em>" Vor-Schul- und vor-Vortrag-Kawanah: einen Atem nehmen, leise sprechen: „<em>Daniel 12:3 — kakkochavim leOlam vaEd.</em>" (4) <em>Bei Friedhofs-Besuchen mit Yeshenei-Kawanah</em>: Sephardisch — am Grab nicht nur „Mechayeh HaMetim" (siehe Tikkun XIII), sondern auch „<em>Yeshenei admat afar yakitzu</em>"-Vers leise sprechen, mit Kawanah: „<em>Schlafende des Erdstaubs werden erwachen — möge auch dieser/diese hier zum ewigen Leben erwachen, möge er/sie unter den Maskilim sein.</em>" (5) <em>Avot 3:1 als wöchentliche Selbstprüfung</em>: Sephardisch (besonders am Erev Schabbat oder Schabbat-Nachmittag) Avot 3:1 als Selbstprüfung: <em>„Wisse, woher du gekommen bist — und wohin du gehst — und vor wem du Rechenschaft ablegen wirst."</em> Drei Fragen, eine Stunde Reflexion: (a) Woher? (Aus einer Tropfen — Akawah-Demut). (b) Wohin? (Zum Erdstaub und zur Auferstehung). (c) Vor wem? (Vor dem König der Könige, Adonai). Diese wöchentliche Selbstprüfung verankert Daniel-12-Bewusstsein im Alltag. (6) <em>Bei Yahrzeit als Maskil-Gedenken</em>: Sephardisch — bei jeder Yahrzeit eines Tora-lehrenden Verwandten (Lehrer, Vater der gelehrt hat, Mutter die Kinder erzog mit Tora-Inhalt) besondere Kawanah: „<em>Daniel 12:3 — möge er/sie unter den Maskilim sein, die wie Sterne leuchten. Möge mein Yahrzeit-Lernen heute Strahl seines/ihres Sterns sein.</em>" Im Yahrzeit Mishnah lernen mit dieser Verbindung. (7) <em>Bei Kindern und Jugendlichen, die zur Tora kommen</em> (Bar/Bat Mitzwah, Aliyah la-Tora, Tora-Hochzeit-Drascha): Sephardisch leise sprechen: „<em>Adonai — möge dieses Kind ein Maskil und Matzdik werden, möge sein/ihr Stern in Olam HaBa hell leuchten.</em>" Dies ist Mikrokosmus der Vor-Stern-Bildung.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag tch">יְשֵׁנֵי אַדְמַת עָפָר</span>
+        <span class="tikkun-tag tch">יָקִיצוּ</span>
+        <span class="tikkun-tag tch">מַשְׂכִּילִים</span>
+        <span class="tikkun-tag tch">כַּכּוֹכָבִים</span>
+        <span class="tikkun-tag tch">בִּינָה</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">שִׁיא — f · הַכּוֹכָבִים הַזּוֹהֲרִים</div>
+      <div class="climax-box tch">
+        <div class="instrument-note">[acoustic guitar — full Bayat chord forte, the radiant stars of the Maskilim and Matzdikei HaRabim, no percussion, no drums] Gitarre: Voller Bayat-Akkord, forte — die strahlenden Sterne der Maskilim und Matzdikei HaRabim.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">כּוֹכָבִים! — זוֹהֲרִים! — לְעוֹלָם!</span>
+            <span class="line">מַשְׂכִּילִים! — מַצְדִּיקֵי הָרַבִּים! — כֻּלָּם!</span>
+            <span class="line">יְשֵׁנֵי עָפָר! — קָמִים! — לְצֶדֶק!</span>
+            <span class="line">בִּינָה! — הַהַקִּיצָה! — הַעוֹלָמִית!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Sterne! — Strahlend! — Auf ewig!</span>
+            <span class="line">Verständige! — Vielen-zur-Gerechtigkeit-Führende! — Alle!</span>
+            <span class="line">Erdstaub-Schlafende! — Auferstehen! — Zur Gerechtigkeit!</span>
+            <span class="line">Binah! — Das Erwachen! — Universell!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label tch">קוֹדָה — דְּמָמָה שֶׁל הַזֹּהַר הַשְּׁמֵימִי</div>
+      <div class="coda-box tch">
+        <div class="instrument-note">[acoustic guitar — Bayat dissolving into the still radiance of the heavenly stars, no percussion] Gitarre: Bayat löst sich in den stillen Glanz der himmlischen Sterne auf.</div>
+        <div class="coda-whisper tch">
+          <strong>בִּינָה</strong> — וְרַבִּים מִיְּשֵׁנֵי — <strong>אַדְמַת עָפָר יָקִיצוּ</strong> — מַשְׂכִּילִים יַזְהִירוּ — <strong>כַּכּוֹכָבִים</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ט״ו</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XV · Jeschenej Admat Afar Jakizu</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Daniel 12:2–3</strong> — „ורבים מישני אדמת עפר יקיצו, אלה לחיי עולם … והמשכילים יזהירו כזוהר הרקיע“; der einzige explizite Auferstehungsvers der Ketuwim, korrekt zitiert.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Teschuwah 8:2–7.</strong> 8:2 wurde für die Datei Geulah IX–XII im Volltext gelesen — „העולם הבא אין בו גוף וגויה אלא נפשות הצדיקים בלבד“, und die Krone der Zaddikim ist dort die <em>Erkenntnis</em>, nicht eine getragene Krone. Die Verbindung zu <strong>Berachot 17a</strong> ist damit belegt: der Rambam führt die Baraita an derselben Stelle als „כך אמרו חכמים הראשונים“ an.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Melachim 11:3</strong> („ואל יעלה על דעתך שהמלך המשיח צריך לעשות אותות ומופתים“) und <strong>Mischna Awot 3:1</strong> („דע מאין באת ולאן אתה הולך“).</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom“ → Sidur HaRaschasch.</strong></span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ramchal, Da’at Tewunot</strong> und <strong>Ben Isch Chai, Schanah Rischonah Wajechi §7.</strong> Unter Vorbehalt.</span></div>
+      </div>
+      <div class="q-note">Teschuwah 8:2 und Melachim 11:3 stammen aus den bereits durchgeführten Volltextprüfungen dieses Projekts.</div>
+    </div>
+  </section>
+
+
+  <!-- ══ SEKTION VI — SCHOFAR ══ -->
+  <div class="sec-div shf">
+    <span class="sec-num">ו</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">קוֹל הַשּׁוֹפָר — Stimme des Schofars</span>
+      <span class="sec-sub">Erstes Lied · Hod · Tägliche Tempel-Tekiot &amp; Elul-Schofar</span>
+    </div>
+  </div>
+
+
+  <!-- LIED XVI — תְּקִיעוֹת הַיּוֹם־יוֹם · HOD · BAYAT -->
+  <section class="song-section shf-song" id="song-16">
+    <div class="song-header">
+      <div class="song-num shf">טז</div>
+      <div class="song-meta">
+        <div class="korban-badge shf">Hod — הוֹד · Pracht des täglichen Klangs &amp; Elul-Erweckung</div>
+        <div class="song-title-he">תְּקִיעוֹת הַיּוֹם־יוֹם וֶאֱלוּל — Tägliche Tempel-Tekiot und Elul-Schofar</div>
+        <div class="song-title-de">21 bis 48 Tempel-Blasungen täglich, Elul-Schofar als Erweckungs-Klang</div>
+        <div><span class="maqam-badge maqam-bayat">Maqam Bayat</span></div>
+        <div class="source-badge">משנה סוכה ה:ה׳ (נ״ג:ב׳) · רמב״ם הלכות כלי המקדש ג:ד׳–ה׳ · רמב״ם הלכות שופר וסוכה ולולב א:א׳–ג׳ · רמב״ם הלכות תשובה ג:ד׳ · ערוך השולחן או״ח תקפ״א (אשכנז) · כף החיים או״ח תקפ״א · בְּמִדְבַּר י:א׳–י׳ · עָמוֹס ג:ו׳ · בן איש חי שנה ראשונה ניצבים §א׳–ה׳ · רש״ש, סדור הרש״ש · תְּהִלִּים פ״א:ד׳–ה׳</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">פְּתִיחָה — קוֹל הַשּׁוֹפָר בָּאֱלוּל</div>
+      <div class="instrument-note">[solo acoustic guitar — Bayat opening with deep daily-rhythm awakening tones, the daily Shofar-call of Elul, rubato, no percussion, no drums, no beat] Gitarre: Bayat-Maqam öffnet mit tiefen täglich-rhythmischen Erweckungs-Tönen — der tägliche Schofar-Ruf des Elul.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — קוֹל הַשּׁוֹפָר — בָּאֱלוּל,</span>
+          <span class="line">תַּשְׁרַת תַּשַׁת תַּרַת — תֵּשַׁע תְּקִיעוֹת,</span>
+          <span class="line">מֵעוֹרֵר אֶת יְשֵׁנֵי הַתְּשׁוּבָה — לִקְרַאת הַמֶּלֶךְ,</span>
+          <span class="line">הוֹד — שֶׁל הָעֵרוּת הַיּוֹמְיוֹמִית.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — die Stimme des Schofars — im Elul,</span>
+          <span class="line">Taschrat Taschat Tarat — neun Töne,</span>
+          <span class="line">erweckt die Schlafenden zur Teschuwah — dem König entgegen,</span>
+          <span class="line">Hod — des täglichen Erwachens.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">בֵּית א — בַּמִּקְדָּשׁ עֶשְׂרִים וְאַחַת תְּקִיעוֹת</div>
+      <div class="instrument-note">[acoustic guitar — Bayat structuring, in the Temple twenty-one Tekiot daily — three at gates nine at morning Tamid nine at afternoon Tamid, no percussion] Gitarre: Bayat strukturierend — im Tempel täglich 21 Tekiot: drei beim Öffnen der Tore, neun beim Morgen-Tamid, neun beim Nachmittag-Tamid.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">משנה סוכה לִמְּדָה — בַּמִּקְדָּשׁ הַשֵּׁנִי,</span>
+          <span class="line">שָׁלֹשׁ בִּפְתִיחַת שְׁעָרִים — תֵּשַׁע בְּתָמִיד שֶׁל שַׁחֲרִית,</span>
+          <span class="line">תֵּשַׁע בְּתָמִיד שֶׁל בֵּין הָעַרְבַּיִם — עֶשְׂרִים וְאַחַת בַּיּוֹם,</span>
+          <span class="line">הוֹד — שֶׁל הַסֶּדֶר הַתְּמִידִי.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Mishnah Sukkah lehrte — im zweiten Tempel,</span>
+          <span class="line">drei beim Öffnen der Tore — neun beim Morgen-Tamid,</span>
+          <span class="line">neun beim Abend-Tamid — einundzwanzig pro Tag,</span>
+          <span class="line">Hod — der ständigen Ordnung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">בֵּית ב — חֲצוֹצְרוֹת בְּמִדְבָּר עֲשָׂרָה</div>
+      <div class="instrument-note">[acoustic guitar — Bayat ancestral, the silver trumpets from Bamidbar 10:1-10 over the Korbanot, no percussion] Gitarre: Bayat altväterlich — die silbernen Trompeten aus Bamidbar 10:1-10 über den Korbanot.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">בְּמִדְבָּר י:א׳ — וַיְדַבֵּר אֲדֹנָי,</span>
+          <span class="line">עֲשֵׂה לְךָ — שְׁתֵּי חֲצוֹצְרוֹת כֶּסֶף,</span>
+          <span class="line">לְמִקְרָא הָעֵדָה — וּלְמַסַּע אֶת הַמַּחֲנוֹת,</span>
+          <span class="line">הוֹד — שֶׁל הַקּוֹל הַמְכוֹלֵל.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Bamidbar 10:1 — und Adonai sprach,</span>
+          <span class="line">mache dir — zwei silberne Trompeten,</span>
+          <span class="line">zur Berufung der Gemeinde — und zum Aufbruch der Lager,</span>
+          <span class="line">Hod — des umfassenden Klangs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · mf · f</div>
+      <div class="refrain-box shf">
+        <div class="instrument-note">[acoustic guitar — Bayat refrain, the daily awakening Shofar, mf → mf → f, no percussion] Gitarre: Bayat-Thema — das tägliche erweckende Schofar.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">שׁוֹפָר — בָּאֱלוּל — מֵעוֹרֵר,</span>
+            <span class="line">קוֹל פָּשׁוּט — מַגִּיעַ — לִשְׁכֵחֵי הַזִּכָּרוֹן,</span>
+            <span class="line">תַּשְׁרַת — תַּשַׁת — תַּרַת — תֵּשַׁע,</span>
+            <span class="line">הוֹד — שֶׁל הַקּוֹל — הַיּוֹמְיוֹמִי.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Schofar — im Elul — erweckt,</span>
+            <span class="line">einfacher Klang — erreicht — die Vergesser der Erinnerung,</span>
+            <span class="line">Taschrat — Taschat — Tarat — neun,</span>
+            <span class="line">Hod — des Klangs — des täglichen.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">גֶּשֶׁר — רמב״ם וְהָעֵרוּת הָעוֹלָמִית</div>
+      <div class="bridge-box shf">
+        <div class="instrument-note">[acoustic guitar — Bayat bridge, Rambam Hilchot Teshuvah 3:4 — the Schofar calls 'Wake up sleepers from your slumber', no percussion] Gitarre: Bayat als Brücke — Rambam Hilchot Teshuvah 3:4: das Schofar ruft „Erwacht ihr Schlafenden aus eurem Schlaf".</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רמב״ם בְּהִלְכוֹת תְּשׁוּבָה — גִּ:ד׳,</span>
+            <span class="line">אַף עַל פִּי שֶׁתְּקִיעַת שׁוֹפָר — גְּזֵרַת הַכָּתוּב,</span>
+            <span class="line">רֶמֶז יֵשׁ בּוֹ — עוּרוּ יְשֵׁנִים מִשְּׁנַתְכֶם,</span>
+            <span class="line">הוֹד — שֶׁל הַקְּרִיאָה הַעוֹלָמִית.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Rambam in Hilchot Teschuwa — 3:4,</span>
+            <span class="line">obwohl die Schofar-Blasung — Toragebot ist,</span>
+            <span class="line">ein Hinweis ist darin — erwacht ihr Schlafenden aus eurem Schlaf,</span>
+            <span class="line">Hod — des universellen Rufs.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box shf">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן טז — שׁוֹפָר אֱלוּל יוֹמְיוֹמִי וְלִמּוּד תָּמִיד</div>
+        <div class="tikkun-title-de">Tikkun XVI – Tägliches Elul-Schofar und Tamid-Mishnah-Lernen als Tempel-Erinnerung</div>
+        <div class="tikkun-src">משנה סוכה ה:ה׳ (נ״ג:ב׳) · רמב״ם, הלכות כְּלֵי הַמִּקְדָּשׁ ג:ד׳–ה׳ · רמב״ם, הלכות שופר וסוכה ולולב א:א׳–ג׳ · רמב״ם, הלכות תְּשׁוּבָה ג:ד׳ („עוּרוּ יְשֵׁנִים מִשְּׁנַתְכֶם") · ערוך השולחן או״ח תקפ״א (אשכנז) · כף החיים או״ח תקפ״א · בְּמִדְבַּר י:א׳–י׳ · עָמוֹס ג:ו׳ · בן איש חי, שנה ראשונה, ניצבים §א׳–ה׳ · רש״ש, סדור הרש״ש · תְּהִלִּים פ״א:ד׳–ה׳ („תִּקְעוּ בַחֹדֶשׁ שׁוֹפָר בַּכֶּסֶה לְיוֹם חַגֵּנוּ")</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Mishnah Sukkah 5:5 (Talmud Sukkah 53b) liefert die genaue Zählung der täglichen Tempel-Tekiot im Zweiten Tempel: <em>„אֵין פּוֹחֲתִין מֵעֶשְׂרִים וְאַחַת תְּקִיעוֹת בַּמִּקְדָּשׁ וְאֵין מוֹסִיפִין עַל אַרְבָּעִים וּשְׁמוֹנֶה"</em> — Im Tempel werden mindestens 21 Tekiot geblasen und höchstens 48. Die <em>21 Standard-Tekiot</em> verteilen sich so: 3 beim Öffnen der Tore am Morgen, 9 beim Tamid-Korban des Morgens, 9 beim Tamid-Korban des Nachmittags. Bei <em>Mussaf-Opfern</em> (Rosch Chodesch, Festtage) kommen 9 weitere hinzu = 30. Am <em>Erev Schabbat</em> kommen 6 weitere hinzu (3 zur Ankündigung des Schabbat-Beginns, 3 als Schluss der Werkwoche) = 27 (oder 36 wenn Mussaf zusammenfällt). Bei der <em>Wasser-Libation an Sukkot</em> kommen 12 weitere hinzu — Maximum 48 pro Tag. Sephardisch ist diese Zählung von größter halachischer und kabbalistischer Bedeutung. Rambam (Hilchot Klei HaMikdash 3:4-5) kodifiziert: Die <em>Chatzotzrot</em> (silberne Trompeten, von Mosche aus Bamidbar 10:1-10 angefertigt) wurden über den Korbanot geblasen, das <em>Schofar</em> nur bei besonderen Gelegenheiten (Yovel-Jahr, Rosch HaSchana). Der Tempel hatte einen entwickelten Klang-Dienst — die Tekiot waren <em>liturgische Architektur</em>, kein bloßes Geräusch. Die Genauigkeit der Zahlen (21, 48) ist sephardisch nach Rashash mit kabbalistischer Bedeutung versehen: 21 = 3 × 7 = drei Schichten des Schi'ur Komah (oben/Mitte/unten) mal sieben Sefirot der Bauschicht; 48 = 6 × 8 = sechs Tage der Schöpfung mal acht (über die Sieben hinaus = transzendente Stufe). Rambam (Hilchot Teschuvah 3:4) gibt die berühmteste rabbinische Auslegung des Schofar-Klangs in der messianischen Vorbereitungs-Zeit Elul: <em>„אַף עַל פִּי שֶׁתְּקִיעַת שׁוֹפָר בְּרֹאשׁ הַשָּׁנָה גְּזֵרַת הַכָּתוּב הִיא, רֶמֶז יֵשׁ בּוֹ כְּלוֹמַר עוּרוּ יְשֵׁנִים מִשְּׁנַתְכֶם וְנִרְדָּמִים הָקִיצוּ מִתַּרְדֵּמַתְכֶם וְחַפְּשׂוּ בְּמַעֲשֵׂיכֶם וְחִזְרוּ בִּתְשׁוּבָה וְזִכְרוּ בּוֹרַאֲכֶם"</em> — Obwohl die Schofar-Blasung an Rosch HaSchana ein direktes Tora-Gebot ist, hat es einen Hinweis: Erwacht ihr Schlafenden aus eurem Schlaf, ihr Träumenden, erwacht aus eurem Tiefschlaf, durchsucht eure Taten, kehrt um in Teschuwah und denkt an euren Schöpfer! Diese Wendung ist sephardisch das Schlüsselzitat für das Verständnis des Elul-Schofars: nicht primär Klang, sondern <em>Erweckungs-Akt</em>. Aruch HaShulchan (OC 581, aschkenasisch) · Kaf HaChaim (OC 581) kodifiziert die sephardische Standard-Praxis: vom <em>2. Elul bis 28. Elul</em> (also 27 Tage, wobei der 1. Elul als Rosch Chodesch ausgenommen ist und der 29. Elul als Erev Rosch HaSchana — letzteres zur Vermeidung der Verwechslung von freiwilliger und verpflichtender Blasung) bläst jede Gemeinde nach Schacharit Schofar. Drei Klang-Sequenzen werden gespielt: <em>Taschrat</em> (Tekiah-Schevarim-Teruah-Tekiah), <em>Taschat</em> (Tekiah-Schevarim-Tekiah), <em>Tarat</em> (Tekiah-Teruah-Tekiah) — neun Töne pro Tag. Nicht am Schabbat. Nicht am Erev Rosch HaSchana selbst. Rambam (Hilchot Schofar weSukkah weLulav 1:1-3) gibt die halachischen Standards für den physikalischen Schofar: muss von einem reinen Tier-Horn sein (idealerweise Widder, <em>Ayil</em>, in Erinnerung an Akeidat Yitzchak), nicht aus Metall, nicht aus Holz. Die genaue Form ist debattiert — sephardische Tradition (Aleppo, Marokko, Yemen) bevorzugt <em>gerade Hörner</em>, manche Yemeniten verwenden auch <em>Kudu-Hörner</em> (von afrikanischen Antilopen, sehr lange gewundene Hörner). Rashash (Sidur HaRashash) lehrt die kabbalistische Tiefe: Hod (achte Sefirah) ist die <em>Stufe der Pracht</em>, aber gleichzeitig der <em>demütigen Anerkennung</em>. Der Schofar in Elul ist nicht triumphal-laut, sondern <em>weckend-prüfend-demütig</em>. Sephardisch (Aleppo, Marokko) wird dieser Maqam-Charakter durch Bayat ausgedrückt: tief, mütterlich, demütig — nicht festlich-königlich. Die täglichen Selichot in vielen sephardischen Gemeinden öffnen entsprechend mit Bayat. Ben Ish Chai (Shanah Rishona, Parashat Nitzavim §1-5) lehrt eine zentrale praktische Konsequenz: Wer im Elul jeden Tag persönlich den Schofar hört (in Schul oder mit hoher Aufnahme-Qualität), übt Teschuwah ein und ist <em>halb-vorbereitet</em> für Rosch HaSchana. Wer überspringt, verpasst die schrittweise Erweckung — Rosch HaSchana selbst kann dann nicht die volle Tiefe erreichen. Sephardischer Minhag in Yerushalayim: nicht nur in der Synagoge, sondern auch bei Wasser-Schöpf-Praktiken (in Yerushalayim noch sphardisch praktiziert) am Erev Schabbat besonders Schofar-Reflexion: „<em>wie einst die zwölf Tekiot der Wasser-Libation an Sukkot</em>".
+        <br><br>
+        <strong>Praktische Handlung:</strong> (1) <em>Tägliches Elul-Schofar-Hören</em>: Sephardischer Standard nach Aruch HaShulchan und Ben Ish Chai (Nitzavim §1-5) — <em>vom 2. Elul bis 28. Elul</em> jeden Werktag-Morgen Schofar hören. In Schul nach Schacharit (sephardischer Standard nach Mizmor LeDavid Tehillim 27 — der täglichen Elul-Tehillim — und vor Aleinu). Wer nicht in Schul kann (Krankheit, Reise, Pandemie), Aufnahme verwenden — sephardisch akzeptabel als Notfall-Lösung, aber das gemeinschaftliche Hören ist primär. Beim Hören Kawanah: <em>„Erwacht ihr Schlafenden aus eurem Schlaf — möge das Schofar meine Seele zur Teschuwah erwecken. Möge ich für Rosch HaSchana und Yom Kippur bereit sein."</em> (2) <em>Tehillim 27 als Elul-Tehillim</em>: Sephardischer Standard — vom 1. Elul bis Hoshana Rabbah (Schluss von Sukkot, einschließlich) Tehillim 27 (<em>„LeDavid Adonai Ori veYischi"</em>) zweimal täglich (nach Schacharit und nach Mincha) sprechen. Mit Kawanah bei Vers 13: <em>„לוּלֵא הֶאֱמַנְתִּי לִרְאוֹת בְּטוּב אֲדֹנָי בְּאֶרֶץ חַיִּים"</em> — wenn ich nicht geglaubt hätte, das Gute Adonais im Land der Lebenden zu sehen … (3) <em>Tamid-Mishnah-Lernen als Tempel-Erinnerung</em>: Sephardischer Brauch — wer kann, lerne im Elul jeden Werktag eine Mishnah aus dem Traktat <em>Tamid</em> (5 Kapitel, 35 Mishnayot total — passt fast genau in die 27 Werktage des Elul plus die ersten Tage des Tischrei). Mit Kawanah: <em>„Adonai — möge mein Mishnah-Lernen Vor-Klang sein der wieder-aufgenommenen Tamid-Praxis im dritten Tempel. Möge die Stunde bald kommen."</em> Diese tägliche Tempel-Mishnah-Praxis verbindet die Auferstehungs-Hoffnung (Lieder XIII-XV) mit der Tempel-Wiederaufbau-Hoffnung (Lied VII — Nakhon Yiheyeh Har Beit Adonai). (4) <em>Selichot mit besonderer Bayat-Kawanah</em>: Sephardischer Standard — die täglichen Selichot, die beginnen in den Eidot HaMizrach (Aleppo, Damascus, Marokko, Yemen) am 2. Elul und enden mit Yom Kippur, mit Bayat-Maqam beten/singen — demütig, weckend, prüfend. Die musikalische Qualität ist nicht festlich, sondern reflektiv. (5) <em>Bei jedem Schofar-Klang die Drei-Schicht-Kawanah</em>: Sephardisch (Ben Ish Chai) — beim Hören jedes Schofar-Klangs (im Elul, auf Rosch HaSchana, Yom Kippur Ne'ila): drei Schichten visualisieren. <em>Erstens</em>, persönlich: „<em>möge mich diese Tekiah erwecken</em>". <em>Zweitens</em>, kollektiv: „<em>möge dieser Klang ganz Israel zur Teschuwah erwecken</em>". <em>Drittens</em>, kosmisch-messianisch: „<em>möge dieser Klang Vor-Klang werden für das große Schofar des Maschiach</em>" (verbindend mit Lied II — BaSchofar HaGadol). (6) <em>Bei Wasser-Schöpf-Praktiken</em>: Sephardischer Brauch in Yerushalayim noch praktiziert — am Erev Schabbat oder am Erev Festtagen beim Wasser-Schöpfen oder Wasser-Trinken aus traditionellen Quellen leise sagen: „<em>Wie einst die 12 Tekiot der Wasser-Libation an Sukkot.</em>" Verbindung zur Tempel-Praxis. (7) <em>Schluss-Tekiah am Yom-Kippur-Ne'ila</em>: Sephardisch beim Schluss-Tekiah-Gedolah am Ende von Ne'ila (eine sehr lange einzelne Tekiah) bewusst innerlich verbinden mit dem großen Maschiach-Schofar (Lied II): <em>„diese Tekiah-Gedolah ist Vor-Klang des wirklichen Tekiah-Gedolah des Maschiach. Möge bald die Stunde kommen."</em>
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag shf">תְּקִיעוֹת הַיּוֹם־יוֹם</span>
+        <span class="tikkun-tag shf">שׁוֹפָר אֱלוּל</span>
+        <span class="tikkun-tag shf">חֲצוֹצְרוֹת</span>
+        <span class="tikkun-tag shf">עוּרוּ יְשֵׁנִים</span>
+        <span class="tikkun-tag shf">הוֹד</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">שִׁיא — f · הַקּוֹל הָעוֹלֶה מִכׇּל הֶהָרִים</div>
+      <div class="climax-box shf">
+        <div class="instrument-note">[acoustic guitar — full Bayat chord forte, the daily call rising from every mountain, all of Israel awakening, no percussion, no drums] Gitarre: Voller Bayat-Akkord, forte — der tägliche Klang erhebt sich von jedem Berg, ganz Israel erwacht.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">קוֹל! — שׁוֹפָר! — בְּכׇל אֱלוּל!</span>
+            <span class="line">תַּשְׁרַת! — תַּשַׁת! — תַּרַת! — מֵעוֹרְרִים!</span>
+            <span class="line">יִשְׂרָאֵל! — חוֹזֵר! — בִּתְשׁוּבָה!</span>
+            <span class="line">הוֹד! — שֶׁל הַקְּרִיאָה! — הַיּוֹמְיוֹמִית!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Klang! — Schofar! — In jedem Elul!</span>
+            <span class="line">Taschrat! — Taschat! — Tarat! — Erwecken!</span>
+            <span class="line">Israel! — Kehrt zurück! — In Teschuwah!</span>
+            <span class="line">Hod! — Des Rufs! — Des täglichen!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label shf">קוֹדָה — דְּמָמָה שֶׁל הַקּוֹל הַמְעוֹרֵר</div>
+      <div class="coda-box shf">
+        <div class="instrument-note">[acoustic guitar — Bayat dissolving into the still echo of the daily Schofar, the listening soul, no percussion] Gitarre: Bayat löst sich in das stille Echo des täglichen Schofars auf — die hörende Seele.</div>
+        <div class="coda-whisper shf">
+          <strong>הוֹד</strong> — תְּקִיעוֹת הַיּוֹם־יוֹם — <strong>וְשׁוֹפָר אֱלוּל</strong> — עוּרוּ יְשֵׁנִים — <strong>מִשְּׁנַתְכֶם</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box shf">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ט״ז</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XVI · Teki’ot HaJom-Jom we’Elul</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Rambam, Hilchot Klei HaMikdasch 7:5–7 → 3:4–5.</strong> Die Chazozrot stehen nicht in Kapitel 7. Kapitel 3 führt sie wörtlich: „ואין פוחתין משתי חצוצרות ולא מוסיפין על עשרים ומאה … בימי המועדות כולם ובראשי חדשים היו הכהנים תוקעים בחצוצרות בשעת הקרבן והלוים אומרין שירה … החצוצרה היתה נעשית מן עשת של כסף“. Zweifach bestätigt — auch die Jeschiwa-Literatur zitiert die Trompetenzahl ausdrücklich als „הלכות כלי המקדש ג, ד“.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>„Rambam, Hilchot Schofar 1:1–3“ → Hilchot Schofar weSukkah weLulav 1:1–3.</strong> Ein eigenes Traktat „Hilchot Schofar“ gibt es nicht; der Rambam führt eine Einheit mit drei Mizwot in acht Kapiteln, Schofar 1–3. Vierter Fall dieses Fehlertyps im Gesamtwerk.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Sukkah 5:5 (Sukkah 53b)</strong> — „אין פוחתין מעשרים ואחת תקיעות במקדש“; Mischna und Blattangabe passen zueinander. Im Fließtext stand einmal „Mischnah Sukkah 53“ für eine Talmudseite; das ist auf „Talmud Sukkah 53b“ präzisiert.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Teschuwah 3:4</strong> — der Schofar als „עורו ישנים משנתכם“; dazu <strong>Bamidbar 10:1–10</strong> (die Chazozrot der Tora), <strong>Amos 3:6</strong> und <strong>Tehillim 81:4–5</strong> („תקעו בחודש שופר“). Der Vers aus Bamidbar ist genau der, den der Rambam in Klei HaMikdasch 3 anführt.</span></div>
+        <div class="q-row"><span class="q-flag f-nus">Nussach</span><span class="q-text"><strong>Aruch HaSchulchan, Orach Chaim 581</strong> ist aschkenasisch — R. Jechiel Michel Epstein. Nach der Projektregel bleibt die Quelle stehen und wird als solche benannt; als sephardische Parallele ist <strong>Kaf HaChaim, Orach Chaim 581</strong> ergänzt, der im gültigen Werkumfang liegt und denselben Siman führt. Dasselbe gilt für die aschkenasischen Haskamot in der Fußzeile.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom“ → Sidur HaRaschasch.</strong> Achter und letzter Fall dieser Datei.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ben Isch Chai, Schanah Rischonah Nizawim §1–5.</strong> Paraschah existiert; Inhalt nicht gegengelesen.</span></div>
+      </div>
+      <div class="q-note">Klei HaMikdasch 3 wurde bei Wikisource im Volltext gelesen und über eine unabhängige Jeschiwa-Quelle gegengeprüft, die dieselbe Halacha als 3:4 anführt.</div>
+    </div>
+  </section>
+
+
+  <!-- ══ CLOSING BOX — VIER LIEDER VOLLENDET ══ -->
+  <div class="closing-box">
+    <div class="closing-he">פְּתִיחַת שַׁעַר הַגְּאֻלָּה · 4 שִׁירִים נוֹסָפִים · שְׁתֵּי מַחְלְקוֹת</div>
+    <div class="closing-de">
+      Die vierte Vierergruppe des Geulah-Sefer ist vollendet.<br>
+      Drei Lieder durchschreiten <strong>Techijat HaMetim</strong> (Mystisch-Silber) — Auferstehungs-Verheißung, Sieg über Tod, Erwachen.<br>
+      Ein Lied eröffnet <strong>Kol HaSchofar</strong> (Bronze) — tägliche Tempel-Tekiot mit Elul-Schofar.<br>
+      Keter → Gevurah → Binah → Hod — vier Sefirot durch zwei Sektionen.<br>
+      Saba · Hijaz · Bayat · Bayat — vier Maqamim der Auferstehung und des erweckenden Klangs.<br>
+      Vier Tikkunim: Mechayeh-HaMetim-Brachah dreifach täglich + Glaubensartikel 13 · HaTov-VeHaMetiv-Brachah mit Tröstung-Kawanah + aktives Tränen-Wischen ·<br>
+      Kaddisch mit Auferstehungs-Kawanah + Daniel-12-Lernen · Tägliches Elul-Schofar-Hören + Tamid-Mishnah-Lernen.
+    </div>
+    <div class="closing-stats">
+      <strong>יג</strong> — יִחְיוּ מֵתֶיךָ · <strong>Maqam Saba</strong> — כֶּתֶר הַתְּחִיָּה<br>
+      <strong>יד</strong> — בִּלַּע הַמָּוֶת · <strong>Maqam Hijaz</strong> — גְּבוּרָה הַנִּצָּחוֹן<br>
+      <strong>טו</strong> — יְשֵׁנֵי אַדְמַת עָפָר · <strong>Maqam Bayat</strong> — בִּינָה הַהַקִּיצָה<br>
+      <strong>טז</strong> — תְּקִיעוֹת הַיּוֹם־יוֹם · <strong>Maqam Bayat</strong> — הוֹד הַקּוֹל הַיּוֹמְיוֹמִי
+    </div>
+  </div>
+
+
+  <!-- ══ FOOTER ══ -->
+  <div class="footer">
+    <div class="footer-world">הִלְכְתָא לִמְשִׁיחָא · שַׁעַר הַגְּאֻלָּה · הֶמְשֵׁךְ ג׳ · 4 שִׁירִים נוֹסָפִים</div>
+    <div class="footer-chain">יג — יד — טו — טז · כֶּתֶר · גְּבוּרָה · בִּינָה · הוֹד</div>
+    <div class="footer-de">
+      Basierend auf <strong>הלכתא למשיחא</strong> von Rav Shlomo Baruch Alon ·
+      Haskamot: Rav Chaim Kanievsky zt"l · Rav Aryeh Malkiel Kotler · Rav Shlomo Eliyahu Miller ·
+      Rav Yaakov Ephraim Forchheimer · Rav Itamar Garbuz · Rav Yechiel Yehuda Neustadt<br>
+      Quellen: Rambam (13 Glaubensartikel #13 · Igeret Techijat HaMetim · Hilchot Teschuwa 3:4, 8:2-7 ·
+      Hilchot Mlachim 11:3, 12:2 · Hilchot Klei HaMikdash 3:4-5 · Hilchot Schofar weSukkah weLulav 1:1-3) ·
+      Tanach (Yeshayahu 25:6-9, 26:19; Daniel 12:2-3; Bamidbar 10:1-10; Amos 3:6; Tehillim 27, 81:4-5) ·
+      Talmud (Berachot 17a; Sukkah 53b) ·
+      Mishnah (Sanhedrin 10:1; Avot 3:1, 4:22) ·
+      Aruch HaShulchan (OC 581, aschkenasisch) · Kaf HaChaim (OC 581) ·
+      Rashash (Sidur HaRashash) ·
+      Ramchal (Da'at Tevunot) ·
+      Ben Ish Chai (Shanah Rishona — Vayechi §1, §7; Emor §22; Nitzavim §1-5) ·
+      Liturgie (Mechayeh-HaMetim-Brachah · HaTov-VeHaMetiv im Birkat HaMazon · Kaddisch · Selichot · Schma She'al haMittah)<br>
+      Nussach Zadoq · Sephardische Ausrichtung; Aruch HaSchulchan und die Haskamot des zugrunde liegenden Sefer sind aschkenasisch — siehe Quellenprüfung Lied ט״ז · Maqam-Tradition aus Aleppo, Jerusalem, Damascus ·
+      Tetragrammaton durchgängig als אֲדֹנָי · Mashiach ben David ·
+      Quellen einzeln geprüft — Befunde je Lied in der Box בְּדִיקַת מְקוֹרוֹת · Erstellt April 2026 ·
+      <strong>4 Lieder · Fortsetzung des Geulah-Sefer</strong>
+    </div>
+    <div class="footer-amen">אָמֵן · יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן · עוּרוּ יְשֵׁנִים מִשְּׁנַתְכֶם · אָמֵן · אָמֵן</div>
+  </div>
+
+</div>
+</body>
+</html>

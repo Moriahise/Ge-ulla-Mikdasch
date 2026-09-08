@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="he-IL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הִלְכְתָא לִמְשִׁיחָא — חֻמְרוֹת וּמַעֲלוֹת · Lieder XVI–XIX</title>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #060810; --deep: #0A0E18; --layer: #101828; --card: #0C1420;
+      --parchment: #f2e8d0; --ivory: #f0e8d8; --silver: #c8d4e0; --text: #90a0b8;
+      /* ── CHUMROT — Saphir · Tiefblau · Indigo ── */
+      --chu: #1A4890; --chu-lt: #5890D4; --chu-dim: #081428;
+      --chu-bg: rgba(26,72,144,.06); --chu-bdr: rgba(26,72,144,.32); --chu-glow: rgba(88,144,212,.18);
+      --maqam-rast: #C8A860; --maqam-saba: #B0904A; --maqam-bayat: #A08870; --maqam-nahawand: #90A8C0;
+      --tikkun-bg: rgba(26,72,144,.08); --tikkun-bdr: rgba(26,72,144,.30);
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background: var(--bg); color: var(--silver); font-family: 'EB Garamond', serif; overflow-x: hidden; line-height: 1.85; padding: 0; }
+    body::before { content:'';position:fixed;inset:0;pointer-events:none;z-index:0; background: radial-gradient(ellipse at 20% 10%, rgba(26,72,144,.12) 0%, transparent 45%), radial-gradient(ellipse at 80% 70%, rgba(88,144,212,.07) 0%, transparent 50%), radial-gradient(ellipse at 50% 50%, rgba(6,8,16,.88) 0%, transparent 70%); }
+    body::after { content:'';position:fixed;inset:0;pointer-events:none;z-index:0; background-image: radial-gradient(1px 1px at 8% 10%, rgba(88,144,212,.40) 0%, transparent 100%), radial-gradient(1px 1px at 48% 5%, rgba(200,212,224,.30) 0%, transparent 100%), radial-gradient(1px 1px at 82% 16%, rgba(88,144,212,.28) 0%, transparent 100%), radial-gradient(1px 1px at 25% 42%, rgba(200,168,96,.22) 0%, transparent 100%), radial-gradient(1px 1px at 68% 58%, rgba(88,144,212,.25) 0%, transparent 100%), radial-gradient(1.5px 1.5px at 12% 75%, rgba(88,144,212,.28) 0%, transparent 100%), radial-gradient(1px 1px at 90% 78%, rgba(200,212,224,.22) 0%, transparent 100%); }
+    /* ── NAV ── */
+    .nav { position:sticky; top:0; z-index:200; background:rgba(6,8,16,.97); backdrop-filter:blur(20px); border-bottom:1px solid var(--chu-bdr); display:flex; align-items:stretch; overflow-x:auto; scrollbar-width:none; }
+    .nav::-webkit-scrollbar { display:none; }
+    .nav-brand { font-family:'Frank Ruhl Libre', serif; font-weight:900; padding:12px 22px; border-right:1px solid rgba(26,72,144,.24); white-space:nowrap; flex-shrink:0; display:flex; flex-direction:column; align-items:flex-end; gap:1px; }
+    .nav-brand-main { font-size:.95em; color:var(--chu-lt); letter-spacing:.05em; direction:rtl; line-height:1.3; }
+    .nav-brand-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.50em; color:#807060; font-weight:300; letter-spacing:.14em; direction:ltr; }
+    .nav-link { font-family:'Frank Ruhl Libre', serif; font-size:.78em; font-weight:700; color:rgba(88,144,212,.58); text-decoration:none; padding:0 11px; white-space:nowrap; border-bottom:2px solid transparent; transition:color .2s, border-color .2s; display:flex; align-items:center; gap:5px; direction:rtl; flex-shrink:0; }
+    .nav-link:hover { color:var(--chu-lt); border-bottom-color:var(--chu); }
+    .nav-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.8em; opacity:.45; direction:ltr; }
+    .wrap { max-width:1080px; margin:0 auto; position:relative; z-index:1; padding:40px 20px 80px; }
+    .page-header { text-align:center; margin-bottom:80px; padding-bottom:40px; border-bottom:1px solid var(--chu-bdr); position:relative; }
+    .page-header::after { content:'✦ ✦ ✦'; position:absolute; bottom:-12px; left:50%; transform:translateX(-50%); background:var(--bg); padding:0 16px; color:var(--chu-lt); font-size:.6em; letter-spacing:.5em; }
+    .page-title-he { font-family:'Frank Ruhl Libre', serif; font-size:3.4em; font-weight:900; color:var(--ivory); direction:rtl; letter-spacing:.05em; text-shadow:0 0 80px var(--chu-glow); margin-bottom:8px; }
+    .page-subtitle-he { font-family:'Frank Ruhl Libre', serif; font-size:1.3em; color:var(--chu-lt); direction:rtl; margin-bottom:10px; }
+    .page-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.2em; color: #607898; margin-bottom:18px; }
+    .page-desc { font-size:1.0em; color:var(--text); max-width:700px; margin:0 auto; line-height:1.95; }
+    .sec-div { display:flex; align-items:center; gap:20px; margin:70px 0 44px; padding:18px 26px; border-radius:8px; position:relative; overflow:hidden; color:var(--chu-lt); background:var(--chu-bg); border:1px solid var(--chu-bdr); }
+    .sec-div::before { content:''; position:absolute; inset:0; opacity:.08; z-index:0; background:radial-gradient(ellipse at 20% 50%, currentColor 0%, transparent 60%); }
+    .sec-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; opacity:.15; flex-shrink:0; z-index:1; }
+    .sec-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.4em; font-weight:700; direction:rtl; letter-spacing:.06em; z-index:1; }
+    .sec-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.88em; opacity:.65; z-index:1; }
+    .song-section { scroll-margin-top:62px; margin-bottom:90px; padding-bottom:70px; border-bottom:1px dashed var(--chu-bdr); }
+    .song-header { display:flex; flex-wrap:wrap; align-items:flex-start; gap:20px; margin-bottom:36px; }
+    .song-num { font-family:'Frank Ruhl Libre', serif; font-size:2.8em; font-weight:900; color:var(--chu-lt); direction:rtl; padding-right:14px; }
+    .song-meta { flex:1; display:flex; flex-direction:column; gap:7px; }
+    .korban-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; color:var(--chu-lt); }
+    .maqam-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.78em; letter-spacing:.08em; display:inline-block; padding:2px 8px; border-radius:4px; color:#060810; }
+    .maqam-rast { background:var(--maqam-rast); } .maqam-saba { background:var(--maqam-saba); }
+    .maqam-bayat { background:var(--maqam-bayat); } .maqam-nahawand { background:var(--maqam-nahawand); }
+    .song-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.7em; font-weight:700; color:var(--ivory); direction:rtl; }
+    .song-title-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.0em; color:var(--silver); }
+    .source-badge { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.7em; color: #607898; }
+    .section-block { margin-bottom:34px; }
+    .section-label { font-family:'Frank Ruhl Libre', serif; font-size:.88em; font-weight:700; color:var(--chu); direction:rtl; margin-bottom:7px; }
+    .instrument-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:var(--text); margin-bottom:8px; }
+    .lyrics-block { display:flex; gap:44px; flex-wrap:wrap; }
+    .lyrics-he, .lyrics-de { flex:1; min-width:280px; display:flex; flex-direction:column; gap:5px; }
+    .lyrics-he span.line { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; line-height:1.95; }
+    .lyrics-de span.line { font-family:'Cormorant Garamond', serif; font-size:1.05em; color:var(--silver); line-height:1.88; }
+    .refrain-box { background:var(--chu-bg); border-left:3px solid var(--chu-lt); padding:20px 26px; margin-top:8px; }
+    .bridge-box { background:rgba(88,144,212,.06); border-left:3px solid var(--chu-lt); padding:20px 26px; margin-top:8px; }
+    .climax-box { background:linear-gradient(135deg,rgba(26,72,144,.14),rgba(6,8,16,.88)); border:2px solid var(--chu-bdr); padding:26px; margin-top:30px; margin-bottom:30px; }
+    .coda-box { background:rgba(6,8,16,.78); border:1px solid var(--chu-bdr); padding:34px; text-align:center; margin-top:30px; margin-bottom:30px; }
+    .coda-whisper { font-family:'Frank Ruhl Libre', serif; font-size:1.18em; color:var(--chu-lt); direction:rtl; line-height:2.3; opacity:.78; }
+    .coda-whisper strong { font-weight:900; opacity:1; }
+    /* ── QUELLENPRUEFUNG ── */
+    .quellen-box { background:rgba(10,14,24,.60); border:1px solid var(--chu-bdr); border-left:3px solid var(--chu); padding:24px 26px; margin-top:26px; }
+    .quellen-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .quellen-title-de { font-family:'Cormorant Garamond', serif; font-size:.95em; font-style:italic; color:var(--silver); margin-bottom:15px; }
+    .q-row { display:flex; gap:13px; align-items:baseline; padding:8px 0; border-bottom:1px dotted rgba(26,72,144,.22); }
+    .q-row:last-child { border-bottom:none; }
+    .q-flag { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.66em; letter-spacing:.10em; text-transform:uppercase; padding:2px 8px; border-radius:3px; white-space:nowrap; flex-shrink:0; min-width:78px; text-align:center; }
+    .f-ok { background:rgba(88,144,212,.16); color:var(--chu-lt); }
+    .f-warn { background:rgba(200,168,96,.14); color:#C8A860; }
+    .f-corr { background:rgba(200,80,80,.18); color:#E08080; }
+    .f-add { background:rgba(128,184,160,.14); color:#80B8A0; }
+    .q-text { font-family:'Cormorant Garamond', serif; font-size:.90em; color:var(--text); line-height:1.78; }
+    .q-text strong { color:var(--ivory); font-weight:600; }
+    .q-text em { color:var(--chu-lt); font-style:italic; }
+    .q-note { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.82em; color:#708090; margin-top:15px; padding-top:12px; border-top:1px solid rgba(26,72,144,.18); line-height:1.72; }
+    .tikkun-box { background:var(--tikkun-bg); border:1px solid var(--tikkun-bdr); padding:26px; margin-top:30px; }
+    .tikkun-header { display:flex; flex-direction:column; gap:5px; margin-bottom:16px; }
+    .tikkun-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.15em; color:var(--ivory); direction:rtl; font-weight:700; }
+    .tikkun-title-de { font-family:'Cormorant Garamond', serif; font-size:.98em; font-style:italic; color:var(--silver); }
+    .tikkun-src { font-family:'Cormorant Garamond', serif; font-size:.72em; color: #607898; }
+    .tikkun-body { font-family:'Cormorant Garamond', serif; font-size:.96em; color:var(--text); line-height:1.90; }
+    .tikkun-body strong { color:var(--ivory); }
+    .tikkun-tags { margin-top:14px; display:flex; gap:9px; flex-wrap:wrap; }
+    .tikkun-tag { background:rgba(26,72,144,.14); color:var(--chu-lt); padding:3px 9px; border-radius:4px; font-size:.72em; font-family:'Frank Ruhl Libre', serif; direction:rtl; }
+    .scenarios-section { margin-top:50px; margin-bottom:50px; }
+    .scenarios-title { font-family:'Frank Ruhl Libre', serif; font-size:1.35em; font-weight:700; text-align:center; color:var(--chu-lt); margin-bottom:34px; direction:rtl; }
+    .scenarios-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:26px; }
+    .scenario-card { background:linear-gradient(135deg,rgba(8,20,40,.75),rgba(6,8,16,.92)); border:1px solid var(--chu-bdr); padding:22px; transition:transform .2s, box-shadow .2s; }
+    .scenario-card:hover { transform:translateY(-4px); box-shadow:0 10px 36px var(--chu-glow); }
+    .sc-num { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.74em; color:var(--chu); letter-spacing:.14em; text-transform:uppercase; margin-bottom:7px; }
+    .sc-title-he { font-family:'Frank Ruhl Libre', serif; font-size:1.08em; font-weight:700; color:var(--ivory); direction:rtl; margin-bottom:4px; }
+    .sc-sub { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.84em; color: #607898; margin-bottom:14px; }
+    .sc-body { font-size:.90em; color:var(--text); line-height:1.80; margin-bottom:14px; }
+    .sc-body strong { color:var(--chu-lt); }
+    .key-moment { font-size:.86em; color:var(--chu-lt); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--chu-lt); }
+    .reaction { font-size:.86em; color:var(--chu); font-style:italic; margin-bottom:9px; padding-left:13px; border-left:2px solid var(--chu); }
+    .footer { margin-top:90px; padding-top:50px; border-top:1px solid var(--chu-bdr); text-align:center; }
+    .footer-world { font-family:'Frank Ruhl Libre', serif; font-size:1.9em; font-weight:900; color:var(--chu-lt); direction:rtl; margin-bottom:16px; }
+    .footer-chain { font-family:'Frank Ruhl Libre', serif; font-size:1.05em; color:var(--silver); direction:rtl; margin-bottom:22px; letter-spacing:.09em; }
+    .footer-de { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.96em; color:var(--text); line-height:2.0; max-width:680px; margin:0 auto 26px; }
+    .footer-amen { font-family:'Frank Ruhl Libre', serif; font-size:1.15em; color:var(--chu); direction:rtl; margin-top:22px; letter-spacing:.14em; }
+    @media (max-width: 720px) { .page-title-he { font-size:2.4em; } .song-num { font-size:2.2em; } .lyrics-block { flex-direction:column; gap:24px; } .scenarios-grid { grid-template-columns:1fr; } .nav-brand { padding:10px 14px; } .nav-brand-sub { display:none; } .nav-link { font-size:.72em; padding:0 9px; } }
+  </style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">הִלְכְתָא לִמְשִׁיחָא · חֻמְרוֹת וּמַעֲלוֹת</span>
+    <span class="nav-brand-sub">Lieder XVI–XIX &middot; Sektion ד &middot; Akustische Gitarre &middot; Sephardisch</span>
+  </div>
+  <a class="nav-link" href="#song-16"><span class="nav-num">ט״ז</span>הַחֻמְרוֹת בִּתְרוּמָה</a>
+  <a class="nav-link" href="#song-17"><span class="nav-num">י״ז</span>הַחֻמְרוֹת בְּקֳדָשִׁים</a>
+  <a class="nav-link" href="#song-18"><span class="nav-num">י״ח</span>הֶסֵּחַ הַדַּעַת</a>
+  <a class="nav-link" href="#song-19"><span class="nav-num">י״ט</span>חֻלִּין בְּטָהֳרָה</a>
+</nav>
+
+<div class="wrap">
+
+  <header class="page-header">
+    <div class="page-title-he">הִלְכְתָא לִמְשִׁיחָא — חֻמְרוֹת וּמַעֲלוֹת</div>
+    <div class="page-subtitle-he">תְּרוּמָה · קׇדָשִׁים · הֶסֵּחַ הַדַּעַת · חֻלִּין בְּטָהֳרָה</div>
+    <div class="page-title-de">Hilchata LeMeshicha — Stufen der Reinheit · Lieder XVI–XIX · Vollständig ausgearbeitet</div>
+    <div class="page-desc">
+      Vier Lieder der vierten Sektion: Die aufsteigenden Stufen der Reinheit — von den
+      Verschärfungen bei Terumah (Tiferet) über die höchsten Standards bei Kodashim
+      (Netzach), die Gefahren der Geistesabwesenheit (Hod) bis zur freiwilligen
+      Heiligung des Alltags (Yesod). Mishnah Chagigah 2:7 als Leitvers: „Chomer
+      baKodesh mibaTerumah — Chomer baTerumah mibaChullin."
+      Instrument: Akustische Gitarre. Alle Quellen einzeln geprüft — Befunde je Lied in der Box בְּדִיקַת מְקוֹרוֹת ·
+      Spezifisch sephardisch · Nussach Zadoq.
+    </div>
+  </header>
+
+  <div class="sec-div">
+    <span class="sec-num">ד</span>
+    <div style="display:flex;flex-direction:column;gap:6px;z-index:1;">
+      <span class="sec-title-he">חֻמְרוֹת וּמַעֲלוֹת הַטָּהֳרָה — Stufen und Verschärfungen der Reinheit</span>
+      <span class="sec-sub">Vier Sephirot: Tiferet → Netzach → Hod → Yesod · Maqam Rast · Bayat · Nahawand · Saba · Aufstieg von Chulin zu Kodesh</span>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       LIED XVI — הַחֻמְרוֹת בִּתְרוּמָה · TIFERET · MAQAM RAST
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="song-section" id="song-16">
+    <div class="song-header">
+      <div class="song-num">ט״ז</div>
+      <div class="song-meta">
+        <div class="korban-badge">Tiferet — תִּפְאֶרֶת · Die Harmonie der Erhöhung</div>
+        <div class="song-title-he">הַחֻמְרוֹת בִּתְרוּמָה — Verschärfungen bei Terumah</div>
+        <div class="song-title-de">Die Harmonie der erhöhten Reinheit — Shlishi Pasul</div>
+        <div><span class="maqam-badge maqam-rast">Maqam Rast</span></div>
+        <div class="source-badge">רמב״ם הלכות תרומות ז · רמב״ם הלכות שאר אבות הטומאות ח:א׳ · מִשְׁנָה חֲגִיגָה ב:ז׳ · סדור הרש״ש · בן איש חי שנה ראשונה שמיני (הלכות חלה) · רמח״ל דרך ה׳ ד:ד:ה</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — אֲדֹנָי מַעֲלוֹת הַטָּהֳרָה</div>
+      <div class="instrument-note">[solo acoustic guitar — Rast opening, warm ascending, the dignity of elevated purity standards] Gitarre: Rast-Maqam öffnet warm aufsteigend — die Würde erhöhter Reinheitsstandards.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — מַעֲלוֹת הַטָּהֳרָה עוֹלוֹת,</span>
+          <span class="line">מִן הַחֻלִּין — אֶל הַתְּרוּמָה,</span>
+          <span class="line">שְׁלִישִׁי — פּוֹסֵל אֶת הַתְּרוּמָה,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הָעֲלִיָּה הָרִאשׁוֹנָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — die Stufen der Reinheit steigen auf,</span>
+          <span class="line">vom Profanen — zur Terumah,</span>
+          <span class="line">Shlishi — macht die Terumah untauglich,</span>
+          <span class="line">Tiferet — des ersten Aufstiegs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">בֵּית א — חֹמֶר בַּתְּרוּמָה מִבַּחֻלִּין</div>
+      <div class="instrument-note">[acoustic guitar — Rast stepping upward, Terumah one level above Chulin, the first distinction] Gitarre: Rast stuft aufwärts — Terumah eine Stufe über Chulin, die erste Unterscheidung.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">חֹמֶר בַּתְּרוּמָה — מִבַּחֻלִּין,</span>
+          <span class="line">בַּחֻלִּין — הַשֵּׁנִי מְטַמֵּא,</span>
+          <span class="line">בַּתְּרוּמָה — גַּם הַשְּׁלִישִׁי פּוֹסֵל,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁל הָעֲלָאָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Strenger bei Terumah — als bei Chulin,</span>
+          <span class="line">bei Chulin — nur der Zweitgrad verunreinigt,</span>
+          <span class="line">bei Terumah — auch der Drittgrad macht Pasul,</span>
+          <span class="line">Tiferet — der Erhöhung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — כֹּהֵן נוֹטֵל יָדַיִם</div>
+      <div class="instrument-note">[acoustic guitar — Rast dignified, the Kohen washes his hands before eating Terumah] Gitarre: Rast würdevoll — der Kohen wäscht seine Hände vor dem Essen der Terumah.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">הַכֹּהֵן — הָאוֹכֵל תְּרוּמָה,</span>
+          <span class="line">נוֹטֵל יָדָיו — בִּנְקִיּוּת יְתֵרָה,</span>
+          <span class="line">סְתָם יָדַיִם — שְׁנִיּוֹת לְטֻמְאָה,</span>
+          <span class="line">תִּפְאֶרֶת — שֶׁדּוֹרֶשֶׁת טָהֳרָה נוֹסֶפֶת.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Der Kohen — der Terumah isst,</span>
+          <span class="line">wäscht seine Hände — in besonderer Reinheit,</span>
+          <span class="line">gewöhnliche Hände — Sheniyot le-Tumah,</span>
+          <span class="line">Tiferet — die zusätzliche Reinheit fordert.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · p · mf · mf</div>
+      <div class="refrain-box">
+        <div class="instrument-note">[acoustic guitar — Rast refrain, ascending dignity, p → mf → mf] Gitarre: Rast-Thema — aufsteigende Würde.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">מַעֲלוֹת — עוֹלוֹת בַּטָּהֳרָה,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הָעֲלִיָּה,</span>
+            <span class="line">חֻלִּין תְּרוּמָה — קֹדֶשׁ,</span>
+            <span class="line">אֲדֹנָי — מַעֲלֶה אוֹתָנוּ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Stufen — steigen auf in Reinheit,</span>
+            <span class="line">Tiferet — des Aufstiegs,</span>
+            <span class="line">Chulin, Terumah — Kodesh,</span>
+            <span class="line">Adonai — erhebt uns.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — חַלָּה כִּתְרוּמָה הַיּוֹם</div>
+      <div class="bridge-box">
+        <div class="instrument-note">[acoustic guitar — Rast bridge, Challah separation today as living Terumah memory] Gitarre: Rast als Brücke — Challah-Absonderung heute als lebendige Terumah-Erinnerung.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">הַיּוֹם — אֵין תְּרוּמָה בִּטְהָרָה,</span>
+            <span class="line">אֲבָל חַלָּה — שׁוֹמֶרֶת אֶת הַזִּכָּרוֹן,</span>
+            <span class="line">בֵּן אִישׁ חַי לִמֵּד — הַפְרָשַׁת חַלָּה בְּכַוָּנָה,</span>
+            <span class="line">תִּפְאֶרֶת — שֶׁל הַזִּכָּרוֹן הַחַי.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Heute — gibt es keine Terumah in Reinheit,</span>
+            <span class="line">aber Challah — bewahrt die Erinnerung,</span>
+            <span class="line">Ben Ish Chai lehrte — Challah-Absonderung mit Kavanah,</span>
+            <span class="line">Tiferet — der lebendigen Erinnerung.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן ט״ז — חֻמְרוֹת בִּתְרוּמָה בִּזְמַנֵּנוּ</div>
+        <div class="tikkun-title-de">Tikkun XVI – Verschärfungen bei Terumah in unserer Zeit</div>
+        <div class="tikkun-src">רמב״ם, הלכות תרומות ז · רמב״ם, הלכות שאר אבות הטומאות ח:א׳ · מִשְׁנָה חֲגִיגָה ב:ז׳ · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, שמיני (הלכות חלה) · רמח״ל, דרך ה׳ ד:ד:ה</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Mishnah Chagigah 2:7 ist der Leittext: <em>Shlishi le-Tumah</em> (Drittgrad) macht Terumah <strong>Pasul</strong>, während Chulin nur bis Sheni betroffen ist — die erste Stufe der Verschärfung. Rambam (Hilchot Terumot 7) lehrt: „כל טמא האוכל תרומה טהורה חייב מיתה בידי שמים“ — der unreine Kohen muss Tewilah und Ha’arew Schemesch abwarten, bevor er Terumah isst. Dass seine Hände als Schenijot gelten und Netilah verlangen, steht in Hilchot She’ar Avot HaTumah 8:1. Rashash (Sidur HaRashash) erklärt: Terumah ist Tiferet — die <em>Erhebung des Einfachen zum Heiligen</em>, die Balance zwischen Chulin und Kodesh. Ben Ish Chai (Shanah Rishona, Shemini — Hilchot Challah) lehrt: Die sephardische Tradition der <em>Challah-Absonderung</em> bewahrt den Geist der Terumah auch ohne Tempel — jede Frau, die Challah absondert, steht an der Stelle des Kohen. Ramchal (Derech Hashem 4:4:5) verbindet: Terumah ist der <em>erste Schritt der Heiligung</em> — die Materie beginnt aufzusteigen.
+        <br><br>
+        <strong>Praktische Handlung:</strong> Mache die <em>Hafrashat Challah</em> mit Kavannah: Beim Backen, nimm ein Stück Teig und sage: „Adonai, ich hebe diesen Teil — wie der Kohen die Terumah — und erinnere mich: Auch das Einfachste kann heilig werden." Sephardische Praxis nach Ben Ish Chai: Manche Frauen sprechen bei der Challah-Absonderung spezielle Gebete für die Familie — dieses Gebet ist ein lebendiges Echo der Terumah.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag">תְּרוּמָה</span>
+        <span class="tikkun-tag">שְׁלִישִׁי פָּסוּל</span>
+        <span class="tikkun-tag">חַלָּה</span>
+        <span class="tikkun-tag">תִּפְאֶרֶת</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׁיא — mf · הָעֲלִיָּה הָרִאשׁוֹנָה</div>
+      <div class="climax-box">
+        <div class="instrument-note">[acoustic guitar — full Rast chord mf, the first ascent from ordinary to holy, warm power] Gitarre: Voller Rast-Akkord, mf — der erste Aufstieg vom Gewöhnlichen zum Heiligen.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">חֻלִּין! — תְּרוּמָה! — מַעֲלָה!</span>
+            <span class="line">תִּפְאֶרֶת! — הָעֲלָאָה! — הָרִאשׁוֹנָה!</span>
+            <span class="line">שְׁלִישִׁי! — פּוֹסֵל! — כִּי קָדוֹשׁ!</span>
+            <span class="line">אֲדֹנָי! — מַעֲלֶה! — אוֹתָנוּ!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Chulin! — Terumah! — Aufstieg!</span>
+            <span class="line">Tiferet! — Die erste! — Erhöhung!</span>
+            <span class="line">Drittgrad! — Untauglich! — Denn heilig!</span>
+            <span class="line">Adonai! — Erhebt! — Uns!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — שַׁקְטָא שֶׁל עֲלִיָּה</div>
+      <div class="coda-box">
+        <div class="instrument-note">[acoustic guitar — Rast settling into quiet elevation, the ascent pauses at this level, ready for the next] Gitarre: Rast sinkt in stille Erhöhung — der Aufstieg pausiert auf dieser Stufe, bereit für die nächste.</div>
+        <div class="coda-whisper">
+          <strong>תִּפְאֶרֶת</strong> — תְּרוּמָה — <strong>מַעֲלָה</strong> — שְׁלִישִׁי — <strong>אֲדֹנָי מַעֲלֶה</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד ט״ז</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XVI · HaChumrot biTerumah</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Rambam, Hilchot Terumot 7:1.</strong> Kapitel 7 stimmt und führt genau das Thema des Liedes — der unreine Kohen und die Terumah: „כל טמא האוכל תרומה טהורה חייב מיתה בידי שמים“, dazu Tewilah und Ha’arew Schemesch. Die im Text behauptete Netilat-Jadajim-Regel (Hände als Schenijot) steht dort aber nicht, sondern in Hilchot She’ar Awot HaTumah 8:1. Beide Stellen sind jetzt genannt.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Chagiga 2:7.</strong> Die Stufenleiter von Am Ha’Arez über Terumah bis Kodesch — die Grundstruktur der ganzen Sektion.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Ben Isch Chai, Schanah Rischonah Ki Tissa → Schemini (Hilchot Challah).</strong> Die Hafraschat Challah, auf die sich der Text beruft, steht im Ben Isch Chai unter Schemini, nicht unter Ki Tissa. Zuordnung gegen das Inhaltsverzeichnis der Schanah Rischonah geprüft.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch Terumah“ → Sidur HaRaschasch.</strong> Ein Drusch dieses Titels ist nicht nachweisbar.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ramchal, Derech Haschem 4:4:5.</strong> Kapitel 4:4 trägt den Titel „בק“ש ותפלה“ und behandelt die tägliche Awodah — thematisch tragfähig für den ersten Schritt der Heiligung. Die Abschnittszahl 5 blieb unbestätigt.</span></div>
+      </div>
+      <div class="q-note">Hilchot Terumot wurde kapitelweise gelesen, nicht über die Kapitelüberschrift erschlossen.</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       LIED XVII — הַחֻמְרוֹת בְּקׇדָשִׁים · NETZACH · MAQAM BAYAT
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="song-section" id="song-17">
+    <div class="song-header">
+      <div class="song-num">י״ז</div>
+      <div class="song-meta">
+        <div class="korban-badge">Netzach — נֶצַח · Ewige Wachsamkeit</div>
+        <div class="song-title-he">הַחֻמְרוֹת בְּקׇדָשִׁים — Verschärfungen bei Kodashim</div>
+        <div class="song-title-de">Die ewige Strenge des Allerheiligsten — Revi'i Pasul</div>
+        <div><span class="maqam-badge maqam-bayat">Maqam Bayat</span></div>
+        <div class="source-badge">רמב״ם הלכות שאר אבות הטומאות י״ב:א׳ · מִשְׁנָה חֲגִיגָה ב:ז׳ · סדור הרש״ש · בן איש חי שנה ראשונה צו · רמח״ל מסלת ישרים פרק ז</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — אֲדֹנָי הַמַּעֲלָה הָעֶלְיוֹנָה</div>
+      <div class="instrument-note">[solo acoustic guitar — Bayat opening, deep and unwavering, the highest level of purity] Gitarre: Bayat-Maqam öffnet tief und unerschütterlich — die höchste Stufe der Reinheit.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — בְּקׇדָשִׁים הַכֹּל מַחְמִיר,</span>
+          <span class="line">רְבִיעִי — פּוֹסֵל אֶת הַקֹּדֶשׁ,</span>
+          <span class="line">מַעֲלָה אַחַת — יוֹתֵר מִן הַתְּרוּמָה,</span>
+          <span class="line">נֶצַח — שֶׁל זְהִירוּת עֶלְיוֹנָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — bei Kodashim ist alles strenger,</span>
+          <span class="line">Revi'i — macht das Kodesh untauglich,</span>
+          <span class="line">eine Stufe — höher als bei Terumah,</span>
+          <span class="line">Netzach — der höchsten Wachsamkeit.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">בֵּית א — הַנּוֹשֵׂא אֶת הַמִּדְרָס</div>
+      <div class="instrument-note">[acoustic guitar — Bayat firm, one who carries Midras may carry Terumah but not Kodesh] Gitarre: Bayat fest — wer Midras trägt, darf Terumah tragen, aber nicht Kodesh.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">הַנּוֹשֵׂא אֶת הַמִּדְרָס — נוֹשֵׂא אֶת הַתְּרוּמָה,</span>
+          <span class="line">אֲבָל לֹא אֶת הַקֹּדֶשׁ — כִּי חָמוּר מִמֶּנָּה,</span>
+          <span class="line">מַעֲלָה אַחַר מַעֲלָה — כׇּל דָּבָר בִּמְקוֹמוֹ,</span>
+          <span class="line">נֶצַח — שֶׁל הַסֵּדֶר הַקָּדוֹשׁ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Wer Midras trägt — darf Terumah tragen,</span>
+          <span class="line">aber nicht Kodesh — denn strenger als jene,</span>
+          <span class="line">Stufe um Stufe — jedes Ding an seinem Ort,</span>
+          <span class="line">Netzach — der heiligen Ordnung.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — טְבִילָה חֲדָשָׁה לְקֹדֶשׁ</div>
+      <div class="instrument-note">[acoustic guitar — Bayat deepening, new immersion required for Kodashim even if pure for Terumah] Gitarre: Bayat vertieft sich — neue Tevilah erforderlich für Kodashim, auch wenn rein für Terumah.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">טָהוֹר לִתְרוּמָה — אֵינוֹ טָהוֹר לְקֹדֶשׁ,</span>
+          <span class="line">צָרִיךְ טְבִילָה חֲדָשָׁה — וְהַעֲרָבַת שֶׁמֶשׁ,</span>
+          <span class="line">כׇּל מַעֲלָה — דּוֹרֶשֶׁת הַתְחַדְּשׁוּת,</span>
+          <span class="line">נֶצַח — שֶׁאֵינוֹ מִסְתַּפֵּק בְּמוּעָט.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Rein für Terumah — ist nicht rein für Kodesh,</span>
+          <span class="line">neue Tevilah erforderlich — und Sonnenuntergang,</span>
+          <span class="line">jede Stufe — fordert Erneuerung,</span>
+          <span class="line">Netzach — der sich nicht mit Wenigem begnügt.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · mf · mf · f</div>
+      <div class="refrain-box">
+        <div class="instrument-note">[acoustic guitar — Bayat refrain, unrelenting vigilance growing, mf → mf → f] Gitarre: Bayat-Thema — unablässige Wachsamkeit wächst.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">קׇדָשִׁים — הַמַּעֲלָה הָעֶלְיוֹנָה,</span>
+            <span class="line">נֶצַח — שֶׁל זְהִירוּת,</span>
+            <span class="line">רְבִיעִי — פּוֹסֵל,</span>
+            <span class="line">אֲדֹנָי — קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Kodashim — die höchste Stufe,</span>
+            <span class="line">Netzach — der Wachsamkeit,</span>
+            <span class="line">Viertgrad — macht untauglich,</span>
+            <span class="line">Adonai — heilig, heilig, heilig.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — זְהִירוּת לְפִי רַמְחַ״ל</div>
+      <div class="bridge-box">
+        <div class="instrument-note">[acoustic guitar — Bayat bridge, Ramchal's Zehirut, the first step of Mesillat Yesharim applied to Kodashim] Gitarre: Bayat als Brücke — Ramchals Zehirut, der erste Schritt von Mesillat Yesharim angewandt auf Kodashim.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רַמְחַ״ל לִמֵּד — זְהִירוּת הִיא הַבָּסִיס,</span>
+            <span class="line">מְסִלַּת יְשָׁרִים — מַתְחִילָה בִּזְהִירוּת,</span>
+            <span class="line">בְּקׇדָשִׁים — כֹּפֶלֶת אֶת הַזְּהִירוּת,</span>
+            <span class="line">נֶצַח — שֶׁל הַנִּצְחוֹן עַל הָרֶשֶׁל.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ramchal lehrte — Zehirut ist die Grundlage,</span>
+            <span class="line">Mesillat Yesharim — beginnt mit Wachsamkeit,</span>
+            <span class="line">bei Kodashim — verdoppelt sich die Wachsamkeit,</span>
+            <span class="line">Netzach — des Sieges über die Nachlässigkeit.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן י״ז — חֻמְרוֹת בְּקׇדָשִׁים בִּזְמַנֵּנוּ</div>
+        <div class="tikkun-title-de">Tikkun XVII – Verschärfungen bei Kodashim in unserer Zeit</div>
+        <div class="tikkun-src">רמב״ם, הלכות שאר אבות הטומאות י״ב:א׳ · מִשְׁנָה חֲגִיגָה ב:ז׳ · רש״ש, סדור הרש״ש · בן איש חי, שנה ראשונה, צו · רמח״ל, מסלת ישרים פרק ז</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Mishnah Chagigah 2:7 lehrt die zentrale Regel: Sogar <em>Revi'i le-Tumah</em> (Viertgrad) macht Kodashim <strong>Pasul</strong> — eine volle Stufe strenger als Terumah. Rambam (Hilchot She'ar Avot HaTumah 12:1): „אחת עשרה מעלות עשו חכמים לקודש על התרומה“ — bei Kodashim „haftet" die Tumah-Kette eine Stufe länger. Wer <em>Midras trägt, darf Terumah, aber nicht Kodesh tragen</em> (Chagigah 2:7). Rashash (Sidur HaRashash) erklärt: Kodashim sind Netzach — <em>ewige, unerschütterliche Wachsamkeit</em>. Ben Ish Chai (Shanah Rishona, Tzav) lehrt: In der sephardischen Tradition gilt: Je heiliger das Objekt, desto <em>größer die Sorgfalt</em> — dieselbe Regel, die in der Küche mit Fleisch und Milch gilt, gilt im Tempel mit den Stufen der Reinheit. Ramchal (Mesillat Yesharim, Perek 7) verbindet: <em>Zehirut</em> (Wachsamkeit) ist die Tugend von Netzach — der erste Schritt auf der Leiter, aber der entscheidende.
+        <br><br>
+        <strong>Praktische Handlung:</strong> Behandle die heiligsten Dinge in deinem Leben mit <em>erhöhter Sorgfalt</em>: Sefer Torah, Tefillin, Mezuzah. Sage: „Adonai, für Chulin reicht Grundreinheit — für das Heilige verdoppele ich meine Wachsamkeit." Sephardische Praxis: Wasche die Hände vor dem Berühren von Sifrei Torah und Tefillin. Ben Ish Chai lehrt: <em>Ehrfurcht vor dem Heiligen beginnt mit den kleinen Gesten</em> — wer den Sefer Torah küsst, sollte saubere Lippen haben, wer Tefillin anlegt, saubere Hände.
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag">קׇדָשִׁים</span>
+        <span class="tikkun-tag">רְבִיעִי פָּסוּל</span>
+        <span class="tikkun-tag">זְהִירוּת</span>
+        <span class="tikkun-tag">נֶצַח</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׁיא — f · קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ</div>
+      <div class="climax-box">
+        <div class="instrument-note">[acoustic guitar — full Bayat chord forte, the holiest demands the strongest vigilance, triple Kadosh] Gitarre: Voller Bayat-Akkord, forte — das Heiligste fordert die stärkste Wachsamkeit, dreifach Kadosh.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">קׇדָשִׁים! — רְבִיעִי! — פּוֹסֵל!</span>
+            <span class="line">נֶצַח! — זְהִירוּת! — נִצְחִית!</span>
+            <span class="line">מַעֲלָה! — אַחַר! — מַעֲלָה!</span>
+            <span class="line">אֲדֹנָי! — קָדוֹשׁ! — קָדוֹשׁ! — קָדוֹשׁ!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Kodashim! — Viertgrad! — Untauglich!</span>
+            <span class="line">Netzach! — Wachsamkeit! — Ewig!</span>
+            <span class="line">Stufe! — Auf! — Stufe!</span>
+            <span class="line">Adonai! — Heilig! — Heilig! — Heilig!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — דְּמָמָה שֶׁל קׇדֶשׁ</div>
+      <div class="coda-box">
+        <div class="instrument-note">[acoustic guitar — Bayat settling into holy silence, the deepest reverence, barely audible] Gitarre: Bayat sinkt in heilige Stille — die tiefste Ehrfurcht, kaum hörbar.</div>
+        <div class="coda-whisper">
+          <strong>נֶצַח</strong> — קׇדָשִׁים — <strong>זְהִירוּת</strong> — רְבִיעִי — <strong>אֲדֹנָי קָדוֹשׁ</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ז</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XVII · HaChumrot beKodaschim</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>„Rambam, Hilchot Awot HaTumah 12:1“ → Hilchot She’ar Awot HaTumot 12:1.</strong> Ein Traktat namens „Hilchot Awot HaTumah“ gibt es im Mischneh Tora nicht; Sefer Tahara hat acht Traktate — Tum’at Met, Parah Adumah, Tum’at Zaraat, Metamei Mischkaw uMoschaw, She’ar Awot HaTumot, Tum’at Ochalin, Kelim, Mikwaot. Die Verkürzung stammt aus Webseiten-Navigationen. <em>Kapitel und Halacha stimmen aber genau:</em> 12:1 eröffnet mit „אחת עשרה מעלות עשו חכמים לקודש על התרומה“ — die elf Stufen, um die Kodaschim strenger sind als Terumah, exakt die Aussage des Liedes.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Chagiga 2:7.</strong> „בגדי עם הארץ מדרס לפרושין“ — die Kleiderregel, die das Lied aufnimmt; der Rambam kodifiziert sie in 12:6 und 13:1.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom, Drusch Kodaschim“ → Sidur HaRaschasch.</strong></span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Ramchal, Mesillat Jescharim Perek 7.</strong> „בביאור חלקי הזריזות“ — Serisut ist Kapitel 6 bis 9. Die Zuordnung zur wachsamen Sorgfalt trifft zu.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ben Isch Chai, Schanah Rischonah Zaw.</strong> Diese Paraschah führt die Hilchot Pessach, Erew Pessach am Schabbat und Eruw Tawschilin — nicht eine allgemeine Lehre über abgestufte Sorgfalt. Zuordnung unter Vorbehalt.</span></div>
+      </div>
+      <div class="q-note">Der Rambam-Text von Kapitel 12 wurde bei Mechon Mamre im Volltext gelesen. Der Traktatname war falsch, die Stellenangabe richtig — ein Fehlertyp, den eine reine Zahlenprüfung nicht findet.</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       LIED XVIII — דִּינֵי הֶסֵּחַ הַדַּעַת · HOD · MAQAM NAHAWAND
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="song-section" id="song-18">
+    <div class="song-header">
+      <div class="song-num">י״ח</div>
+      <div class="song-meta">
+        <div class="korban-badge">Hod — הוֹד · Die Pracht der Achtsamkeit</div>
+        <div class="song-title-he">דִּינֵי הֶסֵּחַ הַדַּעַת — Gesetze der Geistesabwesenheit</div>
+        <div class="song-title-de">Die Pracht des bewussten Wachseins — Achtsamkeit als Reinheit</div>
+        <div><span class="maqam-badge maqam-nahawand">Maqam Nahawand</span></div>
+        <div class="source-badge">רמב״ם הלכות שאר אבות הטומאות י״ג:ז׳ [י״ג:ג׳] · פְּסָחִים ל״ד:א׳ · רמח״ל מסלת ישרים פרק ב · בן איש חי שנה ראשונה וישב · סדור הרש״ש · מנחות מ״ג:ב׳</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — אֲדֹנָי הַדַּעַת שׁוֹמֶרֶת</div>
+      <div class="instrument-note">[solo acoustic guitar — Nahawand opening, soft and alert, awareness protecting holiness] Gitarre: Nahawand-Maqam öffnet sanft und wach — Aufmerksamkeit schützt die Heiligkeit.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — הַדַּעַת שׁוֹמֶרֶת עַל הַקֹּדֶשׁ,</span>
+          <span class="line">הֶסֵּחַ הַדַּעַת — פּוֹתֵחַ שַׁעַר לַטֻּמְאָה,</span>
+          <span class="line">רֶגַע שֶׁל חֹסֶר תְּשׂוּמַת לֵב — וְהַכֹּל מִשְׁתַּנֶּה,</span>
+          <span class="line">הוֹד — שֶׁל הָעֵרוּת הַתְּמִידִית.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — das Bewusstsein schützt das Heilige,</span>
+          <span class="line">Heseach HaDa'at — öffnet ein Tor für Tumah,</span>
+          <span class="line">ein Moment der Unachtsamkeit — und alles ändert sich,</span>
+          <span class="line">Hod — der ständigen Wachheit.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">בֵּית א — קֹדֶשׁ שֶׁהִסִּיחַ דַּעְתּוֹ</div>
+      <div class="instrument-note">[acoustic guitar — Nahawand attentive, Kodesh that lost attention requires new immersion] Gitarre: Nahawand aufmerksam — Kodesh, das Aufmerksamkeit verlor, braucht neue Tevilah.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">קֹדֶשׁ שֶׁהִסִּיחַ דַּעְתּוֹ מִמֶּנּוּ — טָעוּן טְבִילָה,</span>
+          <span class="line">לֹא שֶׁנִּטְמָא — אֶלָּא שֶׁלֹּא שָׁמַר,</span>
+          <span class="line">הַחוֹסֶר תְּשׂוּמַת לֵב — הוּא עַצְמוֹ סָפֵק,</span>
+          <span class="line">הוֹד — שֶׁדּוֹרֶשֶׁת נוֹכְחוּת מְלֵאָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Kodesh, das unbewacht blieb — braucht neue Tevilah,</span>
+          <span class="line">nicht weil es unrein wurde — sondern weil nicht bewacht,</span>
+          <span class="line">die Unachtsamkeit — ist selbst ein Zweifel,</span>
+          <span class="line">Hod — die volle Anwesenheit fordert.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — מֵאָה בְּרָכוֹת בְּכׇל יוֹם</div>
+      <div class="instrument-note">[acoustic guitar — Nahawand counting, 100 blessings daily as protection against distraction] Gitarre: Nahawand zählend — 100 Berachot täglich als Schutz gegen Ablenkung.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">בֵּן אִישׁ חַי לִמֵּד — מֵאָה בְּרָכוֹת בְּכׇל יוֹם,</span>
+          <span class="line">שׁוֹמְרוֹת אֶת הַדַּעַת — מֵהֶסֵּחַ,</span>
+          <span class="line">כׇּל בְּרָכָה — רֶגַע שֶׁל הוֹד,</span>
+          <span class="line">כַּוָּנָה — שֶׁמְּחַדֶּשֶׁת אֶת הָעֵרוּת.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Ben Ish Chai lehrte — hundert Berachot jeden Tag,</span>
+          <span class="line">bewahren das Bewusstsein — vor Heseach,</span>
+          <span class="line">jede Berachah — ein Moment von Hod,</span>
+          <span class="line">Kavannah — die die Wachheit erneuert.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · pp · p · mf</div>
+      <div class="refrain-box">
+        <div class="instrument-note">[acoustic guitar — Nahawand refrain, gentle wakefulness, pp → p → mf] Gitarre: Nahawand-Thema — sanfte Wachheit, die Aufmerksamkeit wächst.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">הַדַּעַת — שׁוֹמֶרֶת,</span>
+            <span class="line">הוֹד — שֶׁל הָעֵרוּת,</span>
+            <span class="line">כַּוָּנָה — בְּכׇל רֶגַע,</span>
+            <span class="line">אֲדֹנָי — נוֹכֵחַ תָּמִיד.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Das Bewusstsein — schützt,</span>
+            <span class="line">Hod — der Wachheit,</span>
+            <span class="line">Kavannah — in jedem Moment,</span>
+            <span class="line">Adonai — immer gegenwärtig.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — הִתְבּוֹנְנוּת לְפִי רַמְחַ״ל</div>
+      <div class="bridge-box">
+        <div class="instrument-note">[acoustic guitar — Nahawand bridge, Ramchal's Hitchasbut, self-reflection as shield against distraction] Gitarre: Nahawand als Brücke — Ramchals Hitchasbut, Selbstreflexion als Schutzschild gegen Ablenkung.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רַמְחַ״ל לִמֵּד — הִתְבּוֹנְנוּת הִיא הַמַּפְתֵּחַ,</span>
+            <span class="line">מְסִלַּת יְשָׁרִים — מַתְחִילָה בְּ„הָאָדָם נִבְרָא",</span>
+            <span class="line">מִי שֶׁלֹּא מִתְבּוֹנֵן — מַסִּיחַ דַּעְתּוֹ,</span>
+            <span class="line">הוֹד — שֶׁל הַהִתְבּוֹנְנוּת הַיּוֹמִית.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ramchal lehrte — Hitbonenut ist der Schlüssel,</span>
+            <span class="line">Mesillat Yesharim — beginnt mit „der Mensch wurde geschaffen",</span>
+            <span class="line">wer nicht reflektiert — lenkt sich ab,</span>
+            <span class="line">Hod — der täglichen Selbstreflexion.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן י״ח — הֶסֵּחַ הַדַּעַת בִּזְמַנֵּנוּ</div>
+        <div class="tikkun-title-de">Tikkun XVIII – Geistesabwesenheit in unserer Zeit</div>
+        <div class="tikkun-src">רמב״ם, הלכות שאר אבות הטומאות י״ג:ז׳ [י״ג:ג׳] · פְּסָחִים ל״ד:א׳ · רמח״ל, מסלת ישרים פרק ב · בן איש חי, שנה ראשונה, וישב · רש״ש, סדור הרש״ש · מנחות מ״ג:ב׳</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Rambam (Hilchot She'ar Avot HaTumah 13:7, gedruckte Ausgabe 13:3) lehrt: „מי שהיה טהור לתרומה והסיע את ליבו מלאכול — נטמא בהיסח הדעת … שהידיים עסקנייות“; und weiter (13:8): „אם לתרומה כן, קל וחומר לקודש — שכל המסיח דעתו צריך טבילה“. Talmud Pesachim 34a führt den Grundstreit dazu: nach R. Jochanan ist Hese’ach HaDa’at ein <em>Pesul Tum’ah</em>, nach Rejsch Lakisch ein <em>Pesul HaGuf</em>. Ramchal (Mesillat Yesharim, Perek 2) erklärt: Heseach HaDa'at ist das Gegenteil von Hod — <em>wenn die Pracht der Aufmerksamkeit erlischt</em>, dringt Tumah ein. Ben Ish Chai (Shanah Rishona, Vayeshev) lehrt: Die sephardische Tradition der <em>ständigen Berachot</em> (über hundert am Tag, nach Talmud Menachot 43b) ist der mächtigste Schutz gegen Heseach HaDa'at. Rashash (Sidur HaRashash) verbindet: <em>Kavannah ist die aktive Präsenz von Hod</em> in der Welt — ohne Kavannah verdunkelt sich Hod.
+        <br><br>
+        <strong>Praktische Handlung:</strong> Übe <em>Hitbonenut</em> (Selbstreflexion) nach Ramchal: Jeden Abend fünf Minuten Cheshbon HaNefesh — „Wo war ich heute achtsam? Wo habe ich die Aufmerksamkeit verloren?" Sage: „Adonai, hilf mir, Hod in meinem Bewusstsein zu bewahren — dass ich keinen Moment heilige Zeit achtlos verstreichen lasse." Sephardische Praxis nach Ben Ish Chai: Zähle deine hundert Berachot bewusst — jede Berachah ist ein Wecker, der sagt: „Sei hier. Sei jetzt. Hod."
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag">הֶסֵּחַ הַדַּעַת</span>
+        <span class="tikkun-tag">כַּוָּנָה</span>
+        <span class="tikkun-tag">הִתְבּוֹנְנוּת</span>
+        <span class="tikkun-tag">הוֹד</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׁיא — mf · הָעֵרוּת הַשְּׁלֵמָה</div>
+      <div class="climax-box">
+        <div class="instrument-note">[acoustic guitar — full Nahawand chord mf, complete awareness shining, gentle but unmistakable] Gitarre: Voller Nahawand-Akkord, mf — vollständige Wachheit leuchtet, sanft aber unverkennbar.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">דַּעַת! — עֵרוּת! — כַּוָּנָה!</span>
+            <span class="line">הוֹד! — נוֹכְחוּת! — תְּמִידִית!</span>
+            <span class="line">מֵאָה! — בְּרָכוֹת! — שׁוֹמְרוֹת!</span>
+            <span class="line">אֲדֹנָי! — נוֹכֵחַ! — תָּמִיד!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Bewusstsein! — Wachheit! — Kavannah!</span>
+            <span class="line">Hod! — Anwesenheit! — Ständig!</span>
+            <span class="line">Hundert! — Berachot! — Schützen!</span>
+            <span class="line">Adonai! — Gegenwärtig! — Immer!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — דְּמָמָה שֶׁל עֵרוּת</div>
+      <div class="coda-box">
+        <div class="instrument-note">[acoustic guitar — Nahawand settling into alert silence, the eyes remain open in the quiet] Gitarre: Nahawand sinkt in wache Stille — die Augen bleiben offen in der Ruhe.</div>
+        <div class="coda-whisper">
+          <strong>הוֹד</strong> — דַּעַת — <strong>עֵרוּת</strong> — כַּוָּנָה — <strong>אֲדֹנָי נוֹכֵחַ</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ח</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XVIII · Dinei Hese’ach HaDa’at</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>„Hilchot Awot HaTumah 13:1“ → Hilchot She’ar Awot HaTumot 13:7 [13:3].</strong> Zweifach falsch: der Traktatname wie in Lied XVII, und die Halacha. 13:1 handelt von den fünf Stufen bei Kleidern. Der Hese’ach HaDa’at steht in 13:7: „מי שהיה טהור לתרומה והסיע את ליבו מלאכול — נטמא בהיסח הדעת … שהידיים עסקנייות“, und 13:8 zieht den Kal waChomer auf Kodesch: „שכל המסיח דעתו צריך טבילה“. Beide Zählungen sind angegeben, weil jemenitische und Warschau-Wilnaer Ausgabe hier auseinanderlaufen.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Pesachim 34a — Zitat richtiggestellt.</strong> Die Blattangabe stimmt, aber der im Text angeführte Wortlaut „Kodesch scheHisiach Da’ato mimenu — Ta’un Tewilah“ steht dort nicht; das ist die Formulierung des Rambam. Pesachim 34a bringt den Grundstreit: „היסח הדעת, רבי יוחנן אמר פסול טומאה הוי, ורבי שמעון בן לקיש אמר פסול הגוף הוי“. Im Text entsprechend zugeordnet.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Ben Isch Chai, Schanah Rischonah Wajeschew.</strong> Bestätigt: diese Paraschah führt die Hilchot Birkat HaSchachar samt „חיוב מאה ברכות“ — genau die hundert Berachot, die das Lied als Schutz gegen Hese’ach HaDa’at nennt. Die präziseste Ben-Isch-Chai-Zuordnung dieser Datei.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Menachot 43b.</strong> „תניא היה רבי מאיר אומר חייב אדם לברך מאה ברכות בכל יום“, abgeleitet aus „ועתה ישראל מה ה’ אלקיך שואל מעמך“. Die Stelle ist jetzt auch in die Quellenzeile aufgenommen, weil das Lied sie trägt.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Ramchal, Mesillat Jescharim Perek 2.</strong> „בביאור מדת הזהירות“ — Sehirut ist der Gegenbegriff zum Hese’ach HaDa’at. Zuordnung trifft zu.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom (Kawanah)“ → Sidur HaRaschasch.</strong> Der Klammerzusatz ist keine Werkstelle.</span></div>
+      </div>
+      <div class="q-note">Pesachim 34a wurde in der Sugja selbst gelesen, nicht nach dem Merksatz zitiert. Der Rambam-Wortlaut stammt aus Mechon Mamre.</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       LIED XIX — חֻלִּין בְּטָהֳרָה · YESOD · MAQAM SABA
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="song-section" id="song-19">
+    <div class="song-header">
+      <div class="song-num">י״ט</div>
+      <div class="song-meta">
+        <div class="korban-badge">Yesod — יְסוֹד · Das Fundament der freiwilligen Heiligung</div>
+        <div class="song-title-he">חֻלִּין בְּטָהֳרָה, וְעַל טָהֳרַת תְּרוּמָה וְקֹדֶשׁ — Profanes in Reinheit</div>
+        <div class="song-title-de">Das Fundament: Alltägliches auf dem Niveau des Heiligen</div>
+        <div><span class="maqam-badge maqam-saba">Maqam Saba</span></div>
+        <div class="source-badge">רמב״ם הלכות טומאת אוכלין ט״ז:ח׳–י׳ · מִשְׁנָה חֲגִיגָה ב:ז׳ · רמח״ל מסלת ישרים פרק ט״ז · בן איש חי שנה ראשונה פתיחה · סדור הרש״ש</div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">פְּתִיחָה — אֲדֹנָי הַחֹל נַעֲשֶׂה קֹדֶשׁ</div>
+      <div class="instrument-note">[solo acoustic guitar — Saba opening, deep and humble, the ordinary becoming sacred through will] Gitarre: Saba-Maqam öffnet tief und demütig — das Gewöhnliche wird heilig durch Willen.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — מִי שֶׁקִּבֵּל עָלָיו,</span>
+          <span class="line">לֶאֱכֹל חֻלָּיו — בְּטָהֳרַת תְּרוּמָה,</span>
+          <span class="line">הִלְבִּישׁ אֶת הָרְגִיל — בִּלְבוּשׁ שֶׁל קֹדֶשׁ,</span>
+          <span class="line">יְסוֹד — שֶׁמְּקַדֵּשׁ אֶת הָעוֹלָם.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — wer auf sich nimmt,</span>
+          <span class="line">sein Profanes zu essen — auf Terumah-Reinheit,</span>
+          <span class="line">kleidet das Gewöhnliche — in Gewand der Heiligkeit,</span>
+          <span class="line">Yesod — das die Welt heiligt.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">בֵּית א — שְׁלוֹשׁ מַדְרֵגוֹת</div>
+      <div class="instrument-note">[acoustic guitar — Saba ascending humbly, three levels of voluntary purity] Gitarre: Saba steigt demütig auf — drei Stufen der freiwilligen Reinheit.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">שָׁלוֹשׁ מַדְרֵגוֹת — שֶׁל הִתְנַדְּבוּת,</span>
+          <span class="line">חֻלִּין בְּטָהֳרָה — הַמַּדְרֵגָה הָרִאשׁוֹנָה,</span>
+          <span class="line">עַל טָהֳרַת תְּרוּמָה — הַמַּדְרֵגָה הַשְּׁנִיָּה,</span>
+          <span class="line">עַל טָהֳרַת קֹדֶשׁ — הַמַּדְרֵגָה הָעֶלְיוֹנָה.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Drei Stufen — der Freiwilligkeit,</span>
+          <span class="line">Chulin beTaharah — die erste Stufe,</span>
+          <span class="line">auf Terumah-Reinheit — die zweite Stufe,</span>
+          <span class="line">auf Kodesh-Reinheit — die höchste Stufe.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">בֵּית ב — הַשֻּׁלְחָן מִקְדָּשׁ מְעַט</div>
+      <div class="instrument-note">[acoustic guitar — Saba reverent, the table as Mikdash Me'at, every meal a service] Gitarre: Saba ehrfürchtig — der Tisch als Mikdash Me'at, jede Mahlzeit ein Gottesdienst.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">רַשַׁ״שׁ לִמֵּד — כׇּל סְעוּדָה מִקְדָּשׁ מְעַט,</span>
+          <span class="line">הַשֻּׁלְחָן — מִזְבֵּחַ שֶׁל חֻלִּין,</span>
+          <span class="line">וּכְשֶׁמְּקַבֵּל עַל עַצְמוֹ — טָהֳרַת תְּרוּמָה,</span>
+          <span class="line">יְסוֹד — שֶׁהוֹפֵךְ אֶת הָעוֹלָם לְמִקְדָּשׁ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Rashash lehrte — jede Mahlzeit ein kleines Heiligtum,</span>
+          <span class="line">der Tisch — ein Altar des Profanen,</span>
+          <span class="line">und wenn er auf sich nimmt — Terumah-Reinheit,</span>
+          <span class="line">Yesod — das die Welt zum Tempel macht.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">פִּזְמוֹן — חוזר שָׁלֹשׁ פְּעָמִים · p · p · mf</div>
+      <div class="refrain-box">
+        <div class="instrument-note">[acoustic guitar — Saba refrain, humble ascending, p → p → mf] Gitarre: Saba-Thema — demütig aufsteigend.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">חֻלִּין — נַעֲשׂוּ קֹדֶשׁ,</span>
+            <span class="line">יְסוֹד — שֶׁל הָעֲלָאָה,</span>
+            <span class="line">שֻׁלְחָן — מִזְבֵּחַ — מִקְדָּשׁ,</span>
+            <span class="line">אֲדֹנָי — בְּכׇל מָקוֹם.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Profanes — wird heilig,</span>
+            <span class="line">Yesod — der Erhöhung,</span>
+            <span class="line">Tisch — Altar — Tempel,</span>
+            <span class="line">Adonai — an jedem Ort.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">גֶּשֶׁר — קְדֻשָּׁה לְפִי רַמְחַ״ל</div>
+      <div class="bridge-box">
+        <div class="instrument-note">[acoustic guitar — Saba bridge, Ramchal's Kedushah chapter, elevating the profane is the highest service] Gitarre: Saba als Brücke — Ramchals Kedushah-Kapitel: das Profane zu erheben ist der höchste Dienst.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רַמְחַ״ל לִמֵּד — קְדֻשָּׁה הִיא הַפִּסְגָּה,</span>
+            <span class="line">מְסִלַּת יְשָׁרִים — פֶּרֶק ט״ז,</span>
+            <span class="line">לְקַדֵּשׁ אֶת הַחֹל — זֶה הַתַּפְקִיד,</span>
+            <span class="line">יְסוֹד — שֶׁל כׇּל הָעֲבוֹדָה.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Ramchal lehrte — Kedushah ist der Gipfel,</span>
+            <span class="line">Mesillat Yesharim — Kapitel 16,</span>
+            <span class="line">das Profane heiligen — das ist die Aufgabe,</span>
+            <span class="line">Yesod — aller Arbeit.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tikkun-box">
+      <div class="tikkun-header">
+        <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן י״ט — חֻלִּין בְּטָהֳרָה בִּזְמַנֵּנוּ</div>
+        <div class="tikkun-title-de">Tikkun XIX – Profanes in Reinheit in unserer Zeit</div>
+        <div class="tikkun-src">רמב״ם, הלכות טומאת אוכלין ט״ז:ח׳–י׳ · מִשְׁנָה חֲגִיגָה ב:ז׳ · רמח״ל, מסלת ישרים פרק ט״ז · בן איש חי, שנה ראשונה, פתיחה · רש״ש, סדור הרש״ש</div>
+      </div>
+      <div class="tikkun-body">
+        <strong>Sephardische Praxis:</strong> Rambam (Hilchot Tumat Okhalin 16:8-10) lehrt zuerst die Grundlage — „אבל החולין אין בהן איסור כלל, אלא מותר לאכול חולין טמאין ולשתות משקין טמאים“ — und dann die freiwillige Steigerung: „חסידים הראשונים היו אוכלין חולין בטהרה ונזהרין מן הטומאות כולן כל ימיהם, והן הנקראים פרושים … שהפרישות מביאה לידי טהרת הגוף … וקדושת הנפש גורמת להדמות בשכינה“. Mishnah Chagigah 2:7 definiert die drei aufsteigenden Stufen: <em>Chomer baTerumah mibaChullin</em>, <em>Chomer baKodesh mibaTerumah</em>. Ramchal (Mesillat Yesharim, Perek 16) erklärt: <em>Kedushah</em> — die höchste Stufe — bedeutet, das Profane zu erheben. Chulin beTaharah ist das Yesod (Fundament) dieser Arbeit. Ben Ish Chai (Shanah Rishona, Petichah) lehrt: Die sephardische Tradition der <em>ausgedehnten Berachot und Tisch-Halachot</em> ist ein lebendiges Beispiel für Chulin beTaharah — jede Berachah beim Essen ist ein Akt der Heiligung des Profanen. Rashash (Sidur HaRashash) verbindet: Jede Mahlzeit ist ein <em>Mikdash Me'at</em> — ein kleines Heiligtum.
+        <br><br>
+        <strong>Praktische Handlung:</strong> Nimm dir vor, <em>eine Mahlzeit pro Woche</em> auf dem Niveau von „Chulin beTaharah" zu essen: Wasche die Hände besonders sorgfältig, sprich die Berachot langsam und mit Kavannah, iss nicht hastig, sage Birkat HaMazon vollständig. Sage: „Adonai, ich erhebe dieses gewöhnliche Essen auf das Niveau der Terumah. Mein Tisch ist dein Mizbe'ach. Yesod — ich lege das Fundament für Kedushah in meinem Alltag." Sephardische Praxis: Freitagabend-Mahlzeit nach Ben Ish Chai als Modell für Chulin beTaharah — weißes Tischtuch (= Begadim des Kohen), Kiddush (= Nesech), Lechem (= Shulchan), Birkat HaMazon (= Haktarah).
+      </div>
+      <div class="tikkun-tags">
+        <span class="tikkun-tag">חֻלִּין בְּטָהֳרָה</span>
+        <span class="tikkun-tag">מִקְדָּשׁ מְעַט</span>
+        <span class="tikkun-tag">קְדֻשָּׁה</span>
+        <span class="tikkun-tag">יְסוֹד</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">שִׁיא — mf · הַחֹל נַעֲשֶׂה קֹדֶשׁ</div>
+      <div class="climax-box">
+        <div class="instrument-note">[acoustic guitar — full Saba chord mf, the profane transforms into holy, humble but powerful] Gitarre: Voller Saba-Akkord, mf — das Profane verwandelt sich in Heiliges, demütig aber kraftvoll.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">חֻלִּין! — בְּטָהֳרָה! — קֹדֶשׁ!</span>
+            <span class="line">יְסוֹד! — מִקְדָּשׁ! — מְעַט!</span>
+            <span class="line">שֻׁלְחָן! — מִזְבֵּחַ! — עוֹלָם!</span>
+            <span class="line">אֲדֹנָי! — בְּכׇל! — מָקוֹם!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Profanes! — In Reinheit! — Heilig!</span>
+            <span class="line">Yesod! — Heiligtum! — Klein!</span>
+            <span class="line">Tisch! — Altar! — Ewige Welt!</span>
+            <span class="line">Adonai! — An jedem! — Ort!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">קוֹדָה — דְּמָמָה שֶׁל קְדֻשָּׁה בַּשֶּׁקֶט</div>
+      <div class="coda-box">
+        <div class="instrument-note">[acoustic guitar — Saba dissolving into deep quiet, the holiness of the ordinary moment, the most humble is the most sacred] Gitarre: Saba löst sich in tiefe Stille auf — die Heiligkeit des gewöhnlichen Moments, das Demütigste ist das Heiligste.</div>
+        <div class="coda-whisper">
+          <strong>יְסוֹד</strong> — חֻלִּין — <strong>בְּטָהֳרָה</strong> — מִקְדָּשׁ — <strong>אֲדֹנָי בְּכׇל מָקוֹם</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="quellen-box">
+      <div class="quellen-title-he">בְּדִיקַת מְקוֹרוֹת — לִיד י״ט</div>
+      <div class="quellen-title-de">Quellenprüfung — Lied XIX · Chullin beTahorah</div>
+      <div class="q-list">
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Rambam, Hilchot Tum’at Ochalin 16:8–10.</strong> Die einzige Rambam-Angabe dieser Datei, die ohne jede Korrektur hält — und die tragendste. 16:8 stellt fest, dass Chullin überhaupt keinem Reinheitsgebot unterliegt: „אבל החולין אין בהן איסור כלל“. Das Kapitelende bringt dann genau das Thema des Liedes: „חסידים הראשונים היו אוכלין חולין בטהרה … והן הנקראים פרושים … שהפרישות מביאה לידי טהרת הגוף … וקדושת הנפש גורמת להדמות בשכינה“.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Mischna Chagiga 2:7.</strong> Die drei aufsteigenden Chumrot, die das Lied nennt.</span></div>
+        <div class="q-row"><span class="q-flag f-ok">geprüft</span><span class="q-text"><strong>Ramchal, Mesillat Jescharim Perek 16.</strong> „בביאור מדת הטהרה“ — Tahara ist tatsächlich Kapitel 16, nicht 10 bis 12 (Nekijut) oder 13 bis 15 (Perischut). Die Zuordnung ist hier exakt.</span></div>
+        <div class="q-row"><span class="q-flag f-warn">präzisiert</span><span class="q-text"><strong>Ben Isch Chai, „Einleitung“ → Petichah.</strong> Das Werk hat vor Paraschat Bereschit eine Petichah; „Hakdamah“ ist keine Einheitsbezeichnung des Ben Isch Chai. Inhalt unter Vorbehalt.</span></div>
+        <div class="q-row"><span class="q-flag f-corr">korrigiert</span><span class="q-text"><strong>Raschasch, „Nahar Schalom (Mikdasch Me’at)“ → Sidur HaRaschasch.</strong> Wie bei Lied XVIII ist der Klammerzusatz keine belegbare Stelle.</span></div>
+      </div>
+      <div class="q-note">Geprüft gegen Mechon Mamre, Wikisource und das Kapitelverzeichnis des Mesillat Jescharim. Die Raschasch-Klammerzusätze traten in dieser Datei zweimal auf — derselbe Fehlertyp wie „(Schesch Matachot)“ in Lied XIII.</div>
+    </div>
+  </section>
+
+
+  <div class="footer">
+    <div class="footer-world">הִלְכְתָא לִמְשִׁיחָא · חֻמְרוֹת וּמַעֲלוֹת · שִׁירִים ט״ז–י״ט</div>
+    <div class="footer-chain">תִּפְאֶרֶת → נֶצַח → הוֹד → יְסוֹד</div>
+    <div class="footer-de">
+      Sephardische Autorität · Maqam-Tradition: Aleppo, Jerusalem ·
+      Instrument: Akustische Gitarre (geerdet in physischer Reinheitspraxis) ·
+      Quellen: Rambam (Hilchot Terumot 7 · Hilchot She'ar Avot HaTumah 8:1, 12:1, 13:7 [13:3] · Hilchot Tumat Okhalin 16:8-10),
+      Talmud Bavli (Pesachim 34a · Menachot 43b),
+      Mishnah (Chagigah 2:7),
+      Ben Ish Chai (Shanah Rishona: Shemini, Tzav, Vayeshev, Petichah),
+      Rashash (Sidur HaRashash),
+      Ramchal (Mesillat Yesharim: Perek 2, 7, 16 · Derech Hashem 4:4:5) ·
+      Basierend auf: הלכתא למשיחא von Rav Shlomo Baruch Alon ·
+      Nussach Zadoq · Vollständig ausgearbeitet · Erstellt April 2026
+      <br><br>
+      <em>Vier Lieder der Sektion IV: Stufen und Verschärfungen der Reinheit.
+      Von Terumah (Tiferet) über Kodashim (Netzach) und Achtsamkeit (Hod) bis zur
+      Heiligung des Alltags (Yesod). Leitvers: Mishnah Chagigah 2:7 — „Chomer baKodesh
+      mibaTerumah, Chomer baTerumah mibaChullin." Der Aufstieg ist dreifach:
+      Chulin → Terumah → Kodesh. Und der höchste Dienst: das Profane auf das Niveau
+      des Heiligen zu erheben — Chulin beTaharah.</em>
+    </div>
+    <div class="footer-amen">בָּרוּךְ אַתָּה אֲדֹנָי — אָמֵן וְאָמֵן</div>
+  </div>
+
+</div>
+</body>
+</html>

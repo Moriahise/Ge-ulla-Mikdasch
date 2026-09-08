@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ — שַׁעַר יְהוּדָה · נֻסַּח יְהוּדָה · מַקָּם סַבָּא</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ — שַׁעַר יְהוּדָה
+   נֻסַּח יְהוּדָה · מַקָּם סַבָּא · מַלְכוּת–תִּפְאֶרֶת
+   Dankeslied zur Tempeleinweihung — Das Tor Judas
+   Farben: Purpur · Gold · Scharlach · Terracotta
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  --bg:         #040204;
+  --deep:       #080408;
+  --layer:      #0C0810;
+  --card:       #080408;
+
+  /* ── PURPUR — Jehuda/Royal/Sovereignty ── */
+  --purple:     #682878;
+  --purple-lt:  #9850A8;
+  --purple-vlt: #C880D8;
+  --purple-dim: #180818;
+  --purple-bg:  rgba(104,40,120,.08);
+  --purple-bdr: rgba(104,40,120,.34);
+  --purple-glow:rgba(152,80,168,.18);
+
+  /* ── GOLD — Crown/Sovereignty ── */
+  --gold:       #C09818;
+  --gold-lt:    #E8C040;
+  --gold-vlt:   #F0D870;
+  --gold-dim:   #302408;
+  --gold-bg:    rgba(192,152,24,.07);
+  --gold-bdr:   rgba(192,152,24,.28);
+
+  /* ── SCHARLACH — Blood-Wine/Royalty ── */
+  --scarlet:    #A82838;
+  --scarlet-lt: #D04858;
+  --scarlet-vlt:#E87888;
+  --scarlet-dim:#280810;
+  --scarlet-bg: rgba(168,40,56,.06);
+  --scarlet-bdr:rgba(168,40,56,.26);
+
+  /* ── TERRACOTTA — Adamah/Creation Clay ── */
+  --terra:      #985838;
+  --terra-lt:   #C08058;
+  --terra-vlt:  #D8A078;
+  --terra-dim:  #201410;
+  --terra-bg:   rgba(152,88,56,.06);
+  --terra-bdr:  rgba(152,88,56,.24);
+
+  /* ── TIKKUN ── */
+  --tik:        #684050;
+  --tik-lt:     #A06880;
+  --tik-bg:     rgba(104,64,80,.12);
+  --tik-bdr:    rgba(104,64,80,.36);
+
+  /* ── Schrift ── */
+  --ivory:      #F0E8F0;
+  --ivory-lt:   #F8F4F8;
+  --ivory-dim:  #887888;
+  --silver:     #C0A8C8;
+  --silver-dim: #483048;
+  --text:       #806878;
+
+  /* Sefira */
+  --malchut:    #682878;
+  --tiferet:    #C8A010;
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--bg);
+  color:var(--silver);
+  font-family:'EB Garamond',serif;
+  overflow-x:hidden;
+  line-height:1.88;
+}
+
+/* ── ATMOSPHÄRE: Royal Gate — Purpur, Gold, Scharlach ── */
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(ellipse at 22%  9%,  rgba(104,40,120,.26)    0%,transparent 52%),
+    radial-gradient(ellipse at 84% 15%,  rgba(192,152,24,.18)   0%,transparent 46%),
+    radial-gradient(ellipse at  9% 74%,  rgba(168,40,56,.16)    0%,transparent 44%),
+    radial-gradient(ellipse at 89% 73%,  rgba(104,40,120,.08)   0%,transparent 42%),
+    radial-gradient(ellipse at 50% 50%,  rgba(4,2,4,.96)        0%,transparent 72%);
+}
+body::after{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    radial-gradient(1.5px 1.5px at  8% 10%,  rgba(240,232,240,.58)  0%,transparent 100%),
+    radial-gradient(2px   2px   at 44%  6%,  rgba(200,128,216,.64)  0%,transparent 100%),
+    radial-gradient(1px   1px   at 86% 13%,  rgba(232,192,64,.50)   0%,transparent 100%),
+    radial-gradient(1px   1px   at 20% 39%,  rgba(232,120,136,.34)  0%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 68% 49%,  rgba(152,80,168,.24)   0%,transparent 100%),
+    radial-gradient(1px   1px   at 11% 71%,  rgba(192,152,24,.44)   0%,transparent 100%),
+    radial-gradient(2px   2px   at 89% 79%,  rgba(240,232,240,.28)  0%,transparent 100%),
+    radial-gradient(1px   1px   at 35% 90%,  rgba(168,40,56,.18)    0%,transparent 100%),
+    radial-gradient(1px   1px   at 59%  7%,  rgba(200,128,216,.36)  0%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 94% 45%,  rgba(192,152,24,.16)   0%,transparent 100%);
+}
+
+/* ── STICKY NAV ── */
+.nav{
+  position:sticky;top:0;z-index:200;
+  background:rgba(4,2,4,.97);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(104,40,120,.24);
+  display:flex;align-items:stretch;
+  overflow-x:auto;scrollbar-width:none;
+}
+.nav::-webkit-scrollbar{display:none;}
+.nav-brand{
+  font-family:'Frank Ruhl Libre',serif;font-weight:900;
+  padding:12px 22px;border-right:1px solid rgba(104,40,120,.22);
+  white-space:nowrap;flex-shrink:0;
+  display:flex;flex-direction:column;align-items:flex-end;gap:1px;
+}
+.nav-brand-main{font-size:.95em;color:var(--purple-lt);letter-spacing:.04em;direction:rtl;}
+.nav-brand-sub{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.50em;color:var(--silver-dim);font-weight:300;
+  letter-spacing:.14em;direction:ltr;
+}
+.nav-link{
+  font-family:'Frank Ruhl Libre',serif;font-size:.78em;font-weight:700;
+  color:rgba(152,80,168,.55);text-decoration:none;padding:0 11px;
+  white-space:nowrap;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+  display:flex;align-items:center;gap:4px;direction:rtl;
+}
+.nav-link:hover{color:var(--purple-lt);border-bottom-color:var(--purple);}
+.nav-link.active{color:var(--purple-lt);border-bottom-color:var(--purple);}
+.nav-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.8em;opacity:.45;direction:ltr;}
+
+/* ── WRAP ── */
+.wrap{max-width:1040px;margin:0 auto;padding:72px 44px 150px;position:relative;z-index:1;}
+
+/* ── PAGE HEADER ── */
+.page-header{
+  text-align:center;margin-bottom:76px;padding-bottom:60px;
+  border-bottom:1px solid rgba(104,40,120,.16);position:relative;
+}
+.page-header::after{
+  content:'✦ ✦ ✦';position:absolute;bottom:-12px;left:50%;
+  transform:translateX(-50%);background:var(--bg);padding:0 22px;
+  color:var(--purple);font-size:.52em;letter-spacing:.65em;
+}
+.eyebrow{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.78em;color:var(--gold-lt);letter-spacing:.28em;
+  text-transform:uppercase;margin-bottom:22px;opacity:.8;
+}
+.page-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:4em;font-weight:900;
+  color:var(--ivory-lt);direction:rtl;letter-spacing:.05em;line-height:1.1;
+  margin-bottom:10px;
+  text-shadow:0 0 80px rgba(104,40,120,.45),0 0 150px rgba(152,80,168,.15);
+}
+.page-title-sub{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.3em;font-weight:700;
+  color:var(--purple-vlt);direction:rtl;margin-bottom:8px;
+}
+.page-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.1em;color:var(--silver-dim);margin-bottom:26px;
+}
+.page-desc{
+  font-size:1.01em;color:var(--text);line-height:1.95;
+  max-width:660px;margin:0 auto 30px;
+}
+.page-desc strong{color:var(--ivory-dim);}
+
+/* ── NUSACH BOX ── */
+.nusach-box{
+  background:linear-gradient(135deg,rgba(104,40,120,.10),rgba(4,2,4,.88));
+  border:1px solid rgba(104,40,120,.30);border-left:4px solid var(--purple);
+  padding:26px 34px;margin-bottom:38px;position:relative;
+}
+.nusach-box::before{
+  content:'נֻסַּח יְהוּדָה — אַרְיֵה דְּיְהוּדָה';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 14px;font-size:.62em;color:var(--purple-lt);
+  letter-spacing:.15em;font-family:'Frank Ruhl Libre',serif;
+}
+.nusach-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.05em;font-weight:700;
+  color:var(--ivory);direction:rtl;text-align:right;
+  margin-bottom:12px;line-height:1.65;
+}
+.nusach-de{
+  font-family:'EB Garamond',serif;font-size:.92em;color:var(--text);
+  line-height:1.88;
+}
+.nusach-de strong{color:var(--ivory-dim);}
+
+/* ── SUNO BOX ── */
+.suno-box{
+  background:linear-gradient(135deg,rgba(192,152,24,.08),rgba(4,2,4,.90));
+  border:1px solid rgba(192,152,24,.24);padding:24px 32px;
+  margin-bottom:58px;position:relative;
+}
+.suno-box::before{
+  content:'SUNO AI — Kompositions-Prompt';
+  position:absolute;top:-10px;left:22px;background:var(--bg);
+  padding:0 14px;font-size:.58em;color:var(--gold-lt);
+  letter-spacing:.18em;font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+}
+.suno-title{
+  font-family:'Frank Ruhl Libre',serif;font-size:.86em;font-weight:700;
+  color:var(--gold-vlt);direction:rtl;text-align:right;
+  margin-bottom:14px;
+}
+.suno-body{
+  font-family:'EB Garamond',serif;font-size:.90em;color:var(--silver);
+  line-height:1.72;
+}
+.suno-body strong{color:var(--ivory-dim);}
+
+/* ── SONG SECTION ── */
+.song-section{margin-bottom:68px;}
+.song-header{
+  display:grid;grid-template-columns:80px 1fr auto;gap:18px;align-items:center;
+  margin-bottom:36px;padding-bottom:24px;
+  border-bottom:1px solid rgba(104,40,120,.14);
+}
+.song-num{
+  font-family:'Frank Ruhl Libre',serif;font-size:4.2em;font-weight:900;
+  color:var(--purple);direction:rtl;line-height:.88;
+  text-align:center;display:flex;flex-direction:column;align-items:center;
+  text-shadow:0 0 60px rgba(104,40,120,.40);
+}
+.snum-sefira{font-size:.28em;opacity:.55;letter-spacing:.15em;}
+.song-meta{display:flex;flex-direction:column;gap:5px;}
+.sefira-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.88em;font-weight:700;
+  color:var(--purple-vlt);direction:rtl;
+}
+.maqam-badge{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.76em;color:var(--gold-lt);letter-spacing:.05em;
+}
+.song-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.15em;font-weight:700;
+  color:var(--ivory);direction:rtl;margin-top:4px;
+}
+.song-title-de{
+  font-family:'EB Garamond',serif;font-style:italic;
+  font-size:.86em;color:var(--silver-dim);
+}
+.source-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;
+  color:var(--scarlet-lt);border:1px solid rgba(168,40,56,.26);
+  padding:8px 16px;background:rgba(168,40,56,.05);
+  direction:rtl;text-align:right;line-height:1.6;
+}
+.source-badge-de{
+  display:block;font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:.88em;color:var(--scarlet-lt);
+  opacity:.72;margin-top:3px;direction:ltr;
+}
+
+/* ── SONG BODY ── */
+.song-body{margin-top:32px;}
+.section-block{margin-bottom:48px;}
+.section-label{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.74em;color:var(--gold-lt);background:rgba(192,152,24,.04);
+  border-left:2px solid rgba(192,152,24,.24);padding:7px 16px;
+  margin-bottom:16px;letter-spacing:.04em;
+}
+.kinnor-note{
+  font-family:'EB Garamond',serif;font-size:.86em;color:var(--text);
+  background:rgba(104,40,120,.02);border:1px solid rgba(104,40,120,.12);
+  padding:12px 20px;margin-bottom:20px;line-height:1.75;font-style:italic;
+  direction:rtl;text-align:right;
+}
+.lyrics-block{
+  display:grid;grid-template-columns:1fr 1fr;gap:28px;
+  padding:20px 0;
+}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:10px;}
+.lyrics-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:400;
+  color:var(--ivory);direction:rtl;text-align:right;line-height:1.68;
+}
+.lyrics-de{
+  font-family:'EB Garamond',serif;font-size:1.08em;color:var(--silver-dim);
+  line-height:1.82;border-left:1px solid rgba(104,40,120,.12);padding-left:28px;
+}
+.line{display:block;}
+
+/* ── REFRAIN BOX ── */
+.refrain-box{
+  background:linear-gradient(135deg,rgba(104,40,120,.08),rgba(4,2,4,.85));
+  border:1px solid rgba(104,40,120,.28);padding:24px 30px;
+  position:relative;
+}
+.refrain-box::before{
+  content:'פִּזְמוֹן — Refrain';
+  position:absolute;top:-10px;right:18px;background:var(--bg);
+  padding:0 12px;font-size:.58em;color:var(--purple-lt);
+  letter-spacing:.15em;font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+}
+
+/* ── BRIDGE BOX ── */
+.bridge-box{
+  background:linear-gradient(135deg,rgba(152,88,56,.07),rgba(4,2,4,.88));
+  border:1px solid rgba(152,88,56,.22);padding:24px 30px;
+  position:relative;
+}
+.bridge-box::before{
+  content:'גֶּשֶׁר — Bridge';
+  position:absolute;top:-10px;right:18px;background:var(--bg);
+  padding:0 12px;font-size:.58em;color:var(--terra-lt);
+  letter-spacing:.15em;font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+}
+
+/* ── CLIMAX BOX ── */
+.climax-box{
+  background:linear-gradient(135deg,rgba(192,152,24,.10),rgba(4,2,4,.85));
+  border:1px solid rgba(192,152,24,.32);padding:24px 30px;
+  position:relative;
+}
+.climax-box::before{
+  content:'שִׁיא — Höhepunkt';
+  position:absolute;top:-10px;right:18px;background:var(--bg);
+  padding:0 12px;font-size:.58em;color:var(--gold-lt);
+  letter-spacing:.15em;font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+}
+
+/* ── KODA BOX ── */
+.koda-box{
+  background:linear-gradient(135deg,rgba(104,40,120,.06),rgba(4,2,4,.92));
+  border:1px solid rgba(104,40,120,.18);padding:24px 30px;
+  position:relative;
+}
+.koda-box::before{
+  content:'קוֹדָה — Coda';
+  position:absolute;top:-10px;right:18px;background:var(--bg);
+  padding:0 12px;font-size:.58em;color:var(--purple-lt);
+  letter-spacing:.15em;font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+}
+
+/* ── TIKKUN BOX ── */
+.tikkun-box{
+  background:linear-gradient(135deg,rgba(104,64,80,.12),rgba(4,2,4,.88));
+  border:1px solid rgba(104,64,80,.36);border-left:4px solid var(--tik-lt);
+  padding:28px 34px;margin:48px 0;position:relative;
+}
+.tikkun-box::before{
+  content:'מַעֲשֵׂה הַתִּיקּוּן — Die Tikkun-Handlung';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 14px;font-size:.62em;color:var(--tik-lt);
+  letter-spacing:.15em;font-family:'Frank Ruhl Libre',serif;
+}
+.tikkun-header{
+  display:flex;align-items:flex-start;justify-content:space-between;
+  margin-bottom:18px;padding-bottom:14px;
+  border-bottom:1px solid rgba(104,64,80,.20);gap:18px;flex-wrap:wrap;
+}
+.tikkun-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:.96em;font-weight:700;
+  color:var(--purple-lt);direction:rtl;
+}
+.tikkun-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.76em;color:var(--purple-lt);display:block;margin-top:3px;opacity:.72;
+}
+.tikkun-src{
+  font-family:'Frank Ruhl Libre',serif;font-size:.65em;
+  color:var(--gold-lt);border:1px solid rgba(192,152,24,.28);
+  padding:4px 12px;background:rgba(192,152,24,.05);
+  direction:rtl;white-space:nowrap;flex-shrink:0;font-style:italic;
+}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;}
+.mitzva-tag{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;
+  color:var(--purple-lt);border:1px solid rgba(104,40,120,.28);
+  padding:3px 11px;background:rgba(104,40,120,.05);direction:rtl;
+}
+.piyut-ref{
+  margin-top:16px;padding:12px 18px;
+  background:rgba(192,152,24,.04);border-left:2px solid rgba(192,152,24,.24);
+  font-family:'Frank Ruhl Libre',serif;font-size:.78em;
+  color:var(--gold-vlt);direction:rtl;line-height:1.72;font-style:italic;
+}
+.piyut-ref-label{
+  font-family:'Cormorant Garamond',serif;font-size:.82em;
+  color:var(--gold-lt);letter-spacing:.10em;display:block;margin-bottom:4px;direction:ltr;
+}
+
+/* ── SCENARIOS ── */
+.scenarios-section{
+  margin-top:48px;padding-top:40px;
+  border-top:1px solid rgba(104,40,120,.12);
+}
+.scenarios-title{
+  font-family:'Frank Ruhl Libre',serif;font-size:1em;font-weight:700;
+  color:var(--purple-lt);direction:rtl;text-align:right;margin-bottom:22px;
+}
+.scenarios-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.scenario-card{
+  border:1px solid;padding:20px 22px;
+  background:rgba(4,2,4,.65);position:relative;overflow:hidden;
+}
+.scenario-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;}
+.sc1{border-color:rgba(104,40,120,.24);}  .sc1::before{background:linear-gradient(90deg,var(--purple),transparent);}
+.sc2{border-color:rgba(192,152,24,.22);}  .sc2::before{background:linear-gradient(90deg,var(--gold),transparent);}
+.sc3{border-color:rgba(168,40,56,.20);}   .sc3::before{background:linear-gradient(90deg,var(--scarlet),transparent);}
+.sc4{border-color:rgba(152,80,168,.18);}  .sc4::before{background:linear-gradient(90deg,var(--purple-lt),transparent);}
+.sc-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.62em;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px;opacity:.65;}
+.sc1 .sc-num{color:var(--purple-lt);}   .sc2 .sc-num{color:var(--gold-lt);}
+.sc3 .sc-num{color:var(--scarlet-lt);}  .sc4 .sc-num{color:var(--purple-vlt);}
+.sc-title-he{font-family:'Frank Ruhl Libre',serif;font-size:.92em;font-weight:700;direction:rtl;margin-bottom:2px;}
+.sc1 .sc-title-he{color:var(--purple-lt);}   .sc2 .sc-title-he{color:var(--gold-lt);}
+.sc3 .sc-title-he{color:var(--scarlet-lt);}  .sc4 .sc-title-he{color:var(--purple-vlt);}
+.sc-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.74em;color:var(--silver-dim);margin-bottom:10px;}
+.sc-body{font-size:.87em;color:var(--text);line-height:1.84;}
+.sc-body strong{color:var(--ivory-dim);}
+.key-moment{margin-top:10px;padding:8px 14px;border-left:2px solid;background:rgba(255,255,255,.02);font-size:.85em;font-style:italic;color:var(--ivory-dim);}
+.sc1 .key-moment{border-left-color:var(--purple);}  .sc2 .key-moment{border-left-color:var(--gold);}
+.sc3 .key-moment{border-left-color:var(--scarlet);} .sc4 .key-moment{border-left-color:var(--purple-lt);}
+.reaction{margin-top:9px;font-size:.83em;color:var(--silver-dim);border-top:1px solid rgba(104,40,120,.08);padding-top:8px;}
+.reaction strong{color:var(--ivory-lt);font-family:'Frank Ruhl Libre',serif;}
+
+/* ── ORNAMENT ── */
+.ornament{display:flex;align-items:center;gap:18px;margin:54px 0 44px;}
+.ornament-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(104,40,120,.32),transparent);}
+.ornament-star{color:var(--purple-lt);font-size:.65em;letter-spacing:.5em;opacity:.40;}
+
+/* ── FOOTER ── */
+.footer{
+  text-align:center;margin-top:90px;padding-top:60px;
+  border-top:1px solid rgba(104,40,120,.14);
+}
+.footer-world{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.4em;font-weight:900;
+  color:var(--purple-lt);direction:rtl;letter-spacing:.08em;
+  text-shadow:0 0 50px rgba(104,40,120,.38);margin-bottom:14px;
+}
+.footer-chain{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.84em;color:var(--silver-dim);letter-spacing:.12em;margin-bottom:26px;
+}
+.footer-de{font-size:.88em;color:var(--text);line-height:1.9;max-width:580px;margin:0 auto 32px;}
+.footer-de strong{color:var(--ivory-dim);}
+.footer-sources{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;
+  color:var(--silver-dim);direction:rtl;text-align:center;
+  max-width:680px;margin:0 auto 32px;line-height:1.9;
+  border:1px solid rgba(192,152,24,.16);padding:18px 24px;
+  background:rgba(192,152,24,.03);
+}
+
+@media(max-width:720px){
+  .wrap{padding:48px 20px 100px;}
+  .song-header{grid-template-columns:64px 1fr;gap:14px;}
+  .source-badge{display:none;}
+  .lyrics-block{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(104,40,120,.10);padding-top:14px;margin-top:8px;}
+  .scenarios-grid{grid-template-columns:1fr;}
+  .page-title-he{font-size:2.2em;}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     STICKY NAV
+     ══════════════════════════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">שַׁעַר יְהוּדָה — חֲנֻכַּת הַמִּקְדָּשׁ</span>
+    <span class="nav-brand-sub">NUSACH YEHUDA · MAQAM SABA · MALCHUT–TIFERET</span>
+  </div>
+  <a class="nav-link active" href="#song-main"><span class="nav-num">שִׁיר</span> שַׁעַר יְהוּדָה</a>
+  <a class="nav-link" href="#tikkun"><span class="nav-num">תִּיקּוּן</span> הַשֵּׁבֶט</a>
+  <a class="nav-link" href="#scenarios"><span class="nav-num">תַּרְחִישִׁים</span> אַרְבָּעָה</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════════════════════════════════════════════════
+     PAGE HEADER
+     ══════════════════════════════════════════════════════════ -->
+<header class="page-header">
+  <div class="eyebrow">בְּרֵאשִׁית מט:ח–יב · תְּהִלִּים ב, עב, קי · יִרְמְיָה כג:ה–ו · זֹהַר — רַשַׁ"שׁ — בֶּן אִישׁ חַי</div>
+  <div class="page-title-he">שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ</div>
+  <div class="page-title-sub">שַׁעַר יְהוּדָה — לֹא יָסוּר שֵׁבֶט מִיהוּדָה — שַׁעַר הַמַּלְכוּת</div>
+  <div class="page-title-de">Dankeslied zur Tempeleinweihung · Das Tor Judas · Das Zepter weicht nicht von Juda · Das Tor des Königtums</div>
+  <p class="page-desc">
+    שַׁעַר יְהוּדָה עוֹמֵד בְּמַלְכוּת — שַׁעַר הַמַּלְכוּת, שַׁעַר הַמָּשִׁיחַ בֶּן דָּוִד.
+    אֲבָנִים בְּצֶבַע אַרְגָּמָן וְזָהָב — אַרְיֵה שׁוֹכֵב — בּוֹנִים אֶת קֶשֶׁת הַמַּלְכוּת. <br><br>
+    <strong>Nusach Yehuda</strong> ist die musikalische Seele des königlichen Leidens und Triumphs:
+    Der Geist des Löwen von Juda, vom Flüstern zum Brüllen.
+    Das Zepter — <em>לֹא יָסוּר שֵׁבֶט מִיהוּדָה</em> — kehrt zurück zum Haus David.
+    Die Einweihung des Tempels geschieht hier, am Tor Judas, wo Malchut zu Tiferet wird — Königtum durch Leiden zu Pracht.
+  </p>
+</header>
+
+<!-- ══════════════════════════════════════════════════════════
+     NUSACH YEHUDA — BESCHREIBUNG
+     ══════════════════════════════════════════════════════════ -->
+<div class="nusach-box">
+  <div class="nusach-he">
+    רוּחַ אַרְיֵה דְּיְהוּדָה מִלָּחַשׁ לִשְׁאָגָה — נֻסַּח יְהוּדָה ·
+    מַקָּם סַבָּא הַמַּלְכוּתִי — מִסֵּבֶל לְנִצָּחוֹן — קוֹל עָמֹק וּמַלְכוּתִי.
+    מִשַּׁעַר הַמַּלְכוּת — הַמָּקוֹם שֶׁמִּשָּׁם הַשֵּׁבֶט חוֹזֵר — שׁוֹמְרִים אֶת הַשַּׁעַר.
+  </div>
+  <div class="nusach-de">
+    Der Nusach Yehuda trägt die Qualität des Löwen von Juda: Maqam Saba als königlicher kontemplativer Modus,
+    der von Leiden zu Triumph führt — vom Flüstern zum Brüllen. Tiefe, königliche Stimmen dominieren — lion whisper to roar.
+    Vom Tor des Königtums — woher das Zepter zurückkehrt zum Haus David (Rashash, Zohar) — bewachen die Nachkommen Judas das Tor.
+    Der Mashiach ben David — nie ben Yosef — ist die königliche Erfüllung, die Wiederherstellung der Souveränität.</div></div>
+
+<!-- ══════════════════════════════════════════════════════════
+     שִׁיר — שַׁעַר יְהוּדָה — HAUPTSONG
+     ══════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-main">
+
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">שַׁעַר</span>
+      י
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">שַׁעַר יְהוּדָה · מַלְכוּת–תִּפְאֶרֶת · שַׁעַר הַמַּלְכוּת · חֲנֻכַּת הַמִּקְדָּשׁ</span>
+      <span class="maqam-badge">Maqam Saba (סַבָּא מַלְכוּתִי) · מַלְכוּת לְתִפְאֶרֶת · Lion Whisper to Roar · Temple Dedication</span>
+      <span class="song-title-he">שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ</span>
+      <span class="song-title-de">Dankeslied zur Tempeleinweihung — Königtum wird zu Pracht durch königliches Leiden</span>
+    </div>
+    <div class="source-badge">
+      בְּרֵאשִׁית מט:ח–יב · תְּהִלִּים ב
+      <span class="source-badge-de">Genesis 49:8–12 · Psalms 2, 72, 110 · Jeremiah 23:5–6</span>
+    </div>
+  </div>
+
+  <div class="song-body">
+
+    <!-- ── 1. פְּתִיחָה ── -->
+    <div class="section-block">
+      <div class="section-label">[Opening — Adonai — Solo kinnor lion whisper, ppp — royal gate stands, singer kneels before the gate]</div>
+      <div class="kinnor-note">כִּנּוֹר: לַחַשׁ אַרְיֵה עַל הַמֵּיתָר הַנָּמוּךְ, ppp — כְּמוֹ אַרְיֵה יָשֵׁן. אֵין תְּנוּעָה. הַמְּשׁוֹרֵר כּוֹרֵעַ לִפְנֵי שַׁעַר הַמַּלְכוּת — אֶבֶן הָאַרְגָּמָן וְהַזָּהָב מְאִירִים בְּאוֹר כְּתָרִים. סַבָּא נִמְתָּח: טוֹן מַלְכוּתִי בֵּין סֵבֶל לְנִצָּחוֹן — הָאַרְיֵה מוּכָן לִשְׁאֹג.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — אֲדֹנָי —</span>
+          <span class="line">שַׁעַר הַמַּלְכוּת — עוֹמֵד,</span>
+          <span class="line">אֶבֶן אַרְגָּמָן — מְאִירָה,</span>
+          <span class="line">חֲנֻכַּת הַבַּיִת — לַמֶּלֶךְ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — Adonai —</span>
+          <span class="line">das Tor des Königtums — steht,</span>
+          <span class="line">der Purpur-Stein — leuchtet,</span>
+          <span class="line">die Einweihung des Hauses — für den König.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 2. בֵּית א ── -->
+    <div class="section-block">
+      <div class="section-label">[Verse A — Genesis 49:8–10 — Jacob's blessing to Judah — kinnor Saba mode, pp to mf, royal and deep]</div>
+      <div class="kinnor-note">כִּנּוֹר: סַבָּא אַרְפֶּגְ'יוֹ, עָמֹק וּמַלְכוּתִי, pp. הַמַּקָּם נוֹשֵׂא אֶת הַבְּרָכָה: יְהוּדָה — אַתָּה — יוֹדוּךָ אַחֶיךָ. בִּרְכַּת יַעֲקֹב מַכִּירָה: זֶה הַשֵּׁבֶט הַמַּלְכוּתִי. „לֹא יָסוּר שֵׁבֶט מִיהוּדָה" — הַמַּלְכוּת נִצְחִית.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">יְהוּדָה — אַתָּה — יוֹדוּךָ אַחֶיךָ —</span>
+          <span class="line">יָדְךָ — בְּעֹרֶף — אֹיְבֶיךָ,</span>
+          <span class="line">גּוּר אַרְיֵה — יְהוּדָה —</span>
+          <span class="line">מִטֶּרֶף — בְּנִי — עָלִיתָ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Juda — du bist es — deine Brüder werden dich preisen —</span>
+          <span class="line">deine Hand — am Nacken — deiner Feinde,</span>
+          <span class="line">ein junger Löwe — ist Juda —</span>
+          <span class="line">vom Raub — mein Sohn — bist du emporgestiegen.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 3. בֵּית ב ── -->
+    <div class="section-block">
+      <div class="section-label">[Verse B — Genesis 49:10 — The scepter shall not depart — kinnor Saba, mf rising to royal depth]</div>
+      <div class="kinnor-note">כִּנּוֹר: סַבָּא מִתְרוֹמֵם — mf. הַמֵּיתָרִים עוֹלִים כְּמוֹ שֵׁבֶט שֶׁחוֹזֵר לְיָדוֹ שֶׁל הַמֶּלֶךְ. יַעֲקֹב מְנַבֵּא: „לֹא יָסוּר שֵׁבֶט מִיהוּדָה" — הַמַּלְכוּת לֹא תִּפָּסֵק. הַמָּשִׁיחַ בֶּן דָּוִד — לֹא בֶּן יוֹסֵף! — הוּא הַגֵּאֻלָּה.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">לֹא יָסוּר — שֵׁבֶט — מִיהוּדָה —</span>
+          <span class="line">וּמְחֹקֵק — מִבֵּין רַגְלָיו —</span>
+          <span class="line">עַד — כִּי יָבֹא — שִׁילֹה —</span>
+          <span class="line">וְלוֹ — יִקְּהַת — עַמִּים.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Nicht weicht — das Zepter — von Juda —</span>
+          <span class="line">noch der Herrscherstab — zwischen seinen Füßen —</span>
+          <span class="line">bis — dass kommt — Schilo —</span>
+          <span class="line">und ihm — gehorsam sind — die Völker.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 4. פִּזְמוֹן ── -->
+    <div class="section-block">
+      <div class="section-label">[Refrain — repeated three times · pp · mf · forte — in the style of Sephardic Bakkashot]</div>
+      <div class="refrain-box">
+        <div class="kinnor-note">כִּנּוֹר: סַבָּא מָלֵא בְּרֹחַב, mf. שׁוֹפָר מֶלֶךְ מַכְרִיז בְּסִיּוּם כָּל מַחְזוֹר. בַּמַּחְזוֹר הַשֵּׁנִי forte — הָאַרְיֵה מֵאֲלֵיו שׁוֹאֵג. בַּשְּׁלִישִׁי pp — הַשְּׁאָגָה שׁוֹקַעַת לְתוֹךְ הַדּוּמִיָּה הַמַּלְכוּתִית. הַמֶּלִיסְמָה עַל „מֶלֶךְ".</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">הוֹדוּ לַאֲדֹנָי —</span>
+            <span class="line">כִּי לְעוֹלָם חַסְדּוֹ,</span>
+            <span class="line">מֶלֶךְ מָשִׁיחַ — בֶּן דָּוִד —</span>
+            <span class="line">וְשַׁעַר הַמִּקְדָּשׁ — עוֹמֵד.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Danket Adonai —</span>
+            <span class="line">denn ewig währt Seine Güte,</span>
+            <span class="line">König Mashiach — Sohn Davids —</span>
+            <span class="line">und das Tor des Tempels — steht.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 5. גֶּשֶׁר ── -->
+    <div class="section-block">
+      <div class="section-label">[Bridge — Zohar · Rashash — Malchut restoration — kinnor deep, almost recitative]</div>
+      <div class="bridge-box">
+        <div class="kinnor-note">כִּנּוֹר: נָמוּךְ, רֶצִיטַטִיבִי, טוֹן יָחִיד מֻחְזָק. הַשּׁוֹפָר שׁוֹתֵק. הַמְּשׁוֹרֵר מְסַפֵּר: הַזֹּהַר מְלַמֵּד — מַלְכוּת דְּיְהוּדָה הִיא הַכֶּתֶר הַתַּחְתּוֹן. כְּשֶׁהִיא מִתְתַּקֶּנֶת — כָּל הָעוֹלָמוֹת מִתְתַּקְּנִים. הָרַשַׁ"שׁ מְדַיֵּק: מַלְכוּת — זוֹ הַסְּפִירָה שֶׁל הַמָּשִׁיחַ.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">מַלְכוּת — הַכֶּתֶר — הַתַּחְתּוֹן —</span>
+            <span class="line">שֵׁבֶט יְהוּדָה — חוֹזֵר — לְדָוִד,</span>
+            <span class="line">מִסֵּבֶל — לְנִצָּחוֹן — הָאַרְיֵה —</span>
+            <span class="line">וְלַחֲנֵךְ — אֶת — בֵּית אֲדֹנָי.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Malchut — die Krone — die untere —</span>
+            <span class="line">das Zepter Judas — kehrt zurück — zu David,</span>
+            <span class="line">vom Leiden — zum Triumph — der Löwe —</span>
+            <span class="line">und es ist Zeit — das — Haus Adonais einzuweihen.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 6. מַעֲשֵׂה הַתִּיקּוּן ── -->
+    <div class="tikkun-box" id="tikkun">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן — שִׁירַת תְּהִלֵּי דָּוִד בְּנִגּוּן סַבָּא עִם כַּוָּנַת הָרַשַׁ"שׁ לְתִיקּוּן הַמַּלְכוּת</div>
+          <div class="tikkun-title-de">Die Tikkun-Handlung — Davidische Psalmen singen im Maqam Saba mit der Kavvanah des Rashash zur Heilung der Malchut · Stehen vor dem königlichen Tor</div>
+        </div>
+        <div class="tikkun-src">רַשַׁ"שׁ, שַׁעֲרֵי מַלְכוּת · בֶּן אִישׁ חַי, שְׁנָה רִאשׁוֹנָה · זֹהַר, סוֹד יְהוּדָה</div>
+      </div>
+      <div class="kinnor-note">כִּנּוֹר: ppp, טוֹן עָמֹק עַל הַמֵּיתָר הַנָּמוּךְ בְּסַבָּא — כְּמוֹ אַרְיֵה לוֹחֵשׁ בְּחֹשֶׁךְ. הַקּוֹל מְדַבֵּר בְּרוּחַ — כִּמְעַט בִּנְבוּאָה — אֶת נוּסַח הַמַּלְכוּת.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">בְּכָל עֵת שֶׁהַנֶּפֶשׁ צְרִיכָה מַלְכוּת —</span>
+          <span class="line">עֲמֹד — לִפְנֵי שַׁעַר הַמַּלְכוּת,</span>
+          <span class="line">שִׁיר תְּהִלֵּי דָּוִד — בְּנִגּוּן סַבָּא —</span>
+          <span class="line">כִּי מַלְכוּת — מִתְהַפֶּכֶת — לְתִפְאֶרֶת — בַּשִּׁירָה.</span>
+          <span class="line"> </span>
+          <span class="line">הָרַשַׁ"שׁ לִמֵּד: מַלְכוּת — זוֹ הַסְּפִירָה שֶׁל יְהוּדָה —</span>
+          <span class="line">הַכֶּתֶר הַתַּחְתּוֹן — הַמַּקְבֵּל מִכָּל הַסְּפִירוֹת.</span>
+          <span class="line">כְּשֶׁמְּשׁוֹרְרִים בְּסַבָּא — בְּתְהִלֵּי דָּוִד —</span>
+          <span class="line">מַלְכוּת הוֹפֶכֶת לְתִפְאֶרֶת — הַמַּלְכוּת נַעֲשֵׂית יֹפִי.</span>
+          <span class="line"> </span>
+          <span class="line">בֶּן אִישׁ חַי לִמֵּד: תְּהִלִּים ב, עב, קי —</span>
+          <span class="line">אֵלּוּ תְּהִלֵּי הַמֶּלֶךְ — לָשִׁיר בְּסַבָּא —</span>
+          <span class="line">כְּשֶׁעוֹמְדִים לִפְנֵי שַׁעַר יְהוּדָה —</span>
+          <span class="line">הַקּוֹל עוֹלֶה — וְהַמָּשִׁיחַ בֶּן דָּוִד — מִתְקָרֵב.</span>
+          <span class="line"> </span>
+          <span class="line">זֹהַר לִמֵּד: „שֵׁבֶט יְהוּדָה — זֶה כֶּתֶר הַמַּלְכוּת" —</span>
+          <span class="line">כְּשֶׁהַשֵּׁבֶט חוֹזֵר — הַגְּאֻלָּה בָּאָה —</span>
+          <span class="line">וְהַמִּקְדָּשׁ — מִתְחַנֵּךְ — לְמֶלֶךְ הַמָּשִׁיחַ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Wann immer die Seele Königtum braucht —</span>
+          <span class="line">stehe auf — vor dem Tor des Königtums,</span>
+          <span class="line">singe Davidische Psalmen — in der Saba-Melodie —</span>
+          <span class="line">denn Malchut — verwandelt sich — in Tiferet — durch Gesang.</span>
+          <span class="line"> </span>
+          <span class="line">Der Rashash lehrte: Malchut — das ist die Sefira Judas —</span>
+          <span class="line">die untere Krone — die von allen Sefirot empfängt.</span>
+          <span class="line">Wenn man im Saba singt — in Davids Psalmen —</span>
+          <span class="line">verwandelt sich Malchut in Tiferet — Königtum wird zu Schönheit.</span>
+          <span class="line"> </span>
+          <span class="line">Der Ben Ish Chai lehrte: Psalmen 2, 72, 110 —</span>
+          <span class="line">das sind die Königs-Psalmen — singe sie im Saba —</span>
+          <span class="line">wenn du vor dem Tor Judas stehst —</span>
+          <span class="line">steigt die Stimme empor — und Mashiach ben David — naht.</span>
+          <span class="line"> </span>
+          <span class="line">Der Zohar lehrte: „Das Zepter Judas — das ist die Krone des Königtums" —</span>
+          <span class="line">wenn das Zepter zurückkehrt — kommt die Erlösung —</span>
+          <span class="line">und der Tempel — wird geweiht — für den König Mashiach.</span>
+        </div>
+      </div>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">שִׁירַת תְּהִלֵּי דָּוִד בְּנִגּוּן סַבָּא</span>
+        <span class="mitzva-tag">עֲמִידָה לִפְנֵי שַׁעַר הַמַּלְכוּת</span>
+        <span class="mitzva-tag">כַּוָּנַת הָרַשַׁ"שׁ לְמַלְכוּת</span>
+        <span class="mitzva-tag">תִּיקּוּן מַלְכוּת לְתִפְאֶרֶת</span>
+        <span class="mitzva-tag">מָשִׁיחַ בֶּן דָּוִד — לֹא בֶּן יוֹסֵף</span>
+        <span class="mitzva-tag">שֵׁבֶט יְהוּדָה חוֹזֵר</span>
+        <span class="mitzva-tag">בֶּן אִישׁ חַי, תְּהִלִּים</span>
+        <span class="mitzva-tag">זֹהַר, סוֹד יְהוּדָה</span>
+      </div>
+      <div class="piyut-ref">
+        <span class="piyut-ref-label">פִּיּוּט — Sephardischer Piyut-Bezug · Nusach Yehuda</span>
+        תְּהִלֵּי דָּוִד בְּמַקָּם סַבָּא — פִּיּוּט לְמֶלֶךְ הַמָּשִׁיחַ — בְּמָסּוֹרֶת הַסְּפָרַדִּית: תְּהִלִּים ב („לָמָּה רָגְשׁוּ גוֹיִם"), עב („אֱלֹהִים מִשְׁפָּטֶיךָ"), קי („נְאֻם אֲדֹנָי לַאדֹנִי") נִשְׁמָעִים בְּשַׁבָּת מְבָרְכִים חֹדֶשׁ וּבְחֲנֻכָּה בְּמַקָּם סַבָּא. הַקָּהָל עוֹמֵד כְּשֶׁשָּׁרִים אֶת הַפִּזְמוֹן „מֶלֶךְ מָשִׁיחַ בֶּן דָּוִד" — וְהָאַרְיֵה שׁוֹאֵג. שׁוֹפָר מֶלֶךְ — לֹא קֶרֶן הַחִילָּזוֹן — מַכְרִיז עַל פְּתִיחַת שַׁעַר יְהוּדָה. בְּחֲנֻכַּת הַמִּקְדָּשׁ — הַמַּקָּם הַזֶּה נִשְׁמָע כְּשֶׁהַמֶּלֶךְ עוֹלֶה לְכִסְאוֹ.
+      </div>
+    </div>
+
+    <!-- ── 7. שִׁיא ── -->
+    <div class="section-block">
+      <div class="section-label">[Climax — forte lion roar, immediately pp — the light descends and vanishes — kinnor forte · shofar melekh coronation blast]</div>
+      <div class="climax-box">
+        <div class="kinnor-note">כִּנּוֹר: מֵיתָר מָלֵא forte — עֲלִיָּה בּוֹהֶקֶת כְּמוֹ אַרְיֵה שׁוֹאֵג. שׁוֹפָר מֶלֶךְ: תְּקִיעָה אַחַת אֲרוּכָּה מַכְרִיזָה עַל חֲנֻכַּת הַשַּׁעַר. מִיָּד אַחַר כֵּן pp — הַשְּׁכִינָה נִכְנֶסֶת, הַקּוֹל נָמוּךְ. הַגּוּף מְרַגִּישׁ אֶת הַתִּפְאֶרֶת — הַמַּלְכוּת הָעֶלְיוֹנָה.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">שַׁעַר יְהוּדָה! — שָׁם — הַשֵּׁבֶט חוֹזֵר!</span>
+            <span class="line">אַרְיֵה — שׁוֹאֵג — בְּמַלְכוּת!</span>
+            <span class="line">מָשִׁיחַ בֶּן דָּוִד — בָּא!</span>
+            <span class="line">הַמִּקְדָּשׁ — מִתְחַנֵּךְ — לַמֶּלֶךְ!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Tor Judas! — dort — kehrt das Zepter zurück!</span>
+            <span class="line">Der Löwe — brüllt — im Königtum!</span>
+            <span class="line">Mashiach ben David — kommt!</span>
+            <span class="line">Der Tempel — wird geweiht — für den König!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 8. קוֹדָה ── -->
+    <div class="section-block">
+      <div class="section-label">[Coda — ppp, the song heard from afar — the gate stands forever]</div>
+      <div class="koda-box">
+        <div class="kinnor-note">כִּנּוֹר: הַרְמוֹנִיקָה עַל הַמֵּיתָר הַגָּבוֹהַ, ppp — הַטּוֹן תָּלוּי וְאֵינוֹ נוֹחֵת. הַקּוֹל שׁוֹהֶה בְּקוֹל רָם, אַחַר כֵּן דּוֹמֵם. הָאַרְיֵה שׁוֹכֵב. הַשַּׁעַר עוֹמֵד. הַסַּבָּא נִפְתָּח עַל הַמִּלָּה „לַמֶּלֶךְ" — תְּנוּעָה אֲרוּכָּה, מַלְכוּתִית — וְנֶאֱחֶזֶת בַּדּוּמִיָּה.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">אֲדֹנָי — שַׁעַר יְהוּדָה —</span>
+            <span class="line">פָּתוּחַ — לְעוֹלְמֵי עַד,</span>
+            <span class="line">הַשֵּׁבֶט — חוֹזֵר —</span>
+            <span class="line">וְהַבַּיִת — קָם — לַמֶּלֶךְ.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Adonai — das Tor Judas —</span>
+            <span class="line">ist geöffnet — für alle Ewigkeit,</span>
+            <span class="line">das Zepter — kehrt zurück —</span>
+            <span class="line">und das Haus — steht — für den König.</span></div></div></div></div></div></section><div class="ornament">
+  <div class="ornament-star">✦ ✦ ✦</div>
+  <div class="ornament-line"></div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-world">שַׁעַר יְהוּדָה — לֹא יָסוּר שֵׁבֶט מִיהוּדָה</div>
+  <div class="footer-chain">MALCHUT · TIFERET · MAQAM SABA · ROYAL GATE · LION OF JUDAH</div>
+  <div class="footer-de">
+    Am Tor Judas singen die Steine vom königlichen Zepter und dem Löwen, vom Leiden, das zu Triumph wird.
+    Der königliche Gesang — <strong>Mashiach ben David</strong> — kehrt das Zepter zurück zum Haus David.
+    Die Malchut-Tiferet Transformation — <strong>Königtum wird Schönheit</strong> — ist die Signatur des Hauses Juda.
+    Der Maqam Saba trägt die königliche Souveränität durch die Jahrhunderte — lion whisper to roar, suffering to triumph.
+  </div>
+  <div class="footer-sources">
+    מְקוֹרוֹת רָאשִׁיִּים: רַשַׁ"שׁ (שַׁעֲרֵי מַלְכוּת, נַהַר שָׁלוֹם) · בֶּן אִישׁ חַי (שָׁנָה רִאשׁוֹנָה) · זֹהַר (סוֹד יְהוּדָה וּמַלְכוּת) · בְּרֵאשִׁית (מט:ח–יב) · תְּהִלִּים (ב, עב, קי) · יִרְמְיָה (כג:ה–ו) · שְׁמוּאֵל א (טז:יג) · רַמַ"ק (פַּרְדֵּס רִמּוֹנִים) · מַסּוֹרֶת סְפָרַדִּית מַלְכוּתִית
+    <br>
+    <em style="font-size:.92em;color:var(--scarlet-lt);font-family:'Cormorant Garamond',serif;margin-top:8px;display:block;">
+      Projekt: מַסַּע הָעוֹלָמוֹת — Massah HaOlamot · Chanukkat HaMikdash Serie
+      <br>Nusach Yehuda · Maqam Saba · Mashiach ben David · Historisch verifiziert 2026
+    </em>
+  </div>
+</footer>
+
+</div>
+
+</body></html>
