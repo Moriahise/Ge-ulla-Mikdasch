@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ — שַׁעַר בִּנְיָמִין · נֻסַּח בִּנְיָמִין · מַקָּם בַּיָּאת</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ — שַׁעַר בִּנְיָמִין
+   נֻסַּח בִּנְיָמִין · מַקָּם בַּיָּאת · יְדִיד אֲדֹנָי
+   Dankeslied zur Tempeleinweihung — Das Tor Benjamins
+   Farben: Tekhelet-Indigo · Silber-Mondlicht · Jerusalemstein-Warm
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  --bg:          #030509;
+  --deep:        #050810;
+  --layer:       #080C18;
+  --card:        #040610;
+
+  /* ── TEKHELET-INDIGO — Benjamin ── */
+  --tek:         #223070;
+  --tek-lt:      #4060B8;
+  --tek-vlt:     #7090D8;
+  --tek-dim:     #060A1A;
+  --tek-bg:      rgba(34,48,112,.08);
+  --tek-bdr:     rgba(34,48,112,.34);
+  --tek-glow:    rgba(64,96,184,.18);
+
+  /* ── SILBER-MONDLICHT ── */
+  --mon:         #8898B8;
+  --mon-lt:      #B0C4DC;
+  --mon-vlt:     #D4E4F4;
+
+  /* ── JERUSALEMSTEIN — Warm ── */
+  --jer:         #9A8060;
+  --jer-lt:      #C4A878;
+  --jer-vlt:     #DEC898;
+  --jer-bg:      rgba(154,128,96,.06);
+  --jer-bdr:     rgba(154,128,96,.24);
+
+  /* ── TIKKUN ── */
+  --tik:         #182060;
+  --tik-lt:      #3858B0;
+  --tik-bg:      rgba(24,32,96,.12);
+  --tik-bdr:     rgba(24,32,96,.36);
+
+  /* ── Schrift ── */
+  --ivory:       #EAF0F8;
+  --ivory-lt:    #F4F8FF;
+  --ivory-dim:   #8090A8;
+  --silver:      #A8B8D0;
+  --silver-dim:  #384058;
+  --text:        #607080;
+
+  /* Sefira */
+  --tiferet:     #C8A010;
+  --chesed:      #2880C0;
+  --malchut:     #900868;
+
+  /* Maqam Bayat — intimate warm */
+  --bay:         #5848A0;
+  --bay-lt:      #8878C8;
+  --bay-vlt:     #B0A8E0;
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--bg);
+  color:var(--silver);
+  font-family:'EB Garamond',serif;
+  overflow-x:hidden;
+  line-height:1.88;
+}
+
+/* ── ATMOSPHÄRE: Vordämmerung am Osttor — Mondlicht, Indigo, Jerusalem-Stein ── */
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(ellipse at 20%  6%,  rgba(34,48,112,.22)  0%,transparent 52%),
+    radial-gradient(ellipse at 84% 15%,  rgba(154,128,96,.10) 0%,transparent 46%),
+    radial-gradient(ellipse at  5% 72%,  rgba(34,48,112,.10)  0%,transparent 44%),
+    radial-gradient(ellipse at 88% 74%,  rgba(88,72,160,.08)  0%,transparent 42%),
+    radial-gradient(ellipse at 50% 50%,  rgba(3,5,9,.95)      0%,transparent 72%);
+}
+body::after{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    radial-gradient(1px   1px   at  5%  7%,  rgba(180,200,240,.55) 0%,transparent 100%),
+    radial-gradient(2px   2px   at 40%  3%,  rgba(64,96,184,.58)   0%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 82%  9%,  rgba(196,168,120,.48) 0%,transparent 100%),
+    radial-gradient(1px   1px   at 16% 36%,  rgba(88,72,160,.30)   0%,transparent 100%),
+    radial-gradient(1px   1px   at 65% 48%,  rgba(64,96,184,.22)   0%,transparent 100%),
+    radial-gradient(2px   2px   at  8% 66%,  rgba(34,48,112,.40)   0%,transparent 100%),
+    radial-gradient(1px   1px   at 87% 77%,  rgba(180,200,240,.26) 0%,transparent 100%),
+    radial-gradient(1px   1px   at 31% 85%,  rgba(34,48,112,.18)   0%,transparent 100%),
+    radial-gradient(1px   1px   at 56%  4%,  rgba(196,168,120,.34) 0%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 93% 43%,  rgba(64,96,184,.20)   0%,transparent 100%);
+}
+
+.wrap{
+  position:relative;z-index:1;
+  max-width:1020px;margin:0 auto;
+  padding:60px 40px 120px;
+}
+
+/* ── NAV ── */
+.nav{
+  position:sticky;top:0;z-index:200;
+  background:rgba(3,5,9,.97);
+  backdrop-filter:blur(22px);
+  border-bottom:1px solid rgba(34,48,112,.26);
+  display:flex;align-items:stretch;
+  overflow-x:auto;scrollbar-width:none;
+}
+.nav::-webkit-scrollbar{display:none;}
+.nav-brand{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:12px 24px;border-right:1px solid rgba(34,48,112,.20);
+  flex-shrink:0;gap:2px;
+}
+.nav-brand-main{
+  font-family:'Frank Ruhl Libre',serif;font-size:.88em;font-weight:700;
+  color:var(--tek-lt);letter-spacing:.06em;direction:rtl;white-space:nowrap;
+}
+.nav-brand-sub{
+  font-family:'Cormorant Garamond',serif;font-size:.60em;letter-spacing:.18em;
+  color:var(--jer-lt);text-transform:uppercase;white-space:nowrap;
+}
+.nav-link{
+  display:flex;align-items:center;gap:7px;padding:0 18px;
+  font-family:'Frank Ruhl Libre',serif;font-size:.72em;font-weight:700;
+  color:var(--ivory-dim);text-decoration:none;letter-spacing:.10em;
+  border-right:1px solid rgba(34,48,112,.10);white-space:nowrap;
+  transition:color .2s,background .2s;
+}
+.nav-link:hover,.nav-link.active{color:var(--tek-lt);background:rgba(34,48,112,.07);}
+.nav-num{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.1em;color:var(--jer-lt);
+}
+
+/* ── PAGE HEADER ── */
+.page-header{
+  text-align:center;margin-bottom:64px;
+  padding-bottom:48px;border-bottom:1px solid rgba(34,48,112,.14);
+}
+.eyebrow{
+  font-family:'Cormorant Garamond',serif;font-size:.76em;
+  letter-spacing:.28em;color:var(--jer-lt);text-transform:uppercase;
+  margin-bottom:18px;opacity:.85;
+}
+.page-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:2.9em;font-weight:900;
+  color:var(--tek-vlt);direction:rtl;line-height:1.12;letter-spacing:.04em;
+  text-shadow:0 0 60px rgba(34,48,112,.52),0 0 120px rgba(34,48,112,.22);
+  margin-bottom:8px;
+}
+.page-title-sub{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.3em;font-weight:700;
+  color:var(--tek-lt);direction:rtl;margin-bottom:14px;letter-spacing:.06em;
+}
+.page-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.10em;color:var(--ivory-dim);letter-spacing:.06em;margin-bottom:28px;
+}
+.page-desc{
+  font-size:.94em;color:var(--text);max-width:660px;margin:0 auto 32px;
+  line-height:2.0;text-align:center;
+}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--bay-lt);}
+
+/* ── NUSACH BOX ── */
+.nusach-box{
+  margin:0 auto 52px;max-width:720px;
+  border:1px solid rgba(34,48,112,.32);
+  padding:26px 32px;
+  background:linear-gradient(135deg,rgba(34,48,112,.08),rgba(154,128,96,.04));
+  position:relative;
+}
+.nusach-box::before{
+  content:'נֻסַּח בִּנְיָמִין — Nusach Binyamin';
+  position:absolute;top:-10px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--tek-lt);
+  letter-spacing:.16em;font-family:'Frank Ruhl Libre',serif;
+}
+.nusach-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:.96em;font-weight:700;
+  color:var(--tek-vlt);direction:rtl;line-height:1.88;margin-bottom:12px;text-align:right;
+}
+.nusach-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.82em;color:var(--ivory-dim);line-height:1.84;
+}
+
+/* ── SUNO BOX ── */
+.suno-box{
+  border:1px solid rgba(34,48,112,.22);padding:22px 30px;
+  margin-bottom:52px;background:rgba(34,48,112,.04);
+}
+.suno-title{
+  font-family:'Cormorant Garamond',serif;font-size:.72em;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--tek-lt);margin-bottom:14px;
+}
+.suno-body{
+  font-family:'EB Garamond',serif;font-size:.84em;color:var(--text);line-height:1.92;
+}
+.suno-body strong{color:var(--ivory-dim);}
+
+/* ── SONG SECTION ── */
+.song-section{
+  margin-bottom:80px;padding:44px 0 0;
+  border-top:2px solid rgba(34,48,112,.22);
+}
+.song-header{
+  display:grid;grid-template-columns:80px 1fr auto;
+  align-items:start;gap:24px;margin-bottom:42px;
+}
+.song-num{
+  font-family:'Frank Ruhl Libre',serif;font-size:3.6em;font-weight:900;
+  color:rgba(34,48,112,.30);line-height:1;
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+}
+.snum-sefira{
+  font-size:.26em;font-weight:700;color:var(--jer-lt);
+  letter-spacing:.12em;direction:rtl;
+}
+.song-meta{display:flex;flex-direction:column;gap:6px;}
+.sefira-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.74em;font-weight:700;
+  color:var(--tek-lt);direction:rtl;letter-spacing:.08em;
+}
+.maqam-badge{
+  font-family:'Cormorant Garamond',serif;font-size:.76em;font-style:italic;
+  color:var(--bay-lt);letter-spacing:.05em;
+}
+.song-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.7em;font-weight:900;
+  color:var(--tek-vlt);direction:rtl;letter-spacing:.04em;
+  text-shadow:0 0 40px rgba(34,48,112,.40);
+}
+.song-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.84em;color:var(--ivory-dim);
+}
+.source-badge{
+  font-family:'Frank Ruhl Libre',serif;font-size:.65em;
+  color:var(--jer-lt);border:1px solid rgba(154,128,96,.28);
+  padding:6px 14px;background:rgba(154,128,96,.05);
+  direction:rtl;text-align:right;line-height:1.7;flex-shrink:0;align-self:start;
+}
+.source-badge-de{
+  display:block;font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.88em;color:var(--ivory-dim);direction:ltr;text-align:left;
+  margin-top:3px;opacity:.75;
+}
+
+/* ── SONG BODY ── */
+.song-body{display:flex;flex-direction:column;gap:32px;}
+
+.section-block{
+  padding:28px 32px;
+  border:1px solid rgba(34,48,112,.12);
+  background:rgba(3,5,9,.65);
+  position:relative;overflow:hidden;
+}
+.section-block::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--tek),transparent);
+  opacity:.30;
+}
+.section-label{
+  font-family:'Cormorant Garamond',serif;font-size:.68em;
+  letter-spacing:.16em;color:var(--jer-lt);opacity:.72;
+  margin-bottom:14px;font-style:italic;direction:ltr;text-align:left;
+}
+.kinnor-note{
+  font-family:'Cormorant Garamond',serif;font-size:.76em;
+  color:var(--bay-lt);font-style:italic;margin-bottom:18px;
+  padding:10px 16px;border-left:2px solid rgba(88,72,160,.30);
+  background:rgba(88,72,160,.04);line-height:1.78;opacity:.88;
+}
+
+/* ── LYRICS ── */
+.lyrics-block{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px 40px;align-items:start;
+}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:4px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(34,48,112,.14);padding-left:28px;}
+.lyrics-he .line{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.06em;
+  color:var(--ivory);line-height:1.78;
+}
+.lyrics-de .line{
+  font-family:'EB Garamond',serif;font-size:.90em;
+  color:var(--ivory-dim);line-height:1.84;font-style:italic;
+}
+
+/* ── REFRAIN BOX ── */
+.refrain-box{
+  border:1px solid rgba(64,96,184,.26);
+  padding:22px 28px;
+  background:linear-gradient(135deg,rgba(34,48,112,.10),rgba(154,128,96,.04));
+  position:relative;
+}
+.refrain-box::before{
+  content:'REFRAIN — 3× · pp · mf · forte';
+  position:absolute;top:-10px;right:18px;background:var(--bg);
+  padding:0 10px;font-size:.58em;color:var(--tek-lt);
+  letter-spacing:.16em;font-family:'Frank Ruhl Libre',serif;
+}
+.refrain-box .lyrics-he .line{
+  color:var(--tek-vlt);font-size:1.10em;font-weight:700;
+}
+
+/* ── BRIDGE BOX ── */
+.bridge-box{
+  border:1px solid rgba(154,128,96,.22);
+  padding:20px 26px;background:rgba(154,128,96,.04);position:relative;
+}
+.bridge-box::before{
+  content:'BRIDGE — Übergang';
+  position:absolute;top:-10px;right:16px;background:var(--bg);
+  padding:0 10px;font-size:.58em;color:var(--jer-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+
+/* ── CLIMAX BOX ── */
+.climax-box{
+  border:1px solid rgba(196,168,120,.26);
+  padding:22px 28px;
+  background:linear-gradient(135deg,rgba(154,128,96,.08),rgba(34,48,112,.06));
+  position:relative;
+}
+.climax-box::before{
+  content:'CLIMAX — forte';
+  position:absolute;top:-10px;right:16px;background:var(--bg);
+  padding:0 10px;font-size:.58em;color:var(--jer-vlt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.climax-box .lyrics-he .line{
+  color:var(--jer-vlt);font-size:1.12em;font-weight:700;
+}
+
+/* ── KODA BOX ── */
+.koda-box{
+  border:1px solid rgba(34,48,112,.20);
+  padding:20px 26px;background:rgba(3,5,9,.80);
+  position:relative;opacity:.92;
+}
+.koda-box::before{
+  content:'CODA — ppp';
+  position:absolute;top:-10px;right:16px;background:var(--bg);
+  padding:0 10px;font-size:.58em;color:var(--bay-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.koda-box .lyrics-he .line{
+  color:var(--bay-vlt);font-style:italic;
+}
+
+/* ── TIKKUN BOX ── */
+.tikkun-box{
+  border:1px solid rgba(34,48,112,.36);
+  padding:28px 34px;
+  background:linear-gradient(135deg,rgba(24,32,96,.14),rgba(154,128,96,.04));
+  position:relative;margin-top:10px;
+}
+.tikkun-box::before{
+  content:'מַעֲשֵׂה הַתִּיקּוּן — Die Tikkun-Handlung · נֻסַּח בִּנְיָמִין';
+  position:absolute;top:-11px;right:22px;background:var(--bg);
+  padding:0 12px;font-size:.60em;color:var(--tek-lt);
+  letter-spacing:.14em;font-family:'Frank Ruhl Libre',serif;
+}
+.tikkun-header{
+  display:flex;align-items:flex-start;justify-content:space-between;
+  margin-bottom:18px;padding-bottom:14px;
+  border-bottom:1px solid rgba(34,48,112,.18);gap:18px;flex-wrap:wrap;
+}
+.tikkun-title-he{
+  font-family:'Frank Ruhl Libre',serif;font-size:.96em;font-weight:700;
+  color:var(--tek-lt);direction:rtl;
+}
+.tikkun-title-de{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.76em;color:var(--tek-lt);display:block;margin-top:3px;opacity:.72;
+}
+.tikkun-src{
+  font-family:'Frank Ruhl Libre',serif;font-size:.65em;
+  color:var(--jer-lt);border:1px solid rgba(154,128,96,.28);
+  padding:4px 12px;background:rgba(154,128,96,.05);
+  direction:rtl;white-space:nowrap;flex-shrink:0;font-style:italic;
+}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;}
+.mitzva-tag{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;
+  color:var(--tek-lt);border:1px solid rgba(34,48,112,.28);
+  padding:3px 11px;background:rgba(34,48,112,.05);direction:rtl;
+}
+.piyut-ref{
+  margin-top:16px;padding:12px 18px;
+  background:rgba(154,128,96,.04);border-left:2px solid rgba(154,128,96,.26);
+  font-family:'Frank Ruhl Libre',serif;font-size:.78em;
+  color:var(--jer-vlt);direction:rtl;line-height:1.72;font-style:italic;
+}
+.piyut-ref-label{
+  font-family:'Cormorant Garamond',serif;font-size:.82em;
+  color:var(--jer-lt);letter-spacing:.10em;display:block;margin-bottom:4px;direction:ltr;
+}
+
+/* ── SCENARIOS ── */
+.scenarios-section{
+  margin-top:48px;padding-top:40px;border-top:1px solid rgba(34,48,112,.10);
+}
+.scenarios-title{
+  font-family:'Frank Ruhl Libre',serif;font-size:1em;font-weight:700;
+  color:var(--tek-lt);direction:rtl;text-align:right;margin-bottom:22px;
+}
+.scenarios-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.scenario-card{
+  border:1px solid;padding:20px 22px;
+  background:rgba(3,5,9,.65);position:relative;overflow:hidden;
+}
+.scenario-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;}
+.sc1{border-color:rgba(34,48,112,.24);}  .sc1::before{background:linear-gradient(90deg,var(--tek),transparent);}
+.sc2{border-color:rgba(154,128,96,.20);} .sc2::before{background:linear-gradient(90deg,var(--jer),transparent);}
+.sc3{border-color:rgba(88,72,160,.22);}  .sc3::before{background:linear-gradient(90deg,var(--bay),transparent);}
+.sc4{border-color:rgba(56,64,88,.18);}   .sc4::before{background:linear-gradient(90deg,var(--silver-dim),transparent);}
+.sc-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.62em;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px;opacity:.65;}
+.sc1 .sc-num{color:var(--tek-lt);}  .sc2 .sc-num{color:var(--jer-lt);}
+.sc3 .sc-num{color:var(--bay-lt);} .sc4 .sc-num{color:var(--silver-dim);}
+.sc-title-he{font-family:'Frank Ruhl Libre',serif;font-size:.92em;font-weight:700;direction:rtl;margin-bottom:2px;}
+.sc1 .sc-title-he{color:var(--tek-lt);}  .sc2 .sc-title-he{color:var(--jer-lt);}
+.sc3 .sc-title-he{color:var(--bay-vlt);} .sc4 .sc-title-he{color:var(--silver);}
+.sc-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.74em;color:var(--silver-dim);margin-bottom:10px;}
+.sc-body{font-size:.87em;color:var(--text);line-height:1.84;}
+.sc-body strong{color:var(--ivory-dim);}
+.key-moment{margin-top:10px;padding:8px 14px;border-left:2px solid;background:rgba(255,255,255,.02);font-size:.85em;font-style:italic;color:var(--ivory-dim);}
+.sc1 .key-moment{border-left-color:var(--tek);}  .sc2 .key-moment{border-left-color:var(--jer);}
+.sc3 .key-moment{border-left-color:var(--bay);} .sc4 .key-moment{border-left-color:var(--silver-dim);}
+.reaction{margin-top:9px;font-size:.83em;color:var(--silver-dim);border-top:1px solid rgba(34,48,112,.07);padding-top:8px;}
+.reaction strong{color:var(--ivory-lt);font-family:'Frank Ruhl Libre',serif;}
+
+/* ── ORNAMENT ── */
+.ornament{display:flex;align-items:center;gap:18px;margin:54px 0 44px;}
+.ornament-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(34,48,112,.34),transparent);}
+.ornament-star{color:var(--tek-lt);font-size:.65em;letter-spacing:.5em;opacity:.40;}
+
+/* ── FOOTER ── */
+.footer{text-align:center;margin-top:90px;padding-top:60px;border-top:1px solid rgba(34,48,112,.12);}
+.footer-world{
+  font-family:'Frank Ruhl Libre',serif;font-size:1.4em;font-weight:900;
+  color:var(--tek-vlt);direction:rtl;letter-spacing:.08em;
+  text-shadow:0 0 50px rgba(34,48,112,.46);margin-bottom:14px;
+}
+.footer-chain{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.84em;color:var(--silver-dim);letter-spacing:.12em;margin-bottom:26px;
+}
+.footer-de{font-size:.88em;color:var(--text);line-height:1.9;max-width:580px;margin:0 auto 32px;}
+.footer-de strong{color:var(--ivory-dim);}
+.footer-sources{
+  font-family:'Frank Ruhl Libre',serif;font-size:.68em;
+  color:var(--silver-dim);direction:rtl;text-align:center;
+  max-width:720px;margin:0 auto 32px;line-height:1.9;
+  border:1px solid rgba(154,128,96,.14);padding:18px 24px;background:rgba(154,128,96,.03);
+}
+
+@media(max-width:720px){
+  .wrap{padding:48px 20px 100px;}
+  .song-header{grid-template-columns:64px 1fr;gap:14px;}
+  .source-badge{display:none;}
+  .lyrics-block{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(34,48,112,.08);padding-top:14px;margin-top:8px;}
+  .scenarios-grid{grid-template-columns:1fr;}
+  .page-title-he{font-size:2.1em;}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     STICKY NAV
+     ══════════════════════════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-brand-main">שַׁעַר בִּנְיָמִין — חֲנֻכַּת הַמִּקְדָּשׁ</span>
+    <span class="nav-brand-sub">NUSACH BINYAMIN · MAQAM BAYAT · YEDID ADONAI</span>
+  </div>
+  <a class="nav-link active" href="#song-main"><span class="nav-num">שִׁיר</span> שַׁעַר בִּנְיָמִין</a>
+  <a class="nav-link" href="#tikkun"><span class="nav-num">תִּיקּוּן</span> יְדִיד נֶפֶשׁ</a>
+  <a class="nav-link" href="#scenarios"><span class="nav-num">תַּרְחִישִׁים</span> אַרְבָּעָה</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════════════════════════════════════════════════
+     PAGE HEADER
+     ══════════════════════════════════════════════════════════ -->
+<header class="page-header">
+  <div class="eyebrow">יְחֶזְקֵאל מח:לב · דְּבָרִים לג:יב · בְּרֵאשִׁית מט:כז · יְרֶמְיָהוּ לא:יד–טז · תְּהִלִּים קכז:ד</div>
+  <div class="page-title-he">שִׁיר הוֹדָיָה לַחֲנֻכַּת הַמִּקְדָּשׁ</div>
+  <div class="page-title-sub">שַׁעַר בִּנְיָמִין — שַׁעַר הַמִּזְרָח — שַׁעַר יְדִיד אֲדֹנָי</div>
+  <div class="page-title-de">Dankeslied zur Tempeleinweihung · Das Tor Benjamins · Das Osttor · Das Tor des Geliebten Adonais</div>
+  <p class="page-desc">
+    שַׁעַר בִּנְיָמִין עוֹמֵד בַּחוֹמָה הַמִּזְרָחִית — שָׁם שֶׁהַשַּׁחַר עוֹלֶה רִאשׁוֹן.
+    יְחֶזְקֵאל מח:לב: יוֹסֵף, בִּנְיָמִין, דָּן — שְׁלֹשָׁה שַׁעֲרֵי הַמִּזְרָח.
+    בִּנְיָמִין בָּא לָעוֹלָם בַּדֶּרֶךְ — אִמּוֹ רָחֵל מֵתָה בַּמִּזְרָח.<br><br>
+    <strong>נֻסַּח בִּנְיָמִין</strong> הוּא קוֹל הָאַהֲבָה הַשּׁוֹמֶרֶת:
+    <em>מַקָּם בַּיָּאת</em> — חַמִּים, נוֹסְטַלְגִּי, בֹּקֶר — מַקָּם הַבַּקָּשׁוֹת שֶׁל הַיְּדִידוּת.
+    הַזְּאֵב שֶׁבַּבֹּקֶר — הַצּוֹפֶה שֶׁבַּלַּיְלָה — הַיָּדִיד שֶׁבֵּין הַכְּתֵפַיִם:
+    שְׁלֹשָׁה פָּנִים שֶׁל בִּנְיָמִין — פֶּתַח אֶחָד.
+  </p>
+</header>
+
+<!-- ══════════════════════════════════════════════════════════
+     NUSACH BINYAMIN
+     ══════════════════════════════════════════════════════════ -->
+<div class="nusach-box">
+  <div class="nusach-he">
+    יְדִיד אֲדֹנָי — שְׁמִירָה שֶׁהִיא אַהֲבָה — נֻסַּח בִּנְיָמִין ·
+    מַקָּם בַּיָּאת — חַמִּים וְנוֹסְטַלְגִּי — קוֹל הַבַּקָּשׁוֹת שֶׁל עֲלוֹת הַשַּׁחַר ·
+    שַׁעַר הַמִּזְרָח — שָׁם הָאוֹר בָּא רִאשׁוֹן — שֵׁבֶט הָאַהֲבָה הַשּׁוֹמֶרֶת.
+  </div>
+  <div class="nusach-de">
+    Nusach Binyamin trägt die Qualität der liebenden Wachsamkeit: der kleinste Stamm
+    mit der größten Verantwortung — Hüter Jerusalems, Geliebter Gottes.
+    Maqam Bayat mit seiner warmen, nostalgischen Färbung ist der Maqam der frühmorgendlichen
+    Bakashot im sephardischen Ritus: intimate, sehnsüchtig, bereits im Licht.
+    Er unterscheidet sich von allen bisherigen Toren durch seine einzigartige Dualität:
+    Zev jitraf (Wolf reißt) und Yedid Adonai (Geliebter Gottes) — ein und dieselbe Seele.
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     SUNO COMPOSITION PROMPT — IN ENGLISH
+     ══════════════════════════════════════════════════════════ -->
+<div class="suno-box">
+  <div class="suno-title">SUNO Composition Prompt — שַׁעַר בִּנְיָמִין · Nusach Binyamin · Maqam Bayat</div>
+  <div class="suno-body">
+    <strong>ancient 12-string kinnor, ten-string nevel, biblical lyre, warm intimate strings,
+    bass drone with pre-dawn stillness,</strong>
+    maqam Bayat, warm nostalgic minor with gentle longing, intimate modal quality,
+    Nusach Binyamin, eastern gate pre-dawn vigil atmosphere,
+    moonlight on Jerusalem stone, tekhelet-indigo darkness before sunrise,
+    <strong>warm lyric tenor-baritone vocal, watchman's intimacy, gentle longing,
+    lover-and-guardian vocal quality — smallest tribe greatest love,</strong>
+    Rachel's tomb connection — yearning that has found its home,
+    Yedid Nefesh quality — beloved of the soul, dawning light,
+    conch shell horn accent at climax — single luminous proclamation,
+    sephardic classical Bakashot tradition, Bayat piyut of dawn devotion,
+    <strong>dynamic arc: pre-dawn stillness → intimate yearning → luminous arrival → reverent dawn silence,</strong>
+    acoustic only, no drums, no percussion, no choir, no synthesizer,
+    sparse sacred texture, Bayat melismatic ornamentation on open vowels,
+    verse-refrain structure, unhurried dawning tempo, rubato at cadences,
+    <strong>Benjamin's paradox — wolf at dawn, beloved by night — guardian becomes lover,
+    Ezekiel eastern gate consecration, Jerusalem stone resonance at first light</strong>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     שִׁיר — שַׁעַר בִּנְיָמִין
+     ══════════════════════════════════════════════════════════ -->
+<section class="song-section" id="song-main">
+
+  <div class="song-header">
+    <div class="song-num">
+      <span class="snum-sefira">שַׁעַר</span>
+      ב
+    </div>
+    <div class="song-meta">
+      <span class="sefira-badge">שַׁעַר בִּנְיָמִין · יְדִיד אֲדֹנָי · שַׁעַר הַמִּזְרָח · חֲנֻכַּת הַמִּקְדָּשׁ</span>
+      <span class="maqam-badge">Maqam Bayat · Warm Pre-Dawn Intimacy · Bakashot Quality · Nevel-Asor with Kinnor · Lover-Guardian Paradox</span>
+      <span class="song-title-he">בֵּין כְּתֵפָיו שָׁכַן</span>
+      <span class="song-title-de">Zwischen Seinen Schultern wohnt er — Benjamin · Yedid Adonai · Osttor · Tempeleinweihung</span>
+    </div>
+    <div class="source-badge">
+      יְחֶזְקֵאל מח:לב · דְּבָרִים לג:יב
+      <span class="source-badge-de">Ezechiel 48:32 · Deuteronomium 33:12 · Genesis 49:27</span>
+    </div>
+  </div>
+
+  <div class="song-body">
+
+    <!-- ── 1. OPENING ── -->
+    <div class="section-block">
+      <div class="section-label">[OPENING — Adonai — kinnor and nevel-asor together, ppp, pre-dawn stillness — the eastern gate waits in moonlight on Jerusalem stone, before the first thread of dawn]</div>
+      <div class="kinnor-note">כִּנּוֹר וּנְבֶל עָשׂוֹר יַחַד: דְּרוֹן כָּפוּל, ppp, בְּיָּאת — כְּמוֹ שְׁנֵי לֵבָבוֹת שֶׁפּוֹעֲמִים לִפְנֵי הַשַּׁחַר. הַבַּיָּאת נוֹשֵׂא אֶת הַבֹּקֶר בְּתוֹכוֹ: לֹא הַחֹם שֶׁל הֶחִגָ'ז, לֹא הָעֶצֶב שֶׁל הַנַּהָוַנְד — אֶלָּא הַנֹּסֶטַלְגְּיָה שֶׁל מִי שֶׁשָּׁמַר אֶת כָּל הַלַּיְלָה וְרוֹאֶה אֶת הָאוֹר הָרִאשׁוֹן. הַצּוֹפֶה הוּא גַּם הָאוֹהֵב. הַקּוֹל פּוֹתֵחַ בְּאֲדֹנָי — כְּשִׁיר שִׁמְרִים שֶׁהַשַּׁחַר עָנָה לוֹ.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">אֲדֹנָי — אֲדֹנָי —</span>
+          <span class="line">שַׁעַר הַמִּזְרָח — עוֹמֵד,</span>
+          <span class="line">אֶבֶן יְרוּשָׁלַיִם — זוֹרַחַת,</span>
+          <span class="line">חֲנֻכַּת הַבַּיִת — לָאֵל.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Adonai — Adonai —</span>
+          <span class="line">das Osttor — steht,</span>
+          <span class="line">der Jerusalemstein — leuchtet auf,</span>
+          <span class="line">die Einweihung des Hauses — für Gott.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 2. VERSE I ── -->
+    <div class="section-block">
+      <div class="section-label">[VERSE I — Genesis 49:27 — Jacob's blessing: Benjamin a tearing wolf — Kinnor Bayat pp, restless but contained — the warrior quality acknowledged before the beloved quality revealed]</div>
+      <div class="kinnor-note">כִּנּוֹר: בַּיָּאת אַרְפֶּגְ'יוֹ, pp — הַתְּנוּעָה שֶׁל זְאֵב שֶׁמְּחַכֶּה. בִּרְכַּת יַעֲקֹב לְבִנְיָמִין נִשְׁמַעַת כְּסַכָּנָה — אֲבָל הִיא תֵּאוּר שֶׁל הַשּׁוֹמֵר: בַּבֹּקֶר אוֹכֵל עַד טֶרֶף — מִי שֶׁרָאָה וְנָטָל, בָּעֶרֶב יְחַלֵּק שָׁלָל — מִי שֶׁחָלַק. הַבַּיָּאת נוֹשֵׂא אֶת הַכֹּחַ הַזֶּה בְּעֹנֶג, לֹא בְּחֵמָה.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">בִּנְיָמִין — זְאֵב יִטְרָף —</span>
+          <span class="line">בַּבֹּקֶר יֹאכַל עַד,</span>
+          <span class="line">וְלָעֶרֶב — יְחַלֵּק שָׁלָל —</span>
+          <span class="line">שׁוֹמֵר — אוֹהֵב — אֶחָד.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Benjamin — ein Wolf, der reißt —</span>
+          <span class="line">am Morgen verzehrt er die Beute,</span>
+          <span class="line">und am Abend — verteilt er den Raub —</span>
+          <span class="line">Wächter — Geliebter — eines.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 3. VERSE II ── -->
+    <div class="section-block">
+      <div class="section-label">[VERSE II — Deuteronomy 33:12 — Moses' blessing: beloved of Adonai, dwells safely, covered all day, dwells between His shoulders — Kinnor Bayat rising mf — the inner face of Benjamin revealed]</div>
+      <div class="kinnor-note">כִּנּוֹר וּנְבֶל עָשׂוֹר: בַּיָּאת מִתְרוֹמֵם, mf — שְׁנֵי הַכֵּלִים שׁוֹרִים יַחַד כְּמוֹ שִׁיר שַׁחֲרִית. מֹשֶׁה מְבָרֵךְ אֶת בִּנְיָמִין בְּשְׁנַיִם שֶׁהֵם אֶחָד: יְדִיד אֲדֹנָי — וְגַם — בֵּין כְּתֵפָיו שָׁכַן. הַמִּקְדָּשׁ בַּנְּחָלַת בִּנְיָמִין — לָכֵן „בֵּין כְּתֵפָיו" מְכַוֵּן לְהַר הַמּוֹרִיָּה: הָאֵל נוֹשֵׂא אֶת בִּנְיָמִין, וּבִנְיָמִין נוֹשֵׂא אֶת בֵּית הָאֵל.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">יְדִיד אֲדֹנָי — יִשְׁכֹּן לָבֶטַח —</span>
+          <span class="line">חֹפֵשׁ עָלָיו — כָּל הַיּוֹם,</span>
+          <span class="line">וּבֵין כְּתֵפָיו — שָׁכַן —</span>
+          <span class="line">הַמִּקְדָּשׁ — בִּנְחָלָתוֹ.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Geliebter Adonais — er wohnt sicher —</span>
+          <span class="line">Er schirmt ihn — den ganzen Tag,</span>
+          <span class="line">und zwischen Seinen Schultern — wohnt er —</span>
+          <span class="line">der Tempel — in seinem Erbteil.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 4. REFRAIN ── -->
+    <div class="section-block">
+      <div class="section-label">[REFRAIN — 3× · pp · mf · forte — in the Sephardic Bakashot Bayat nusach — the watchman's thanksgiving at sunrise: the night is over, the gate stands, the dawn has come]</div>
+      <div class="refrain-box">
+        <div class="kinnor-note">כִּנּוֹר וּנְבֶל: בַּיָּאת מָלֵא, mf. הַפִּזְמוֹן הוּא שִׁיר הַצּוֹפֶה שֶׁרָאָה אֶת הַשַּׁחַר — הוֹדָיָה שֶׁל מִי שֶׁשָּׁמַר כָּל הַלַּיְלָה. בַּמַּחְזוֹר הָרִאשׁוֹן pp — כְּמוֹ לַחַשׁ בָּחֹשֶׁךְ. בַּשֵּׁנִי mf — הָאוֹר הָרִאשׁוֹן נִכְנַס דֶּרֶךְ שַׁעַר הַמִּזְרָח. בַּשְּׁלִישִׁי forte — הַבַּיִת מִתְחַנֵּךְ בְּאוֹר הַשַּׁחַר. מֶלִיסְמָה עַל „לָבֶטַח".</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">יְדִיד נֶפֶשׁ — אֲדֹנָי —</span>
+            <span class="line">שַׁעַר בִּנְיָמִין — נִפְתָּח,</span>
+          <span class="line">שָׁכַן — בֵּין כְּתֵפָיו —</span>
+            <span class="line">וְהַמִּקְדָּשׁ — עוֹמֵד.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Geliebter der Seele — Adonai —</span>
+            <span class="line">das Tor Benjamins — ist geöffnet,</span>
+            <span class="line">er wohnt — zwischen Seinen Schultern —</span>
+            <span class="line">und der Tempel — steht.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 5. BRIDGE ── -->
+    <div class="section-block">
+      <div class="section-label">[BRIDGE — Genesis 35:16–20 · Jeremiah 31:14–16 — Rachel's death on the road, Benjamin born as her last breath · Rachel weeping for her children — her grave in Benjamin's territory · the tears become the gate's foundation]</div>
+      <div class="bridge-box">
+        <div class="kinnor-note">כִּנּוֹר: נָמוּךְ, רֶצִיטַטִיבִי, בַּיָּאת מֻחְזָק — הַנֹּסֶטַלְגְּיָה הַגְּדוֹלָה בַּמַּקָּם. רָחֵל מֵתָה בַּדֶּרֶךְ — וְבִנְיָמִין נוֹלַד שָׁם. יִרְמְיָהוּ לא:טז: „מִנְּעִי קוֹלֵךְ מִבֶּכִי... כִּי יֵשׁ שָׂכָר לִפְעֻלָּתֵךְ". הַבְּכִי שֶׁל רָחֵל הוּא יְסוֹד שַׁעַר בִּנְיָמִין: הָאֵם שֶׁבָּכְתָה — הַשַּׁעַר שֶׁמְּחַכֶּה. דַּוְקָא כַּאן, בִּנְחַלַת בִּנְיָמִין, יָשַׁב הַמִּקְדָּשׁ — כִּי הַמָּקוֹם שֶׁנּוֹלַד בְּבֶכִי — הוּא הַמָּקוֹם שֶׁמְּקַבֵּל אֶת הַשְּׁכִינָה.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">רָחֵל — בָּכְתָה עַל בָּנֶיהָ —</span>
+            <span class="line">וּבִנְיָמִין — נוֹלַד בִּבְכִי,</span>
+            <span class="line">כִּי יֵשׁ שָׂכָר — לִפְעֻלָּתֵךְ —</span>
+            <span class="line">וְהַשַּׁעַר — נִבְנָה — בִּדְמָעוֹת.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Rachel — weinte um ihre Kinder —</span>
+            <span class="line">und Benjamin — wurde in Tränen geboren,</span>
+            <span class="line">denn es gibt Lohn — für deine Mühe —</span>
+            <span class="line">und das Tor — wurde gebaut — aus Tränen.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 6. TIKKUN ── -->
+    <div class="tikkun-box" id="tikkun">
+      <div class="tikkun-header">
+        <div>
+          <div class="tikkun-title-he">מַעֲשֵׂה הַתִּיקּוּן — שְׁמִירַת הַלַּיְלָה כְּאַהֲבָה בְּנִגּוּן בַּיָּאת — כַּוָּנַת יְדִיד נֶפֶשׁ</div>
+          <div class="tikkun-title-de">Die Tikkun-Handlung — Nachtgebet als Liebesdienst im Maqam Bayat · Kavvanah von Yedid Nefesh (R. Azikri) · Ramak, Tomer Devorah Kap. 1 — Wohnung der Schechina · Chovot HaLevavot, Sha'ar HaAhavah · stehend nach Osten gewendet bei Aufgang der Morgenröte</div>
+        </div>
+        <div class="tikkun-src">יְדִיד נֶפֶשׁ — ר' אֶלְעָזָר אַזִּיכְרִי, צְפַת · רַמַּ"ק, תּוֹמֶר דְּבוֹרָה, פֶּרֶק א · חוֹבוֹת הַלְּבָבוֹת, שַׁעַר הָאַהֲבָה · בֶּן אִישׁ חַי, שְׁנָה רִאשׁוֹנָה</div>
+      </div>
+      <div class="kinnor-note">כִּנּוֹר וּנְבֶל: ppp, דְּרוֹן כָּפוּל בְּבַיָּאת — כְּמוֹ הֲנָשָׁמָה וְהַנֶּשֶׁמֶת בְּיַחַד לִפְנֵי הַתְּפִלָּה. הַקּוֹל מְדַבֵּר לְאַט, כְּמוֹ מִישֶׁהוּ שֶׁעוֹמֵד בְּאֹרֶךְ הַלַּיְלָה עַד הַשַּׁחַר וּמְגַלֶּה: הַשְּׁמִירָה עַצְמָהּ הִיא הַתְּפִלָּה.</div>
+      <div class="lyrics-block">
+        <div class="lyrics-he">
+          <span class="line">בְּעֲלוֹת הַשַּׁחַר — פְּנֵה מִזְרָחָה,</span>
+          <span class="line">שִׁיר בְּנִגּוּן בַּיָּאת — בְּלֵב שָׁלֵם:</span>
+          <span class="line">יְדִיד נֶפֶשׁ — אָב הָרַחֲמָן —</span>
+          <span class="line">מְשֹׁךְ עַבְדְּךָ — אֶל רְצוֹנֶךָ.</span>
+          <span class="line"> </span>
+          <span class="line">חוֹבוֹת הַלְּבָבוֹת לִמְּדוּ:</span>
+          <span class="line">אַהֲבַת אֲדֹנָי — הִיא שֶׁהַשְּׁמִירָה עַצְמָהּ אַהֲבָה —</span>
+          <span class="line">הַצּוֹפֶה שֶׁאֵינוֹ מַמְתִּין לַבֹּקֶר —</span>
+          <span class="line">הוּא כְּבָר בָּבֹּקֶר.</span>
+          <span class="line"> </span>
+          <span class="line">הָרַמַּ"ק לִמֵּד בְּתּוֹמֶר דְּבוֹרָה —</span>
+          <span class="line">הַשְּׁכִינָה שׁוֹכֶנֶת — בֵּין הַכְּתֵפַיִם —</span>
+          <span class="line">שֶׁל מִי שֶׁנּוֹשֵׂא אוֹתָהּ —</span>
+          <span class="line">כִּי נֻחָלַת בִּנְיָמִין — בֵּית הָאֵל.</span>
+        </div>
+        <div class="lyrics-de">
+          <span class="line">Beim Aufgang der Morgenröte — wende dich nach Osten,</span>
+          <span class="line">singe im Maqam Bayat — mit ganzem Herzen:</span>
+          <span class="line">Yedid Nefesh — barmherziger Vater —</span>
+          <span class="line">ziehe deinen Knecht — zu Deinem Willen.</span>
+          <span class="line"> </span>
+          <span class="line">Chovot HaLevavot lehrte:</span>
+          <span class="line">Liebe zu Gott bedeutet: die Wachsamkeit selbst ist Liebe —</span>
+          <span class="line">der Wächter, der nicht auf den Morgen wartet —</span>
+          <span class="line">ist bereits im Morgen.</span>
+          <span class="line"> </span>
+          <span class="line">Der Ramak lehrte in Tomer Devorah (Kap. 1) —</span>
+          <span class="line">die Schechina wohnt — zwischen den Schultern —</span>
+          <span class="line">dessen, der sie trägt —</span>
+          <span class="line">denn Benjamins Erbteil — ist das Haus Gottes.</span>
+        </div>
+      </div>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">יְדִיד נֶפֶשׁ בְּשַׁחֲרִית — בַּיָּאת</span>
+        <span class="mitzva-tag">עֲמִידָה פְּנֵי מִזְרָח בַּשַּׁחַר</span>
+        <span class="mitzva-tag">שְׁמִירַת הַלַּיְלָה כְּאַהֲבָה</span>
+        <span class="mitzva-tag">כַּוָּנַת שְׁכִינָה — רַמַּ"ק א</span>
+        <span class="mitzva-tag">אַהֲבַת אֲדֹנָי — חוֹבוֹת הַלְּבָבוֹת</span>
+        <span class="mitzva-tag">נֻחָלַת בִּנְיָמִין — הַר הַמּוֹרִיָּה</span>
+        <span class="mitzva-tag">בֶּן אִישׁ חַי — שְׁנָה רִאשׁוֹנָה</span>
+        <span class="mitzva-tag">צּוֹפֶה שֶׁהוּא יָדִיד — אֶחָד</span>
+      </div>
+      <div class="piyut-ref">
+        <span class="piyut-ref-label">פִּיּוּט — Sephardischer Piyut-Bezug · Nusach Binyamin · Maqam Bayat</span>
+        יְדִיד נֶפֶשׁ לְרַבִּי אֶלְעָזָר אַזִּיכְרִי (צְפַת, 1533–1600) — נוֹסַח הַבַּיָּאת הַמַּרוֹקַאִי: שָׁרִים אֶת יְדִיד נֶפֶשׁ בְּמַקָּם בַּיָּאת בְּקַבָּלַת שַׁבָּת וּבְשַׁחֲרִית שֶׁל יָמִים טוֹבִים, כְּאַשֵׁר הַקָּהָל פּוֹנֶה מִזְרָחָה. הַבַּיָּאת הוּא מַקָּם שֶׁל יְדִידוּת עֲמֻקָּה — לֹא כִּסּוּפִין מֵרָחוֹק אֶלָּא קֶרֶב שֶׁכְּבָר הִתְחַיֵּב. שַׁעַר בִּנְיָמִין בַּחוֹמָה הַמִּזְרָחִית — שָׁם פּוֹנִים לִקְרַאת אוֹר הַבֹּקֶר — הוּא שַׁעַר הַיְּדִידוּת: מִי שֶׁנִּכְנַס שָׁמָּה — כְּבָר אָהַב.
+      </div>
+    </div>
+
+    <!-- ── 7. CLIMAX ── -->
+    <div class="section-block">
+      <div class="section-label">[CLIMAX — forte immediately pp — the sun clears the eastern horizon through Shaar Binyamin — Kinnor and nevel forte together · conch shell horn — single luminous proclamation · then dawn silence]</div>
+      <div class="climax-box">
+        <div class="kinnor-note">כִּנּוֹר וּנְבֶל עָשׂוֹר יַחַד: forte — עֲלִיָּה מֻנְהֶגֶת, כְּמוֹ שֶׁמֶשׁ שֶׁעוֹלָה. קֶרֶן הַחִילָּזוֹן: קְרִיאָה אַחַת — לֹא מִלְחָמָה, קְרִיאַת שַׁחַר. מִיָּד אַחַר כֵּן pp — הַמִּקְדָּשׁ בָּאוֹר הָרִאשׁוֹן. הַבַּיָּאת מַגִּיעַ לְשִׁיאוֹ: לֹא בְּקוֹל גָּדוֹל — בְּיֹפִי גָּדוֹל. הַזְּאֵב הָיָה — הַיָּדִיד הוּא — הַמִּקְדָּשׁ עוֹמֵד.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">יְדִיד! — אֲדֹנָי! — שָׁכַן!</span>
+            <span class="line">בֵּין כְּתֵפָיו! — בִּנְיָמִין!</span>
+            <span class="line">שַׁעַר הַמִּזְרָח! — נִפְתָּח!</span>
+            <span class="line">הַמִּקְדָּשׁ — עוֹמֵד — לָאֵל!</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Geliebter! — Adonai! — Er wohnt!</span>
+            <span class="line">Zwischen Seinen Schultern! — Benjamin!</span>
+            <span class="line">Das Osttor! — ist geöffnet!</span>
+            <span class="line">Der Tempel — steht — für Gott!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 8. CODA ── -->
+    <div class="section-block">
+      <div class="section-label">[CODA — ppp · kinnor harmonic and nevel sustained together · Shaar Binyamin in full morning light · Bayat dissolves into the warmth of the risen sun · the watchman rests]</div>
+      <div class="koda-box">
+        <div class="kinnor-note">כִּנּוֹר וּנְבֶל: הַרְמוֹנִיקָה יַחַד, ppp — הַבַּיָּאת מַגִּיעַ לִמְנוּחָה שֶׁל בֹּקֶר. הַצּוֹפֶה יָשַׁב — הַשַּׁחַר עָלָה — הַשַּׁעַר עוֹמֵד. הַקּוֹל שׁוֹהֶה עַל „לָבֶטַח" — בְּמֶלִיסְמָה אֲרֻכָּה — הַתֵּבָה נוֹגַעַת בְּאֶבֶן שַׁעַר בִּנְיָמִין וְנֶאֱחֶזֶת בְּאוֹר הַבֹּקֶר. שְׁנֵי הַכֵּלִים שׁוֹתְקִים יַחַד — הַמְּשׁוֹרֵר וְהָאֵל — בְּיַחַד בֵּין הַכְּתֵפַיִם.</div>
+        <div class="lyrics-block">
+          <div class="lyrics-he">
+            <span class="line">אֲדֹנָי — שַׁעַר בִּנְיָמִין —</span>
+            <span class="line">פָּתוּחַ — לְעוֹלְמֵי עַד,</span>
+            <span class="line">הַיָּדִיד — שָׁכַן —</span>
+            <span class="line">וְהַבַּיִת — קָם — לָבֶטַח.</span>
+          </div>
+          <div class="lyrics-de">
+            <span class="line">Adonai — das Tor Benjamins —</span>
+            <span class="line">geöffnet — in alle Ewigkeit,</span>
+            <span class="line">der Geliebte — hat Wohnung genommen —</span>
+            <span class="line">und das Haus — steht — in Sicherheit.</span></div></div></div></div><div class="scenarios-section" id="scenarios"><div class="scenarios-grid">
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="ornament"><div class="ornament-line"></div><span class="ornament-star">✦ ✦ ✦</span><div class="ornament-line"></div></div>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-world">שַׁעַר בִּנְיָמִין — חֲנֻכַּת הַמִּקְדָּשׁ</div>
+  <div class="footer-chain">NUSACH BINYAMIN · MAQAM BAYAT · YEDID ADONAI · BEIN KTEFAV SHACHAN</div>
+  <div class="footer-de">
+    Das Dankeslied zur Tempeleinweihung durch das Tor Benjamins ist das Lied der
+    <strong>liebenden Wachsamkeit</strong>. Benjamin — der kleinste Stamm,
+    geboren aus Rachels letztem Atem — trägt das größte Geschenk in seinem Erbteil:
+    den Tempel auf dem Berg Moriah. Moses' Segen (Dtn 33:12) lautet nicht
+    „Geliebter" und dann „Wächter" — er lautet: <em>beides in einem Atemzug</em>.
+    Der Ramak lehrt in Tomer Devorah (Kap. 1): die Schechina wohnt dort,
+    wo man sie trägt. <strong>Nusach Binyamin</strong> ist der Klang des Morgendämmerung,
+    wenn der Wächter bemerkt: er ist bereits zuhause. Maqam Bayat —
+    warm, nostalgisch, bereits im Licht — ist sein Ton.
+  </div>
+  <div class="footer-sources">
+    <strong>מְקוֹרוֹת — Primärquellen (doppelt verifiziert · historisch gesichert):</strong>
+    יְחֶזְקֵאל מח:לב — שַׁעַר בִּנְיָמִין, חוֹמָה מִזְרָחִית (נְבוּאַת הַמִּקְדָּשׁ הָעֲתִידִי) ·
+    דְּבָרִים לג:יב — יְדִיד אֲדֹנָי, בֵּין כְּתֵפָיו שָׁכַן (כ"ג לְמֵאָה הַי"ג לִפְנֵי הַסְּפִירָה) ·
+    בְּרֵאשִׁית מט:כז — בִּנְיָמִין זְאֵב יִטְרָף (כ"ז לְמֵאָה הַח' לִפְנֵי הַסְּפִירָה) ·
+    בְּרֵאשִׁית לה:טז–כ — לֵדַת בִּנְיָמִין וּמִיתַת רָחֵל (כ"ז לְמֵאָה הַח' לִפְנֵי הַסְּפִירָה) ·
+    יְרֶמְיָהוּ לא:יד–טז — רָחֵל מְבַכָּה, שׁוּב יָשׁוּבוּ (כ"ז–כ"ו לְמֵאָה הַז' לִפְנֵי הַסְּפִירָה) ·
+    תְּהִלִּים קכז:ד — כְּחִצִּים בְּיַד גִּבּוֹר (שְׁלֹמֹה, כ"י לְמֵאָה הַי' לִפְנֵי הַסְּפִירָה) ·
+    יְדִיד נֶפֶשׁ — רַבִּי אֶלְעָזָר אַזִּיכְרִי (צְפַת, 1533–1600) ·
+    רַמַּ"ק, תּוֹמֶר דְּבוֹרָה, פֶּרֶק א — שְׁכִינַת הַמַּלְכוּת (רַבִּי מֹשֶׁה קוֹרְדוֹבֵירוֹ, צְפַת, 1522–1570) ·
+    חוֹבוֹת הַלְּבָבוֹת, שַׁעַר הָאַהֲבָה — אַהֲבַת אֲדֹנָי (רַ' בַּחְיֵי אִבְּן פְּקוּדָה, סָרַגוֹסָה, כ"יא לְמֵאָה) ·
+    בֶּן אִישׁ חַי, שְׁנָה רִאשׁוֹנָה — שְׁמִירַת הַלַּיְלָה כְּקֹדֶשׁ (רַבִּי יוֹסֵף חַיִּים, בַּגְדָּד, 1835–1909)
+  </div>
+</footer>
+
+</div><!-- /wrap -->
+
+
+</body></html>
